@@ -1,0 +1,547 @@
+{
+  "count": 2,
+  "records": [
+    {
+      "record_id": "BOTH_000433",
+      "sr": 1,
+      "pj": 1,
+      "target_category": "HOLD",
+      "sub_crime_type": "BOTH_TRAFFIC_AND_PROPERTY_CRIME",
+      "source_dataset": "CAIL2018",
+      "source_language": "zh-CN",
+      "target_language": "ar",
+      "source_fact_sha256": "5b6e925d4d22226d4ad707574aaa2bb658daac543ffdfbf074da5f39086c18d3",
+      "raw_facts_text": "经审理查明，2017年3月至5月间，被告人林某先后4次携带铁棍和扳手去到黎某线K46+000至K50+730处，共撬盗1个XKJ-2300型空心线圈、4个ZPW.XKD型空心线圈，并将盗得的空心线圈卖给在广西灵山县沙坪镇经营废旧收购店的黄某,4。被告人林某撬盗1个XKJ-2300型空心线圈的行为导致沙坪车站TDCS监控平台显示黎某线下行线K44+500至K46+000区段出现红光带，影响4趟列车正常运行，危及行车安全；撬盗4个ZPW.XKD型空心线圈的价值共计8704元（人民币，下同）。一、××事实2017年3月14日下午，被告人林某去到黎某线下行线K46+000处撬盗1个XKJ-2300型空心线圈。该空心线圈被盗后，导致沙坪车站TDCS监控平台显示黎某线下行线K44+500至K46+000区段当日18时10分至19时55分出现异常红光带，影响了4趟列车正常运行，其中86605次列车18时14分停，停于黎某线下行线K42+298处，19时12分开，停车58分钟；43405次列车18时15分停，停于黎某线下行线K35+635处，19时41分开，停车86分钟；29503次列车18时19分停，停于黎某线下行线K31+677处，20时08分开，停车109分钟；87307次列车18时24分停，停于黎某线K27+804处，20时14分开，停车110分钟。二、××事实1、2017年3月下旬的一天晚上，被告人林某去到黎某线K49+995、K50+720处分别撬盗1个ZPW.XKD型空心线圈，次日将盗得的2个空心线圈卖给黄某,4，得款130元。被盗2个空心线圈共计价值4352元。2、2017年4月下旬的一天晚上，被告人林某去到黎某线K50+730处撬盗1个ZPW.XKD型空心线圈，次日将盗得的空心线圈卖给黄某,4，得款65元。被盗空心线圈价值2176元。3、2017年5月12日下午，被告人林某去到黎某线K49+270处撬盗1个ZPW.XKD型空心线圈，当日将盗得的空心线圈卖给黄某,4，得款65元。被盗空心线圈价值2176元。上述事实，被告人林某在庭审过程中无异议，并有经法庭举证质证的受案登记表、报案材料、归案情况说明、扣押清单、广西沿海铁路股份有限公司钦州车务段、钦州电务段说明、南宁铁路局安全监督管理办公室证明、人员基本信息、刑事判决书、释放证明书，证人黄某,4、简某,4、何某,4、熊某,易某,4的证言，被告人林某的供述和辩解，钦市价刑认〔2017〕29号、30号价格认定结论书，北铁公（刑技）勘〔2017〕05、10、11、12、13号现场勘验检查工作记录、指认笔录、搜查笔录、辨认笔录等证据证实，足以认定。",
+      "style_variant": "STYLE_01_CHRONOLOGY_FIRST",
+      "both_generation": {
+        "instructions": [
+          "Railway incident: do not convert to a road accident. Confirm scope before generation.",
+          "Railway infrastructure only. Exclude from road generation"
+        ],
+        "setting": "بلدية العقلة المالحة، ولاية بئر العاتر",
+        "people": [
+          {
+            "code": "林某",
+            "name": "زكريا عيساوي",
+            "gender": "male",
+            "age": 32,
+            "birth_date": "31/07/1984",
+            "birth_place": "وهران",
+            "profession": "موظف",
+            "marital_status_ar": "متزوج ولديه 3 أطفال",
+            "children_count": 3,
+            "residence_commune": "الأغواط",
+            "age_reference": "2017-03-14",
+            "age_basis": "synthetic",
+            "role": "suspect"
+          },
+          {
+            "code": "黎某",
+            "name": "سهام حمادي",
+            "gender": "female",
+            "age": 27,
+            "birth_date": "14/05/1989",
+            "birth_place": "بسكرة",
+            "profession": "موظفة",
+            "marital_status_ar": "عزباء",
+            "children_count": 0,
+            "residence_commune": "الأغواط",
+            "age_reference": "2017-03-14",
+            "age_basis": "synthetic",
+            "role": "context_only"
+          },
+          {
+            "code": "黄某",
+            "name": "سمير بن طاهر",
+            "gender": "male",
+            "age": 39,
+            "birth_date": "30/04/1977",
+            "birth_place": "الأغواط",
+            "profession": "موظف",
+            "marital_status_ar": "متزوج ولديه 4 أطفال",
+            "children_count": 4,
+            "residence_commune": "الأغواط",
+            "age_reference": "2017-03-14",
+            "age_basis": "synthetic",
+            "role": "context_only"
+          },
+          {
+            "code": "简某",
+            "name": "أمل موساوي",
+            "gender": "female",
+            "age": 43,
+            "birth_date": "02/06/1973",
+            "birth_place": "عنابة",
+            "profession": "موظفة",
+            "marital_status_ar": "متزوجة وليس لديها أبناء",
+            "children_count": 0,
+            "residence_commune": "الأغواط",
+            "age_reference": "2017-03-14",
+            "age_basis": "synthetic",
+            "role": "context_only"
+          },
+          {
+            "code": "何某",
+            "name": "فؤاد بن حمودة",
+            "gender": "male",
+            "age": 37,
+            "birth_date": "30/08/1979",
+            "birth_place": "سطيف",
+            "profession": "موظف",
+            "marital_status_ar": "متزوج ولديه 3 أطفال",
+            "children_count": 3,
+            "residence_commune": "الأغواط",
+            "age_reference": "2017-03-14",
+            "age_basis": "synthetic",
+            "role": "context_only"
+          },
+          {
+            "code": "熊某",
+            "name": "فارس مباركي",
+            "gender": "male",
+            "age": 26,
+            "birth_date": "06/04/1990",
+            "birth_place": "عنابة",
+            "profession": "موظف",
+            "marital_status_ar": "متزوج ولديه طفلان",
+            "children_count": 2,
+            "residence_commune": "الأغواط",
+            "age_reference": "2017-03-14",
+            "age_basis": "synthetic",
+            "role": "context_only"
+          },
+          {
+            "code": "易某",
+            "name": "سمير دراجي",
+            "gender": "male",
+            "age": 42,
+            "birth_date": "12/04/1974",
+            "birth_place": "البويرة",
+            "profession": "موظف",
+            "marital_status_ar": "متزوج ولديه طفلان",
+            "children_count": 2,
+            "residence_commune": "الأغواط",
+            "age_reference": "2017-03-14",
+            "age_basis": "synthetic",
+            "role": "context_only"
+          }
+        ],
+        "vehicles": [],
+        "geography": {
+          "version": "1.3-RADA-ENTITY-BANK-V8",
+          "principal_setting_ar": "بلدية العقلة المالحة، ولاية بئر العاتر",
+          "principal_setting_is_fictional": true,
+          "source_country": "China",
+          "target_country": "Algeria",
+          "routes": [],
+          "source_place_map": [
+            {
+              "source_quote_original": "广西灵山",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 35 ضمن بلدية العقلة المالحة، ولاية بئر العاتر",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "县沙坪镇",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 27 ضمن بلدية العقلة المالحة، ولاية بئر العاتر",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "海铁路",
+              "feature_type": "ROAD_OR_STREET",
+              "rendered_label_ar": "طريق محلي رقم 67 داخل بلدية العقلة المالحة، ولاية بئر العاتر",
+              "fictional_only": true
+            }
+          ],
+          "fallback_local_landmarks_ar": [
+            "موقع محلي غير مسمى داخل البلدية المخصصة",
+            "طريق محلي غير مسمى داخل البلدية المخصصة",
+            "مفترق طرق محلي",
+            "محطة نقل محلية",
+            "منطقة سكنية محلية"
+          ],
+          "fallback_policy": "For any source toponym not explicitly mapped, replace it with a neutral unnamed local place/road within the assigned synthetic commune. Preserve spatial relations and distinguish multiple locations by order; never copy Chinese characters or route numbers into document_text.",
+          "do_not_render_chinese_geographic_names": true,
+          "do_not_render_chinese_route_identifiers_or_numbers": true,
+          "do_not_claim_this_is_a_real_geographic_conversion": true,
+          "fictional_only": true
+        },
+        "source_demographics": [],
+        "source_only_vehicles": [],
+        "source_owners": [],
+        "money": [
+          {
+            "quote": "8704元",
+            "span": {
+              "start_char": 232,
+              "end_char": 237
+            },
+            "currency": "CNY",
+            "value": "8704",
+            "dzd_reference": "180877",
+            "requires_context": true
+          },
+          {
+            "quote": "130元",
+            "span": {
+              "start_char": 669,
+              "end_char": 673
+            },
+            "currency": "CNY",
+            "value": "130",
+            "dzd_reference": "2702",
+            "requires_context": true
+          },
+          {
+            "quote": "4352元",
+            "span": {
+              "start_char": 686,
+              "end_char": 691
+            },
+            "currency": "CNY",
+            "value": "4352",
+            "dzd_reference": "90438",
+            "requires_context": true
+          },
+          {
+            "quote": "65元",
+            "span": {
+              "start_char": 763,
+              "end_char": 766
+            },
+            "currency": "CNY",
+            "value": "65",
+            "dzd_reference": "1351",
+            "requires_context": true
+          },
+          {
+            "quote": "2176元",
+            "span": {
+              "start_char": 775,
+              "end_char": 780
+            },
+            "currency": "CNY",
+            "value": "2176",
+            "dzd_reference": "45219",
+            "requires_context": true
+          },
+          {
+            "quote": "65元",
+            "span": {
+              "start_char": 850,
+              "end_char": 853
+            },
+            "currency": "CNY",
+            "value": "65",
+            "dzd_reference": "1351",
+            "requires_context": true
+          },
+          {
+            "quote": "2176元",
+            "span": {
+              "start_char": 862,
+              "end_char": 867
+            },
+            "currency": "CNY",
+            "value": "2176",
+            "dzd_reference": "45219",
+            "requires_context": true
+          }
+        ],
+        "date_candidates": [
+          {
+            "offset": 252,
+            "date": "2017年3月14日",
+            "context": "同）。一、××事实2017年3月14日下午，被告人林某去到黎某线下行线K46+000处撬盗1个"
+          },
+          {
+            "offset": 783,
+            "date": "2017年5月12日",
+            "context": "值2176元。3、2017年5月12日下午，被告人林某去到黎某线K49+270处撬盗1个ZPW"
+          }
+        ],
+        "category_basis": [
+          "破坏交通设施",
+          "盗窃"
+        ],
+        "report_style": null
+      },
+      "both_checks": {
+        "packet": "BOTH_000433",
+        "original_category": "BOTH",
+        "source_verified": true,
+        "flags": [],
+        "status": "hold",
+        "original_flags": [
+          "confirm_material_road_component"
+        ]
+      }
+    },
+    {
+      "record_id": "BOTH_000786",
+      "sr": 1,
+      "pj": 1,
+      "target_category": "HOLD",
+      "sub_crime_type": "SR_ROAD_RELATED_OFFENCES",
+      "source_dataset": "CAIL2018",
+      "source_language": "zh-CN",
+      "target_language": "ar",
+      "source_fact_sha256": "df803b1451b04068addc6e0efd625d92af7acf1dd1b49dc7803265f82288da4a",
+      "raw_facts_text": "蓝山县人民检察院指控，2009年12月1日20时许，被告人李某某伙同李某乙（已判刑）电话通知李某（已判刑），李某又通知李某丙、邹某某（均已判刑）。尔后，五人窜至省道S324线新圩大至背路段持刀、棒抢劫由被害人黄某某驾驶的奥迪小轿车，抢走现金人民币3000余元及手机等物。事后，被告人李某某分得人民币400元。\r\n为证明上述指控的事实，公诉机关向本院提供的证据有：\r\n户籍证明，证明被告人李某某的基本情况及出生日期；\r\n2、被告人李某某到案情况说明，证明被告人李某某到蓝山县公安局投案自首；\r\n（2011）蓝刑初字第39号、第144号刑事判决书，证明同案犯李某乙、李某、李某丙、邹某某已被判刑；\r\n4、现场勘查笔录、图及照片，证明该次抢劫的地点和现场概貌及被害人车辆被砸状态；\r\n5、证人杨某的证言，证明其花200元买了一台诺基亚手机；\r\n6、被害人黄某某、张某某的陈述，分别证明他们于2009年12月1日20时许，在省道S324线路段被抢劫的事实；\r\n7、同案人李某乙、李某丙、李某、邹某某的供述，分别证明他们于2009年12月1日20时许，伙同被告人李某某在省道S324线路段参与抢劫的事实；\r\n8、被告人李某某的供述，证明他伙同李某乙、李某、李某丙、邹某某共五人，于2009年12月1日20时许，在省道S324线路段参与抢劫，事后他分得人民币400元的事实；\r\n公诉机关认为被告人李某某伙同他人以非法占有为目的，使用暴力手段，抢走他人财物，应当以××追究刑事责任。被告人李某某在共同作案中起了主要作用，系主犯。故提请本院依照《中华人民共和国刑法》××××、××××的规定处罚。\r\n",
+      "style_variant": "STYLE_02_EVENT_FIRST",
+      "both_generation": {
+        "instructions": [
+          "Driver named but insufficient detail on movement or forced stop"
+        ],
+        "setting": "بلدية العش، ولاية برج بوعريريج",
+        "people": [
+          {
+            "code": "李某某",
+            "name": "ملاك دحماني",
+            "gender": "female",
+            "kinship_quotes": [],
+            "age": 23,
+            "birth_date": "18/06/1986",
+            "birth_place": "البليدة",
+            "profession": "موظفة",
+            "marital_status_ar": "متزوجة ولديها 3 أطفال",
+            "children_count": 3,
+            "residence_commune": "طولقة",
+            "age_basis": "synthetic",
+            "age_reference": "2009-12-01",
+            "role": "suspect"
+          },
+          {
+            "code": "李某乙",
+            "name": "هيثم بلقاسم",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 50,
+            "birth_date": "02/07/1959",
+            "birth_place": "تيبازة",
+            "profession": "حارس",
+            "marital_status_ar": "متزوج وليس لديه أبناء",
+            "children_count": 0,
+            "residence_commune": "طولقة",
+            "age_basis": "synthetic",
+            "age_reference": "2009-12-01",
+            "role": "context_only"
+          },
+          {
+            "code": "李某",
+            "name": "عمار بن ناصر",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 36,
+            "birth_date": "15/02/1973",
+            "birth_place": "وهران",
+            "profession": "عامل صيانة",
+            "marital_status_ar": "متزوج ولديه 4 أطفال",
+            "children_count": 4,
+            "residence_commune": "طولقة",
+            "age_basis": "synthetic",
+            "age_reference": "2009-12-01",
+            "role": "context_only"
+          },
+          {
+            "code": "李某丙",
+            "name": "هيثم بن عمر",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 58,
+            "birth_date": "10/04/1951",
+            "birth_place": "سيدي بلعباس",
+            "profession": "عامل نقل",
+            "marital_status_ar": "متزوج وليس لديه أبناء",
+            "children_count": 0,
+            "residence_commune": "طولقة",
+            "age_basis": "synthetic",
+            "age_reference": "2009-12-01",
+            "role": "context_only"
+          },
+          {
+            "code": "邹某某",
+            "name": "شعيب بن خليل",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 37,
+            "birth_date": "17/05/1972",
+            "birth_place": "الشلف",
+            "profession": "فلاح",
+            "marital_status_ar": "أعزب",
+            "children_count": 0,
+            "residence_commune": "طولقة",
+            "age_basis": "synthetic",
+            "age_reference": "2009-12-01",
+            "role": "context_only"
+          },
+          {
+            "code": "黄某某",
+            "name": "إلياس زغيدي",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 26,
+            "birth_date": "04/05/1983",
+            "birth_place": "تيبازة",
+            "profession": "عامل صيانة",
+            "marital_status_ar": "متزوج ولديه 4 أطفال",
+            "children_count": 4,
+            "residence_commune": "طولقة",
+            "age_basis": "synthetic",
+            "age_reference": "2009-12-01",
+            "role": "context_only"
+          },
+          {
+            "code": "杨某",
+            "name": "رامي قريشي",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 23,
+            "birth_date": "07/02/1986",
+            "birth_place": "مستغانم",
+            "profession": "موظف",
+            "marital_status_ar": "أعزب",
+            "children_count": 0,
+            "residence_commune": "طولقة",
+            "age_basis": "synthetic",
+            "age_reference": "2009-12-01",
+            "role": "context_only"
+          },
+          {
+            "code": "张某某",
+            "name": "عبد القادر غربي",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 33,
+            "birth_date": "01/03/1976",
+            "birth_place": "تيارت",
+            "profession": "فلاح",
+            "marital_status_ar": "أعزب",
+            "children_count": 0,
+            "residence_commune": "طولقة",
+            "age_basis": "synthetic",
+            "age_reference": "2009-12-01",
+            "role": "context_only"
+          }
+        ],
+        "vehicles": [
+          {
+            "id": "SYN-VEH-7ED65044F74D",
+            "quote": "五人窜至省道S324线新圩大至背路段持刀、棒抢劫由被害人黄某某驾驶的奥迪小轿车",
+            "lexeme": "小轿车",
+            "kind": "CAR",
+            "model": "Chevrolet Aveo",
+            "plate": "01321-041-34",
+            "driver_candidate": "黄某某",
+            "owner_candidate": null
+          }
+        ],
+        "geography": {
+          "version": "1.3-RADA-ENTITY-BANK-V8",
+          "principal_setting_ar": "بلدية العش، ولاية برج بوعريريج",
+          "principal_setting_is_fictional": true,
+          "source_country": "China",
+          "target_country": "Algeria",
+          "routes": [],
+          "source_place_map": [],
+          "fallback_local_landmarks_ar": [
+            "موقع محلي غير مسمى داخل البلدية المخصصة",
+            "طريق محلي غير مسمى داخل البلدية المخصصة",
+            "مفترق طرق محلي",
+            "محطة نقل محلية",
+            "منطقة سكنية محلية"
+          ],
+          "fallback_policy": "For any source toponym not explicitly mapped, replace it with a neutral unnamed local place/road within the assigned synthetic commune. Preserve spatial relations and distinguish multiple locations by order; never copy Chinese characters or route numbers into document_text.",
+          "do_not_render_chinese_geographic_names": true,
+          "do_not_render_chinese_route_identifiers_or_numbers": true,
+          "do_not_claim_this_is_a_real_geographic_conversion": true,
+          "fictional_only": true
+        },
+        "source_demographics": [],
+        "source_only_vehicles": [],
+        "source_owners": [],
+        "money": [
+          {
+            "quote": "人民币3000余元",
+            "span": {
+              "start_char": 120,
+              "end_char": 129
+            },
+            "currency": "CNY",
+            "value": "3000",
+            "dzd_reference": "62343",
+            "requires_context": true
+          },
+          {
+            "quote": "人民币400元",
+            "span": {
+              "start_char": 146,
+              "end_char": 153
+            },
+            "currency": "CNY",
+            "value": "400",
+            "dzd_reference": "8312",
+            "requires_context": true
+          },
+          {
+            "quote": "200元",
+            "span": {
+              "start_char": 353,
+              "end_char": 357
+            },
+            "currency": "CNY",
+            "value": "200",
+            "dzd_reference": "4156",
+            "requires_context": true
+          },
+          {
+            "quote": "人民币400元",
+            "span": {
+              "start_char": 570,
+              "end_char": 577
+            },
+            "currency": "CNY",
+            "value": "400",
+            "dzd_reference": "8312",
+            "requires_context": true
+          }
+        ],
+        "date_candidates": [
+          {
+            "offset": 11,
+            "date": "2009年12月1日",
+            "context": "县人民检察院指控，2009年12月1日20时许，被告人李某某伙同李某乙（已判刑）电话通知李某（"
+          },
+          {
+            "offset": 392,
+            "date": "2009年12月1日",
+            "context": "述，分别证明他们于2009年12月1日20时许，在省道S324线路段被抢劫的事实；\r\n7、同案"
+          },
+          {
+            "offset": 456,
+            "date": "2009年12月1日",
+            "context": "述，分别证明他们于2009年12月1日20时许，伙同被告人李某某在省道S324线路段参与抢劫的"
+          },
+          {
+            "offset": 535,
+            "date": "2009年12月1日",
+            "context": "、邹某某共五人，于2009年12月1日20时许，在省道S324线路段参与抢劫，事后他分得人民币"
+          }
+        ],
+        "category_basis": "road interception of vehicles or riders",
+        "report_style": null
+      },
+      "both_checks": {
+        "packet": "SRPJ_000786",
+        "original_category": "SR",
+        "source_verified": true,
+        "flags": [],
+        "status": "hold",
+        "original_flags": [
+          "confirm_material_road_component"
+        ]
+      }
+    }
+  ]
+}

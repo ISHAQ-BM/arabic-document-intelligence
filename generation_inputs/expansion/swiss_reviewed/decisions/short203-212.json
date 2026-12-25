@@ -1,0 +1,133 @@
+{
+ "354": {
+  "id": "SR_CH_ad7b89a9b03eceee",
+  "p": "M m54 injured_driver;rear m following_driver;K m treating_doctor",
+  "note": "Restore June 13 crash date. June 14 incapacity, June 15 exam. Delayed pain and later report distinct. C benefits.",
+  "spans": [
+   [
+    239,
+    1135
+   ]
+  ],
+  "profile": {
+   "354.M": {
+    "birth_year": 1949,
+    "profession": "عامل لف"
+   }
+  }
+ },
+ "357": {
+  "id": "SR_CH_af681565c90fbb03",
+  "p": "X m injured_driver;Y m van_driver;child n waiting_child",
+  "note": "Stopped for child. 6000 damage includes 5500 car. Next day treatment, staged incapacity. Add April complaint. C civil claims.",
+  "spans": [
+   [
+    61,
+    1239
+   ]
+  ]
+ },
+ "491": {
+  "id": "SR_CH_ffadbd3304015678",
+  "p": "X m service_car_driver;Y m injured_scooter_rider;driver m relief_driver_reference",
+  "note": "Restore market closures and very low speed, leg injuries, surgery, hospital and complaint. Service urgency per operator only. C disputed.",
+  "spans": [
+   [
+    172,
+    2050
+   ]
+  ],
+  "profile": {
+   "491.X": {
+    "profession": "مفتش نقل عمومي"
+   }
+  }
+ },
+ "560": {
+  "id": "PJ_CH_2031f23dda840dfc",
+  "p": "X m suspect;A f partner_victim;woman f message_contact;son b son_reference",
+  "note": "Restore 2009 background, Feb 2011 episode and April 2013 workplace threat and complaint. Drinking stated, driving unspecified. Exclude unrelated employment matter. C denial.",
+  "spans": [
+   [
+    555,
+    2046
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "560.A": {
+    "children_minimum": 1
+   }
+  }
+ },
+ "761": {
+  "id": "PJ_CH_94ce612ba9636ac9",
+  "p": "B m courier;A m contact;D m driver;C m apartment_contact;E m organizer;other u unidentified_visitor",
+  "note": "21×10 plus 8×25 g. A crossed on foot. D arrest reported, unconfirmed. Add return, chase and B/C arrests. No traffic control. C appeal.",
+  "spans": [
+   [
+    993,
+    2503
+   ]
+  ]
+ },
+ "806": {
+  "id": "PJ_CH_a9505c69536423ed",
+  "p": "X m suspect;A m injured_friend;other u roommate",
+  "note": "Missing tobacco, no theft established. A first aggressive. Scissors ~7 cm, track ~9.4 cm. Preserve difference. Drain removed three days. C appeal.",
+  "spans": [
+   [
+    16,
+    1763
+   ]
+  ],
+  "kind": "assault_during_dispute"
+ },
+ "813": {
+  "id": "PJ_CH_ad8ee4ea885cf849",
+  "p": "X m supplier;A m organizer;C m former_partner;D u seller;G u seller;B u seller;E m courier",
+  "note": "Restore early 200 g joint sales, split and later 955 g group sales. E three trips total 447 includes 181 seized. X share 153 pure once. Do not add overlapping amounts. C appeal.",
+  "spans": [
+   [
+    529,
+    2446
+   ]
+  ]
+ },
+ "879": {
+  "id": "PJ_CH_d05c6d9eb4bbcbec",
+  "p": "X m husband_suspect;A f injured_wife;D m deceased_man;caller m colleague",
+  "note": "Restore July confinement, August separation and Sept deadline. Call unverified. D died at scene after 32 wounds, A nonfatal injuries. No C.",
+  "spans": [
+   [
+    445,
+    2095
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "879.X": {
+    "marital_status_ar": "منفصل عن زوجته"
+   },
+   "879.A": {
+    "marital_status_ar": "منفصلة عن زوجها"
+   }
+  }
+ },
+ "922": {
+  "id": "PJ_CH_ee23bfb2e2e15dc2",
+  "p": "X f driver;A m parking_officer",
+  "note": "Restore contact with left leg and right foot, no injury. Ticket obtained later, complaint same day. Alleged interference, no intent inferred. C remand.",
+  "spans": [
+   [
+    1216,
+    2476
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "parking_enforcement_vehicle_contact",
+  "accident": false
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "457": {
+  "id": "SR_CH_ea831402dae9849c",
+  "p": "A m54 driver;truck u trailing_driver;others u three_drivers;W m treating_doctor;doctor m neuropsychiatrist",
+  "note": "Car remained drivable. Restore delayed Jan 15 care, Jan 22 admission and later whiplash assessment. Long-term cause disputed, no scene evacuation. C benefits.",
+  "spans": [
+   [
+    247,
+    1910
+   ]
+  ],
+  "profile": {
+   "457.A": {
+    "birth_year": 1946,
+    "profession": "مساعد بستاني"
+   }
+  }
+ },
+ "489": {
+  "id": "SR_CH_fd43a30a143aa5b1",
+  "p": "driver m truck_driver;customs u inspectors;representatives u cargo_inspectors",
+  "note": "One of three trucks overturned, unusable. Damage documented later, inspection dated Nov 11 versus takeover Nov 12. No injury information. Negligence alleged only. C civil.",
+  "spans": [
+   [
+    1335,
+    2651
+   ]
+  ]
+ },
+ "528": {
+  "id": "PJ_CH_11c97e81cfb34b9b",
+  "p": "X m driver_suspect;A f targeted_neighbor;son b5 targeted_son;daughters v two_daughters;B m message_recipient",
+  "note": "Restore two entries, Sept assault and Oct 18 van threat despite licence withdrawal. Mother and son forced aside without reported vehicle impact. C dispute.",
+  "spans": [
+   [
+    2112,
+    4849
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "deliberate_vehicle_threat",
+  "accident": false,
+  "profile": {
+   "528.X": {
+    "profession": "بواب وشريك في ملكية العمارة"
+   }
+  }
+ },
+ "632": {
+  "id": "PJ_CH_4e046b9171578c49",
+  "p": "Y m18 suspected_attacker;Z m59 deceased_victim;X m19 learner_driver_accomplice",
+  "note": "Restore tension and warning, victim alive during transport by learner without qualified companion. Y alone inflicted fatal wounds. X later cleaned and received 600 of suspected stolen funds. C discusses intent.",
+  "spans": [
+   [
+    354,
+    3608
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "unauthorized_driving_during_abduction",
+  "accident": false,
+  "profile": {
+   "632.Z": {
+    "birth_year": 1943,
+    "marital_status_ar": "متزوج وأب وجد"
+   },
+   "632.Y": {
+    "birth_year": 1984
+   },
+   "632.X": {
+    "birth_year": 1983
+   }
+  }
+ },
+ "658": {
+  "id": "PJ_CH_5bed1e3d12598904",
+  "p": "P m mother_partner_suspect;T v11 reporting_child;mother f victim;brother b older_brother;educator f disclosure_recipient",
+  "note": "Restore household relationship, reported 1997 sexual assault aged 11 and October 2000 disclosure. Separate from physical violence. Use non-graphic reporting and no child identifiers. C sentence.",
+  "spans": [
+   [
+    1768,
+    3756
+   ],
+   [
+    3883,
+    4783
+   ]
+  ]
+ },
+ "667": {
+  "id": "PJ_CH_5ff53ea67f337e6a",
+  "p": "A m35 suspect;B f mother_partner;I v12 deceased_child;older v older_daughter;police u discovery_officers",
+  "note": "Restore concealment, delayed return around midnight and Aug 24 discovery. Parked taxi timing only. Earlier partners separate. Allegations contested C. Use non-graphic description.",
+  "spans": [
+   [
+    2674,
+    3804
+   ]
+  ],
+  "profile": {
+   "667.A": {
+    "birth_year": 1976,
+    "profession": "سائق سيارة أجرة"
+   }
+  }
+ },
+ "711": {
+  "id": "PJ_CH_765aebe241866ce1",
+  "p": "A m31 suspect;B f complainant;E f earwitness;friends f two_companions;doctors u clinicians",
+  "note": "Night Aug 25–26. Agreement to enter not consent. E heard refusal. Add exam, limited DNA findings and ethanol estimate 2.2–3 g/kg. No definitive forensic proof of anal penetration. C challenge.",
+  "spans": [
+   [
+    1139,
+    5713
+   ]
+  ],
+  "profile": {
+   "711.A": {
+    "birth_year": 1985
+   }
+  }
+ },
+ "800": {
+  "id": "PJ_CH_a77d72fc197a797f",
+  "p": "X m suspect;B m injured_victim;nephew m targeted_intervener",
+  "note": "Debt alleged. Three strikes. Restore blade hitting shopping bag and flight. No nephew injury specified. C treatment.",
+  "spans": [
+   [
+    791,
+    1964
+   ]
+  ]
+ },
+ "848": {
+  "id": "PJ_CH_bbeea0dd8e962e44",
+  "p": "X m44 supplier;A m deceased_buyer;B u young_male_companion;doctor f forensic_doctor",
+  "note": "Add morning messages and hospital inquiry, death discovered 11:45 vs forensic window 7–13. Mixed intoxication, no alcohol. Tablets supplied not quantity consumed. Exclude 2014 transactions. C disputes.",
+  "spans": [
+   [
+    1728,
+    5522
+   ]
+  ],
+  "cat": null,
+  "kind": "fatal_intoxication_and_drug_supply",
+  "profile": {
+   "848.B": {
+    "gender": "male"
+   },
+   "848.X": {
+    "birth_year": 1968
+   }
+  }
+ },
+ "865": {
+  "id": "PJ_CH_c47ba4e3a9c027e3",
+  "p": "X m50 suspected_participant;Y m30 suspected_participant;others u two_accomplices;guide u phone_coordinator;A m injured_husband;B f injured_wife",
+  "note": "Three inside, fourth in car, fifth guiding remotely. Individual assignments unknown. Eye bleeding A only. C sentence, D disputes participation. Family details at later proceedings.",
+  "spans": [
+   [
+    3664,
+    5279
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "865.X": {
+    "birth_year": 1959,
+    "marital_status_ar": "متزوج",
+    "children_count": 2
+   },
+   "865.Y": {
+    "birth_year": 1979,
+    "marital_status_ar": "متزوج",
+    "children_count": 3,
+    "profession": "مركّب أرضيات خشبية"
+   }
+  }
+ }
+}

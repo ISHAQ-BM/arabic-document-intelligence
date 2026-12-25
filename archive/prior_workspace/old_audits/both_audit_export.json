@@ -1,0 +1,11 @@
+{
+  "source": "both_audit.csv",
+  "count": 0,
+  "columns": [
+    "id",
+    "kind",
+    "report_value",
+    "fact_value"
+  ],
+  "records": []
+}

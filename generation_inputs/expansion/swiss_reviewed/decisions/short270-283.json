@@ -1,0 +1,220 @@
+{
+ "327": {
+  "id": "SR_CH_9a123ef1f1986159",
+  "p": "W m40 injured_driver;wife f spouse",
+  "note": "Rear collision direction unspecified. Immediate neck pain and tinnitus. Wife describes mood as usual. No link to 1987 foot trauma. C pension.",
+  "spans": [
+   [
+    195,
+    628
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "327.W": {
+    "birth_year": 1963,
+    "profession": "بدون عمل",
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "423": {
+  "id": "SR_CH_d75671d81ce66ee7",
+  "p": "X m33 driver;other u joining_motorist",
+  "note": "Exclude past drunk driving. 70–80 km/h summer tyres moved left onto slush, struck median twice. Snow, no lighting. C licence.",
+  "spans": [
+   [
+    360,
+    389
+   ],
+   [
+    449,
+    1108
+   ]
+  ],
+  "profile": {
+   "423.X": {
+    "birth_year": 1967
+   }
+  }
+ },
+ "531": {
+  "id": "PJ_CH_1367b7cfc32e4aba",
+  "p": "A.X m lender_and_assailant;B.X m brother_who_stabbed;C m injured_debtor;D m borrower;sister f sick_relative",
+  "note": "Restore Feb 3 setting, 300 debt and ammunition. B.X stabbed twice, A.X punched. D separate loans at monthly rates. B six rounds possessed, C refers to one only in plea. Baton stored in vehicle.",
+  "spans": [
+   [
+    1540,
+    2757
+   ]
+  ]
+ },
+ "535": {
+  "id": "PJ_CH_1513591e84af3859",
+  "p": "A m alleged_seller;B m buyer_and_witness;observer m observing_officer;others u arresting_officers",
+  "note": "Restore meeting, surveillance and later signed retraction. 9.5 g cocaine on B, marijuana and money on A. No direct certainty about sale, pressure allegation disputed. C revision.",
+  "spans": [
+   [
+    451,
+    1101
+   ],
+   [
+    1214,
+    1663
+   ],
+   [
+    2514,
+    2897
+   ]
+  ]
+ },
+ "554": {
+  "id": "PJ_CH_1e0a435776f93683",
+  "p": "X m absent_rifle_owner;Y m shooter;C m deceased_guest;E m host;brother m absent_roommate",
+  "note": "Owner and brother away. Y handled weapon, C fatally struck in chest. Seven rounds initially. Omit masked service dates. C owner contests liability.",
+  "spans": [
+   [
+    1269,
+    2690
+   ]
+  ]
+ },
+ "561": {
+  "id": "PJ_CH_2048d80dba0e064b",
+  "p": "X m driver_and_custodian;A m recipient;seller m supplier",
+  "note": "Restore chronology. Road transport 4 kg in trunk, friend took delivery. Knowledge on return inferred. 300 g returned March 26 possibly different origin. No invented stop. C appeals.",
+  "spans": [
+   [
+    1084,
+    1320
+   ],
+   [
+    1514,
+    1791
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "drug_transport_by_road",
+  "accident": false
+ },
+ "691": {
+  "id": "PJ_CH_6d7180af1a03f1bb",
+  "p": "X m alleged_assailant;A m injured_complainant;B f forensic_physician;C m forensic_physician",
+  "note": "Restore complaint and April expert findings. Left lower chest superficial sutured wound, three layers cut, no actual danger to life, tool uncertain. Complaint later withdrawn. C disputes.",
+  "spans": [
+   [
+    838,
+    1333
+   ],
+   [
+    1469,
+    2566
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "691.B": 45,
+   "691.C": 30
+  }
+ },
+ "713": {
+  "id": "PJ_CH_7917558fa6253996",
+  "p": "X m39 suspected_seller",
+  "note": "At least 837 g gross incl ≥234 g pure cocaine plus ≥15 g marijuana, sold OR prepared for sale. June arrest. Job since Feb 2017. Marriage ongoing then. C expulsion.",
+  "spans": [
+   [
+    1618,
+    1649
+   ],
+   [
+    2354,
+    2560
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "713.X": {
+    "birth_year": 1977,
+    "profession": "عامل نظافة بلدية",
+    "marital_status_ar": "متزوج",
+    "children_count": 2
+   }
+  }
+ },
+ "721": {
+  "id": "PJ_CH_7fe716b3c1d967b4",
+  "p": "X m alleged_organizer;C m ticket_seller;E u permit_holder;D m buyer;G u buyer;H u buyer;I u tenant_intermediary",
+  "note": "Restore three exchanges, 15000, 13000 paid of 25000, 30500 and 3050 commission. F alias of C, E identity on permit. A outlet operator. X role disputed, C appeals.",
+  "spans": [
+   [
+    894,
+    2564
+   ]
+  ]
+ },
+ "881": {
+  "id": "PJ_CH_d11e841a60c4fdc1",
+  "p": "A m porsche_owner;X m facilitator_and_interpreter;B m van_passenger;father m van_driver;D u cayenne_buyer;E m cayenne_keeper",
+  "note": "Restore planned May 22 reversing collision and Aug 30 claim. CHF 37000 payout and 5000 fee. Different car reported stolen after sale. X role disputed especially second case. C contests.",
+  "spans": [
+   [
+    16,
+    1743
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "staged_collision_for_insurance",
+  "accident": true,
+  "ages": {
+   "881.B": 31,
+   "881.father": 57
+  }
+ },
+ "907": {
+  "id": "PJ_CH_e5239427b71bf17a",
+  "p": "B m suspected_stabber;D m injured_participant;guard f security_worker;friends u two_companions_of_B;others u two_companions_of_D",
+  "note": "Initial exchange, then parking exit confrontation. B companion broke window. Two stabs to D, emergency operation. Remove duplicate. C sentence.",
+  "spans": [
+   [
+    29,
+    1334
+   ]
+  ]
+ },
+ "914": {
+  "id": "PJ_CH_ea2aad53bbc98730",
+  "p": "X m former_partner_suspect;A f victim;B m extortion_target;C u recorder_and_lure;D u armed_accomplice;E u accomplice;F m injured_friend;wife f wife_of_B",
+  "note": "Restore motive. Jan 24 recording, Jan 26 assaults and demand EUR 100000 in 20000 instalments. No payment established. D calls E meeting. C sentencing.",
+  "spans": [
+   [
+    811,
+    2544
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "914.B": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "940": {
+  "id": "PJ_CH_f8ebc187d8ada544",
+  "p": "X m suspect;A m injured_complainant;others u group_members",
+  "note": "Restore prior consumption, residence status, Aug 4 arrest and Aug 5 complaint. Different man approached first. 2 cm surface vs 6 cm deep track. C contests intent and use. No intoxication inference.",
+  "spans": [
+   [
+    451,
+    600
+   ],
+   [
+    655,
+    2352
+   ]
+  ]
+ }
+}

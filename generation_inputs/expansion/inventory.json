@@ -1,0 +1,319 @@
+{
+  "reserved": {
+    "original": 2400,
+    "generation_inputs/input_sr.json": 553,
+    "generation_inputs/input_pj.json": 810,
+    "generation_inputs/input_both.json": 1022,
+    "audits/pending_inputs.json": 15,
+    "distinct": 2400
+  },
+  "china": {
+    "files": {
+      "exercise_contest_train-00000-of-00001.parquet": 154592,
+      "first_stage_train-00000-of-00004.parquet": 427714,
+      "first_stage_train-00001-of-00004.parquet": 427714,
+      "first_stage_train-00002-of-00004.parquet": 427714,
+      "first_stage_train-00003-of-00004.parquet": 427714,
+      "exercise_contest_test-00000-of-00001.parquet": 32508,
+      "exercise_contest_valid-00000-of-00001.parquet": 17131,
+      "final_test-00000-of-00001.parquet": 35922,
+      "first_stage_test-00000-of-00001.parquet": 217016
+    },
+    "reasons": {
+      "ambiguous_class": 281621,
+      "weak_context": 201232,
+      "prior_clause": 30895,
+      "length": 43948,
+      "prior": 2729,
+      "duplicate": 92368,
+      "outside_scope": 305865
+    },
+    "eligible": {
+      "PJ/assault": 124006,
+      "PJ/theft": 318853,
+      "PJ/drugs": 171287,
+      "BOTH/unlicensed": 14631,
+      "PJ/fraud": 46485,
+      "BOTH/control_alcohol": 160636,
+      "PJ/weapons": 17700,
+      "PJ/robbery": 19728,
+      "PJ/forgery": 5973,
+      "PJ/public_order": 19882,
+      "PJ/damage": 6401,
+      "PJ/gambling": 24000,
+      "PJ/abduction": 3837,
+      "BOTH/alcohol": 127165,
+      "PJ/fire": 8710,
+      "BOTH/flight": 29651,
+      "PJ/extortion": 4081,
+      "PJ/bribery": 15558,
+      "PJ/homicide": 5914,
+      "BOTH/wrong_way": 1415,
+      "BOTH/control_flight": 812,
+      "BOTH/drugs": 80,
+      "BOTH/control_unlicensed": 873,
+      "SR/bicycle": 5121,
+      "SR/collision": 5816,
+      "SR/electric_cycle": 16644,
+      "SR/pedestrian": 20171,
+      "SR/motorcycle": 14511,
+      "SR/truck": 10660,
+      "SR/tractor": 1279,
+      "SR/bus": 6020,
+      "BOTH/false_documents": 744,
+      "SR/single_vehicle": 596,
+      "BOTH/control_false_documents": 40,
+      "BOTH/control_hazardous_goods": 55,
+      "BOTH/control_wrong_way": 12,
+      "BOTH/control_evading_control": 12,
+      "BOTH/control_drugs": 3,
+      "BOTH/hazardous_goods": 2,
+      "BOTH/evading_control": 3
+    },
+    "moved_post_crash_assault": 1,
+    "moved_forged_licence": 4
+  },
+  "swiss": {
+    "languages": {
+      "de": 49888,
+      "fr": 31094,
+      "it": 4292
+    },
+    "areas": {
+      "insurance law": 11142,
+      "public law": 22279,
+      "civil law": 16319,
+      "penal law": 19673,
+      "other": 398,
+      "social law": 15463
+    },
+    "sections": {
+      "A": 81948,
+      "B": 81724,
+      "C": 74795,
+      "D": 21589,
+      "E": 7675,
+      "F": 2790
+    },
+    "reasons": {
+      "no_single_event_run": 65594,
+      "no_clean_passage": 17472,
+      "distant_signals": 26,
+      "duplicate": 808,
+      "weak_context": 137,
+      "possible_missing_outcome": 15,
+      "possible_mixed": 30
+    },
+    "eligible": {
+      "SR/collision": 596,
+      "PJ/property": 95,
+      "BOTH/alcohol": 45,
+      "BOTH/drugs": 5,
+      "PJ/drugs": 133,
+      "PJ/violence": 260,
+      "BOTH/control_alcohol": 13,
+      "PJ/threats": 27,
+      "BOTH/control_drugs": 9,
+      "BOTH/wrong_way": 3,
+      "PJ/arson": 2,
+      "BOTH/control_flight": 1,
+      "BOTH/flight": 3
+    },
+    "files": {
+      "sources/swiss_judgment_prediction/train.jsonl": 59709,
+      "sources/swiss_judgment_prediction/val.jsonl": 8208,
+      "sources/swiss_judgment_prediction/test.jsonl": 17357
+    },
+    "sr_context_override": 9
+  },
+  "outputs": {
+    "cail2018/input_pj.json": {
+      "count": 2148,
+      "language": {
+        "zh-CN": 2148
+      },
+      "split": {
+        "first_stage_train": 1547,
+        "first_stage_test": 204,
+        "final_test": 37,
+        "exercise_contest_train": 352,
+        "exercise_contest_test": 6,
+        "exercise_contest_valid": 2
+      },
+      "section": {
+        "fact": 2148
+      },
+      "style": {
+        "PJ_LED": 2148
+      },
+      "kind": {
+        "assault": 156,
+        "theft": 166,
+        "drugs": 168,
+        "fraud": 144,
+        "weapons": 139,
+        "robbery": 156,
+        "forgery": 132,
+        "public_order": 138,
+        "damage": 153,
+        "gambling": 142,
+        "abduction": 125,
+        "fire": 150,
+        "extortion": 139,
+        "bribery": 99,
+        "homicide": 141
+      }
+    },
+    "cail2018/input_both.json": {
+      "count": 1332,
+      "language": {
+        "zh-CN": 1332
+      },
+      "split": {
+        "first_stage_train": 1145,
+        "first_stage_test": 152,
+        "exercise_contest_train": 12,
+        "final_test": 23
+      },
+      "section": {
+        "fact": 1332
+      },
+      "style": {
+        "SR_LED": 713,
+        "PJ_LED": 619
+      },
+      "kind": {
+        "post_crash_assault": 1,
+        "unlicensed": 145,
+        "control_alcohol": 218,
+        "control_false_documents": 31,
+        "alcohol": 154,
+        "flight": 125,
+        "wrong_way": 140,
+        "control_flight": 148,
+        "drugs": 26,
+        "control_unlicensed": 181,
+        "false_documents": 117,
+        "control_hazardous_goods": 28,
+        "control_wrong_way": 6,
+        "control_evading_control": 7,
+        "hazardous_goods": 2,
+        "evading_control": 3
+      }
+    },
+    "cail2018/input_sr.json": {
+      "count": 1672,
+      "language": {
+        "zh-CN": 1672
+      },
+      "split": {
+        "first_stage_train": 1461,
+        "first_stage_test": 179,
+        "final_test": 20,
+        "exercise_contest_train": 12
+      },
+      "section": {
+        "fact": 1672
+      },
+      "style": {
+        "SR_LED": 1672
+      },
+      "kind": {
+        "bicycle": 178,
+        "collision": 191,
+        "electric_cycle": 189,
+        "pedestrian": 156,
+        "motorcycle": 176,
+        "truck": 201,
+        "tractor": 178,
+        "bus": 184,
+        "single_vehicle": 219
+      }
+    },
+    "swiss/input_sr.json": {
+      "count": 427,
+      "language": {
+        "de": 300,
+        "fr": 116,
+        "it": 11
+      },
+      "split": {
+        "train": 323,
+        "test": 67,
+        "val": 37
+      },
+      "section": {
+        "A": 398,
+        "B": 29
+      },
+      "style": {
+        "SR_LED": 427
+      },
+      "kind": {
+        "collision": 427
+      }
+    },
+    "swiss/input_pj.json": {
+      "count": 456,
+      "language": {
+        "de": 165,
+        "fr": 288,
+        "it": 3
+      },
+      "split": {
+        "train": 284,
+        "val": 51,
+        "test": 121
+      },
+      "section": {
+        "A": 266,
+        "B": 190
+      },
+      "style": {
+        "PJ_LED": 456
+      },
+      "kind": {
+        "property": 88,
+        "drugs": 116,
+        "violence": 226,
+        "threats": 24,
+        "arson": 2
+      }
+    },
+    "swiss/input_both.json": {
+      "count": 67,
+      "language": {
+        "de": 43,
+        "fr": 23,
+        "it": 1
+      },
+      "split": {
+        "train": 45,
+        "val": 9,
+        "test": 13
+      },
+      "section": {
+        "A": 57,
+        "B": 10
+      },
+      "style": {
+        "SR_LED": 48,
+        "PJ_LED": 19
+      },
+      "kind": {
+        "alcohol": 38,
+        "drugs": 4,
+        "control_alcohol": 10,
+        "control_drugs": 8,
+        "wrong_way": 3,
+        "control_flight": 1,
+        "flight": 3
+      }
+    }
+  },
+  "final_filter": {
+    "quality_or_continuity": 4848,
+    "inverted_dates": 1,
+    "shared_passage": 112
+  }
+}

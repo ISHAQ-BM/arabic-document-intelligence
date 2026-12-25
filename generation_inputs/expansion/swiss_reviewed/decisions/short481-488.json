@@ -1,0 +1,168 @@
+{
+ "430": {
+  "id": "SR_CH_dbfae1eca72882c2",
+  "p": "A m injured_driver;other u oncoming_driver;I m treating_surgeon;M m expert_surgeon",
+  "note": "Aug 16 2008 driver, left front impact. Add surgery dates Aug 25 and 29. Back symptoms pre-existing, nerve link uncertain. Separate Nov 2011 passenger rear-end confirmed by C, do not merge.",
+  "spans": [
+   [
+    4023,
+    4748
+   ],
+   [
+    5950,
+    6274
+   ]
+  ],
+  "profile": {
+   "430.A": {
+    "profession": "مسير مطعم وخدمات إطعام"
+   },
+   "430.I": {
+    "profession": "جرّاح عظام"
+   },
+   "430.M": {
+    "profession": "جرّاح عظام"
+   }
+  }
+ },
+ "533": {
+  "id": "PJ_CH_143e32e47ce260f3",
+  "p": "X m34 suspect;Y f deceased_fiancee",
+  "note": "Restore named pair. May 10 death once, after transfer. Pregnancy context, no separate death inferred. C psychiatric, 2003 threats against stepdaughter distinct.",
+  "spans": [
+   [
+    554,
+    1097
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "533.X": {
+    "birth_year": 1964,
+    "marital_status_ar": "مطلق ومخطوب",
+    "training_ar": "تكوين في الكهرباء"
+   }
+  },
+  "ages": {
+   "533.Y": 31
+  }
+ },
+ "625": {
+  "id": "PJ_CH_48a3016c3052882c",
+  "p": "X m24 suspected_supplier;A m retailer;B m retailer_buyer;E f partner_money_handler;C m recipient;drivers u two_paid_drivers;police u investigators",
+  "note": "Age at Feb 1999 interception. B alias Z. Estimated ≥10 kg vs admission 2570 g including 600 returned. Do not sum overlapping lots. Prometryne in one sample. C confirmation.",
+  "spans": [
+   [
+    676,
+    1283
+   ],
+   [
+    1338,
+    2677
+   ],
+   [
+    2908,
+    3207
+   ],
+   [
+    3590,
+    3702
+   ],
+   [
+    4048,
+    4298
+   ],
+   [
+    9754,
+    9821
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "625.X": {
+    "birth_date": "25/08/1974",
+    "marital_status_ar": "أعزب"
+   },
+   "625.B": {
+    "alias": "Z._"
+   }
+  }
+ },
+ "654": {
+  "id": "PJ_CH_580c4715ee8ad1e2",
+  "p": "X f daughter_suspect;A f injured_mother",
+  "note": "Restore Aug 14 arrest. About 20 blows, at least 20 lesions. July unlicensed car use after entry separate from August attack. C treatment.",
+  "spans": [
+   [
+    1581,
+    1965
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "654.X": 34,
+   "654.A": 60
+  }
+ },
+ "772": {
+  "id": "PJ_CH_9894fc13abc5b1fe",
+  "p": "X m suspect;A v6 child_victim;B v11 child_victim;C v10 child_target;girls v five_child_targets;children n two_children;roommate m returning_roommate;medics u examiners",
+  "note": "Restore storage, A repeated incidents from 2007, B April 2011 confinement, escape and exam, C refusal, five unsuccessful approaches July 2012 and cabin finds. Ages at first year each. Claimed jobs false. C assessment. Anonymous, non-graphic summaries only.",
+  "spans": [
+   [
+    1559,
+    7966
+   ]
+  ],
+  "cat": null,
+  "kind": "child_sexual_abuse_and_confinement",
+  "ages": {
+   "772.X": 43
+  },
+  "profile": {
+   "772.X": {
+    "children_minimum": 2
+   },
+   "772.A": {
+    "birth_year": 2000
+   },
+   "772.B": {
+    "birth_year": 1999
+   },
+   "772.C": {
+    "birth_year": 2000
+   }
+  }
+ },
+ "819": {
+  "id": "PJ_CH_aefe62d491c62c28",
+  "p": "X m54 physician_suspect;C f patient;G f patient;F f patient;D f patient;H f patient;E f patient;B f patient;A f patient_victim;nurse f knocked;I m forensic_expert",
+  "note": "Restore eight patient accounts, separately attributed. H undated, A third consultation Jan 19 2002, age of X then. Nurse knocked, not identified as eyewitness. Expert findings once, non-graphic summaries. C appeal.",
+  "spans": [
+   [
+    1229,
+    9478
+   ]
+  ],
+  "profile": {
+   "819.X": {
+    "birth_year": 1947,
+    "profession": "طبيب عام بالعيادة"
+   }
+  }
+ },
+ "868": {
+  "id": "PJ_CH_c54c9fc5d1cca0d4",
+  "p": "X m suspect;stranger m threatened_person",
+  "note": "University knife threat Feb 15. Police or intelligence affiliation a belief only. No attack or injury specified. C concerns later confinement.",
+  "spans": [
+   [
+    1006,
+    1217
+   ]
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "454": {
+  "id": "SR_CH_e9aa5144015c4f6f",
+  "p": "D m deceased_motorcyclist;X m taxi_driver;A f spouse_reference;B u child_reference;C u child_reference",
+  "note": "Motorcyclist lost control then fell and slid left before taxi contact. No intentional wrong-way movement or taxi fault established. B/C family off scene.",
+  "spans": [
+   [
+    10,
+    358
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "454.D": {
+    "marital_status_ar": "متزوج",
+    "children_minimum": 2
+   },
+   "454.X": {
+    "profession": "سائق سيارة أجرة"
+   }
+  }
+ },
+ "478": {
+  "id": "SR_CH_f8bf66f17ab22c2d",
+  "p": "K m45 injured_front_passenger;wife f driver;first n child_passenger;second n child_passenger;S m examining_doctor",
+  "note": "Restore four precautionary transfers, same-day release. Only K diagnosed. Negative x-ray, pain treatment and incapacity through Aug 5. C insurance.",
+  "spans": [
+   [
+    262,
+    1227
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "478.K": {
+    "birth_year": 1959,
+    "profession": "مساعد رعاية في دار للمسنين",
+    "marital_status_ar": "متزوج",
+    "children_count": 2
+   }
+  }
+ },
+ "543": {
+  "id": "PJ_CH_1a60d8a896aaac2a",
+  "p": "H m later_participant;A m initial_attacker;B m injured_victim;C u attacker;D m held_B_during_assault;E u pursuer;staff u intervening_staff;motorist f arriving_motorist",
+  "note": "Restore pursuit, trip and renewed attack. D held B, H kicked leg once, E followed. Injuries and recovery. H use separate, no inferred impairment. C sentence.",
+  "spans": [
+   [
+    497,
+    1672
+   ],
+   [
+    1734,
+    1774
+   ],
+   [
+    1937,
+    2053
+   ]
+  ]
+ },
+ "576": {
+  "id": "PJ_CH_2c4e386e9ca57f2b",
+  "p": "A f mother_present;B b minor_victim;C m organizer_contact;D u accompanying_person;E u attacker;F m son_of_C_attacker",
+  "note": "July 9 warning C,D,E. July 10 F and E assaulted B in mother's presence. B reported. C section addresses disputed maternal role. No assertion mother struck.",
+  "spans": [
+   [
+    10,
+    977
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "576.A": 41,
+   "576.C": 53,
+   "576.F": 24
+  },
+  "profile": {
+   "576.A": {
+    "children_minimum": 1
+   },
+   "576.C": {
+    "children_minimum": 1
+   }
+  }
+ },
+ "716": {
+  "id": "PJ_CH_7b8318011d5136e5",
+  "p": "Y m fire_system_representative;D f deceased_fire_victim;A.A f injured_escapee;A.B u injured_escapee;X m director_reference",
+  "note": "Restore fatal burns and two injured jumping out. December false alarm distinct. Group 8 deactivated accidentally, siren cause unknown. No attribution of arson to Y or certainty of prevention. C contested.",
+  "spans": [
+   [
+    16,
+    1871
+   ]
+  ]
+ },
+ "723": {
+  "id": "PJ_CH_8103645ceb64bee4",
+  "p": "X m former_partner_suspect;B f victim;A m injured_partner",
+  "note": "B struck in face. A avoided some blows, at least two to body. Both confined 20–30 min. Only B escape detailed. No C.",
+  "spans": [
+   [
+    1056,
+    2019
+   ]
+  ]
+ },
+ "814": {
+  "id": "PJ_CH_adb4596f8fe59ecc",
+  "p": "X m suspect;partner f accomplice;B m threatened_person;H m injured_bystander",
+  "note": "February jewellery theft and abandoned warehouse attempt once. March loaded magazine but chambering later, discharge struck H in foot. C duplicate appeal.",
+  "spans": [
+   [
+    29,
+    1296
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "814.X": 21
+  }
+ },
+ "858": {
+  "id": "PJ_CH_bf869a48e49bc167",
+  "p": "X m glass_thrower;B m head_injury_victim;C u stab_victim;other u unidentified_stabbing_role",
+  "note": "B 0.3 cm glass wound, C 1.8 cm back wound, prompt care prevented concrete life danger. Stabber not explicitly named, do not assume a distinct additional person. C contests.",
+  "spans": [
+   [
+    1077,
+    2029
+   ]
+  ]
+ },
+ "901": {
+  "id": "PJ_CH_e130d770b7276294",
+  "p": "A m suspect;C m injured_intervener",
+  "note": "Restore admission restrictions, detention interval and drug use. Nov 26 theft distinct from Dec 14. Knife threat timing unclear relative to handcuffs. No officer role inferred. C sentence.",
+  "spans": [
+   [
+    962,
+    2320
+   ]
+  ]
+ }
+}

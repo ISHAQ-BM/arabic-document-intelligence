@@ -1,0 +1,35 @@
+checked: 300
+with issues: 33
+6 SRPJ_000006 | commune not تيقـزيرت
+11 SRPJ_000011 | rollover claim
+16 SRPJ_000016 | header injured 0 vs facts 1
+25 SRPJ_000025 | header injured 2 vs facts 1; block injured 2 vs facts 1
+28 SRPJ_000028 | victims not named in report; pedestrian claim
+54 SRPJ_000054 | header injured 2 vs facts 1
+70 SRPJ_000070 | header deaths 2 vs facts 0
+72 SRPJ_000072 | header deaths 2 vs facts 1
+75 SRPJ_000075 | header injured 3 vs facts 4
+78 SRPJ_000078 | header deaths 2 vs facts 1
+81 SRPJ_000081 | pedestrian claim
+84 SRPJ_000084 | commune not بوزقــن
+96 SRPJ_000096 | header deaths 2 vs facts 1
+101 SRPJ_000101 | header deaths 2 vs facts 1
+111 SRPJ_000111 | header deaths 2 vs facts 1
+116 SRPJ_000116 | victims not named in report
+122 SRPJ_000122 | header injured 2 vs facts 1; block injured 2 vs facts 1
+126 SRPJ_000126 | commune not إفليـــسن
+137 SRPJ_000137 | header deaths 4 vs facts 0; header injured 2 vs facts 1; victims not named in report
+143 SRPJ_000143 | header deaths 2 vs facts 1
+146 SRPJ_000146 | header deaths 2 vs facts 1
+151 SRPJ_000151 | header deaths 3 vs facts 1
+163 SRPJ_000163 | commune not صوامـــع
+177 SRPJ_000177 | header deaths 2 vs facts 0
+178 SRPJ_000178 | header deaths 2 vs facts 1
+185 SRPJ_000185 | blood 59.61 never quoted
+201 SRPJ_000201 | collision claim
+204 SRPJ_000204 | times ['22:00'] vs facts ['23:35']
+212 SRPJ_000212 | alcohol 92 not in facts ['0.92']
+227 SRPJ_000227 | dates ['27/08/2016'] vs facts ['02/09/2016', '26/08/2016']
+246 SRPJ_000246 | collision claim
+256 SRPJ_000256 | collision claim
+260 SRPJ_000260 | rollover claim

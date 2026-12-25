@@ -1,0 +1,625 @@
+{
+ "167": {
+  "id": "SR_CH_39e3d01b536785dc",
+  "p": "X m driver;first u oncoming_driver;second u oncoming_driver",
+  "note": "Two oncoming vehicles. B references speed and control, no speed figure or injury stated. C contests gravity.",
+  "spans": [
+   [
+    16,
+    196
+   ]
+  ]
+ },
+ "175": {
+  "id": "SR_CH_3ef5f9f71c883ac0",
+  "p": "X m driver;Y v7 deceased_child_pedestrian",
+  "note": "Age seven. At least 58 km/h, stopped bus partly across crossing. Emergency braking, thrown about 18 m, died in hospital. C appeal.",
+  "spans": [
+   [
+    10,
+    799
+   ]
+  ]
+ },
+ "187": {
+  "id": "SR_CH_43dfd76ef7cfc71c",
+  "p": "F m driver;E.X m deceased_two_wheeler_rider",
+  "note": "Excessive speed without number, loss of control 19h. Death 21h25 despite resuscitation. C parties not occupants.",
+  "spans": [
+   [
+    587,
+    862
+   ]
+  ]
+ },
+ "188": {
+  "id": "SR_CH_44e7dc76bd274a02",
+  "p": "X m driver;A m pedestrian",
+  "note": "Right side of pedestrian struck. C and D show injury liability disputed, no grade or injury count inferred.",
+  "spans": [
+   [
+    16,
+    245
+   ]
+  ]
+ },
+ "202": {
+  "id": "SR_CH_4e3be8c5e81a7aa5",
+  "p": "K m driver;passers u reporting_witnesses_group",
+  "note": "Left Porsche at scene knowing police notified. Returned inquiry days later. C distinguishes suspected test evasion from failure of duties, no test result.",
+  "spans": [
+   [
+    22,
+    526
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "crash_departure_suspected_test_evasion",
+  "accident": true
+ },
+ "210": {
+  "id": "SR_CH_5308095d0d57aa69",
+  "p": "Y m car_driver;X f seriously_injured_cyclist",
+  "note": "Intended right vs left turns at priority road junction. No C. Duplicated appeal text excluded.",
+  "spans": [
+   [
+    29,
+    470
+   ]
+  ]
+ },
+ "217": {
+  "id": "SR_CH_57ccf7215e16ee49",
+  "p": "X m driver",
+  "note": "10–15 m off road before steel support, car came to rest on driver side. B suggests fatigue only, no toxicology. C disputes.",
+  "spans": [
+   [
+    16,
+    456
+   ],
+   [
+    1048,
+    1093
+   ]
+  ]
+ },
+ "237": {
+  "id": "SR_CH_658f87678c9294e0",
+  "p": "A.X m passenger_pulled_handbrake;B.X f driver;daughter v3 rear_passenger",
+  "note": "Passenger interference at 120 km/h, 360 degree spin, rear hit right barrier. No unrelated counts. No C.",
+  "spans": [
+   [
+    650,
+    1056
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "passenger_interference_and_crash",
+  "accident": true,
+  "ages": {
+   "237.A.X": 33,
+   "237.B.X": 31
+  }
+ },
+ "248": {
+  "id": "SR_CH_6f03578ab4d0e1b6",
+  "p": "X f truck_driver;A m car_driver",
+  "note": "Turned left on green, truck rear right swung into car rear left. No C.",
+  "spans": [
+   [
+    440,
+    898
+   ]
+  ]
+ },
+ "285": {
+  "id": "SR_CH_84c9fca4a2a7bc78",
+  "p": "X m57 driver;A m injured_motorcyclist",
+  "note": "Failed to check signal, actual colour unknown. Double left arm fracture. C challenges liability.",
+  "spans": [
+   [
+    582,
+    983
+   ]
+  ],
+  "profile": {
+   "285.X": {
+    "birth_year": 1956,
+    "profession": "طبيب مستقل"
+   }
+  }
+ },
+ "302": {
+  "id": "SR_CH_8d1c63961b1b0647",
+  "p": "X m overtaking_driver;A m oncoming_driver;other u driver_ahead",
+  "note": "Deliberate rest area bypass. Lost control, crossed barrier, stopped in opposite lane then struck. C disputes gravity. No deliberate wrong-way driving claimed.",
+  "spans": [
+   [
+    16,
+    532
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "dangerous_bypass_and_collision",
+  "accident": true
+ },
+ "319": {
+  "id": "SR_CH_95baa4c79ca4b73e",
+  "p": "A m37 injured_driver;rear m following_driver",
+  "note": "Traffic queue, rear and front impact, mild cervical sprain. C corrected year is for benefits only.",
+  "spans": [
+   [
+    264,
+    578
+   ]
+  ],
+  "profile": {
+   "319.A": {
+    "birth_year": 1976,
+    "profession": "موظف في تجارة السيارات"
+   }
+  }
+ },
+ "341": {
+  "id": "SR_CH_a364157741099ebd",
+  "p": "X f driver;Y f injured_pedestrian",
+  "note": "Runner crossed left to right. Right shoulder and hip. Restore visibility and failure to stop at island. C contests.",
+  "spans": [
+   [
+    609,
+    1349
+   ]
+  ]
+ },
+ "365": {
+  "id": "SR_CH_b4ee40829c105670",
+  "p": "A m driver;D u truck_driver;front u vehicle_ahead_driver",
+  "note": "Emergency lane open for roadworks. Car 50 km/h veered right, truck 80 km/h struck rear right. C contests.",
+  "spans": [
+   [
+    396,
+    1083
+   ]
+  ]
+ },
+ "366": {
+  "id": "SR_CH_b4faa36a1e8b6ed4",
+  "p": "X m driver;other u oncoming_driver",
+  "note": "Four metre road. Restore alleged departure and inappropriate speed. C disputes speed specifically.",
+  "spans": [
+   [
+    16,
+    350
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "collision_and_alleged_departure",
+  "accident": true
+ },
+ "378": {
+  "id": "SR_CH_bd1e2a5d257f6f4d",
+  "p": "X m leading_driver;other m following_driver",
+  "note": "Braking without front traffic requiring it. Both cars damaged. No evidence for deliberate brake check. C disputes.",
+  "spans": [
+   [
+    16,
+    299
+   ]
+  ]
+ },
+ "379": {
+  "id": "SR_CH_bd2205e7e7ce935d",
+  "p": "X m driver;A f avoiding_cyclist;B f deceased_cyclist",
+  "note": "A avoided collision, B died later same day. B section identifies unfitness, cause unspecified. Do not invent drugs. Court dates inverted in C, crash date clear.",
+  "spans": [
+   [
+    16,
+    562
+   ],
+   [
+    727,
+    759
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "fatal_collision_driver_unfitness",
+  "accident": true
+ },
+ "397": {
+  "id": "SR_CH_c8edde1a4b268bd7",
+  "p": "A m car_driver;coach u coach_driver;cyclist u cyclist",
+  "note": "Car crossed solid line uphill on blind bend while coach overtook cyclist. Car and coach collided. C licence dispute.",
+  "spans": [
+   [
+    16,
+    388
+   ]
+  ]
+ },
+ "409": {
+  "id": "SR_CH_ceec5d5ceec9de8b",
+  "p": "A m32 following_driver;front u lead_driver;passenger v injured_passenger_in_lead_car",
+  "note": "November 1 collision. November 21 excess of 27 km/h was unrelated, do not import. C licence.",
+  "spans": [
+   [
+    16,
+    299
+   ]
+  ],
+  "profile": {
+   "409.A": {
+    "birth_year": 1983
+   }
+  }
+ },
+ "410": {
+  "id": "SR_CH_cf58f65f23bd4b8b",
+  "p": "A m driver;X f injured_motorcyclist",
+  "note": "A cancelled right turn after seeing restriction, continued straight. Neck and lumbar contusions. C seeks further inquiry.",
+  "spans": [
+   [
+    16,
+    649
+   ]
+  ]
+ },
+ "414": {
+  "id": "SR_CH_cffc5b0b98e799ae",
+  "p": "H b8 injured_child;father m legal_representative",
+  "note": "Fairground bumper car, dental luxations. Father represents child in C. Outside road and crime scope.",
+  "spans": [
+   [
+    127,
+    676
+   ]
+  ],
+  "cat": null,
+  "kind": "fairground_injury",
+  "hold": true,
+  "profile": {
+   "414.H": {
+    "birth_year": 1996
+   }
+  }
+ },
+ "415": {
+  "id": "SR_CH_d02b798d015006a8",
+  "p": "A m30 injured_motorcyclist;other u other_driver",
+  "note": "Cut off, multiple abrasions and contusions, right scaphoid fracture. No confirmed vehicle contact. C benefits.",
+  "spans": [
+   [
+    10,
+    452
+   ]
+  ],
+  "profile": {
+   "415.A": {
+    "birth_year": 1983,
+    "profession": "نادل"
+   }
+  }
+ },
+ "427": {
+  "id": "SR_CH_d8a6aaae31eda30a",
+  "p": "X m bus_driver;A m deceased_cyclist",
+  "note": "Restore date, route and bus with passenger trailer. Right rear of trailer struck cyclist, died June 13 after May 24 crash. C procedural.",
+  "spans": [
+   [
+    337,
+    889
+   ]
+  ],
+  "profile": {
+   "427.X": {
+    "profession": "سائق حافلة"
+   }
+  }
+ },
+ "448": {
+  "id": "SR_CH_e534241fb564e81c",
+  "p": "X f driver;A m other_driver",
+  "note": "Roundabout, A from left. Material damage only. C priority dispute.",
+  "spans": [
+   [
+    16,
+    350
+   ]
+  ]
+ },
+ "459": {
+  "id": "SR_CH_eb6b6c3ac5144429",
+  "p": "X m motorcyclist;others u overtaken_drivers_group",
+  "note": "Right-side pass of at least two vehicles, no impact. No C.",
+  "spans": [
+   [
+    29,
+    352
+   ]
+  ],
+  "cat": null,
+  "kind": "motorway_overtaking",
+  "accident": false
+ },
+ "484": {
+  "id": "SR_CH_fbc67550eeb5d503",
+  "p": "X m driver",
+  "note": "43 km/h over 120 after tolerance. No crash. C sentence.",
+  "spans": [
+   [
+    16,
+    259
+   ]
+  ],
+  "cat": null,
+  "kind": "speeding",
+  "accident": false
+ },
+ "553": {
+  "id": "PJ_CH_1d767925859c7a7c",
+  "p": "A m shooter;X m injured_person",
+  "note": "At A’s home, double barrel, left knee fused with permanent disability. Relationship unknown. B mentions self-defence. C disputes.",
+  "spans": [
+   [
+    16,
+    310
+   ]
+  ],
+  "cat": null,
+  "kind": "shotgun_injury"
+ },
+ "563": {
+  "id": "PJ_CH_21f4281c669cbfc8",
+  "p": "X m suspect",
+  "note": "Nine entries, including schools, two restaurants and sports facility. Multiple pairs per entry. C disputes counts.",
+  "spans": [
+   [
+    16,
+    235
+   ]
+  ]
+ },
+ "568": {
+  "id": "PJ_CH_24e4113b728e8399",
+  "p": "X m taxi_driver_suspect;Y f injured_person",
+  "note": "Taxi rank space dispute led to assault. Private parking trigger, no traffic enforcement. Three months predicted recovery only. C appeal.",
+  "spans": [
+   [
+    16,
+    861
+   ]
+  ],
+  "profile": {
+   "568.X": {
+    "profession": "سائق سيارة أجرة"
+   }
+  }
+ },
+ "583": {
+  "id": "PJ_CH_3128998ea48b4e6e",
+  "p": "Y m shooter;A m deceased_neighbour",
+  "note": "Seven shots at three metres. Multiple wounds, retain each site. Died 5 Sept from septic circulatory failure. C contests intent.",
+  "spans": [
+   [
+    16,
+    423
+   ]
+  ],
+  "cat": null,
+  "kind": "fatal_shooting"
+ },
+ "618": {
+  "id": "PJ_CH_4528ef41ba5841c0",
+  "p": "X m prison_officer;A m injured_detainee",
+  "note": "Two punches. Management reported, detainee did not complain. Video exists but C contests admissibility.",
+  "spans": [
+   [
+    538,
+    1023
+   ]
+  ],
+  "profile": {
+   "618.X": {
+    "profession": "حارس سجن"
+   }
+  }
+ },
+ "622": {
+  "id": "PJ_CH_4738291d1ac5f644",
+  "p": "A m suspect;B m wallet_owner",
+  "note": "C is petrol station only. Three documents in wallet. Complaint 1 November, no cash specified. C disputes theft.",
+  "spans": [
+   [
+    568,
+    953
+   ]
+  ]
+ },
+ "663": {
+  "id": "PJ_CH_5e26b88f5de32810",
+  "p": "X m injured_assistant;A u excavator_operator",
+  "note": "Detached hose metal end injured left eye, later removed. Complaint date distinct. C asks for further investigation. No assault established.",
+  "spans": [
+   [
+    16,
+    735
+   ]
+  ],
+  "cat": null,
+  "kind": "worksite_injury",
+  "profile": {
+   "663.X": {
+    "profession": "عامل مساعد"
+   }
+  }
+ },
+ "672": {
+  "id": "PJ_CH_624891f9f65bc1c8",
+  "p": "X m suspect;A m injured_cyclist",
+  "note": "Restore over sixty blows, incapacity until Dec 28 and X’s 1.97‰ after an hour, coherent behaviour. Assault, no traffic accident. C sanction.",
+  "spans": [
+   [
+    10,
+    644
+   ]
+  ]
+ },
+ "710": {
+  "id": "PJ_CH_764582e7b3ba4db3",
+  "p": "X m complainant;Y u alleged_assailant;first u police_officer;second u police_officer",
+  "note": "Restore complainant identity. X alleges threats and punch by Y, then assault and restraint by two officers. C seeks renewed proceedings.",
+  "spans": [
+   [
+    16,
+    607
+   ]
+  ]
+ },
+ "804": {
+  "id": "PJ_CH_a8362ca0f33a51f9",
+  "p": "X m husband_suspect;Y f injured_wife;sender u message_sender",
+  "note": "Keep alleged affair attributed and all stages including assault in car and escape. No traffic incident or completed confrontation. C sentence.",
+  "spans": [
+   [
+    386,
+    1065
+   ]
+  ],
+  "cat": null,
+  "kind": "domestic_assault",
+  "profile": {
+   "804.X": {
+    "marital_status_ar": "متزوج"
+   },
+   "804.Y": {
+    "marital_status_ar": "متزوجة"
+   }
+  },
+  "ages": {
+   "804.X": 40,
+   "804.Y": 38
+  }
+ },
+ "870": {
+  "id": "PJ_CH_c71ede5fb3cdc6e3",
+  "p": "X f seller",
+  "note": "Around 50 g sold, second 45.71 g not sold, approximately 50% each. CHF 2330 cash secured, no attribution as proceeds. C sentencing.",
+  "spans": [
+   [
+    16,
+    360
+   ],
+   [
+    693,
+    744
+   ]
+  ]
+ },
+ "872": {
+  "id": "PJ_CH_c9a8532b565d4fcd",
+  "p": "A m injured_person;X m bat_assailant;B u punch_assailant;companions u two_companions;group u opposing_group",
+  "note": "At least six in opposing group including X. Bat broke. B punched. Parked car only landmark. C appeal.",
+  "spans": [
+   [
+    16,
+    641
+   ]
+  ]
+ },
+ "874": {
+  "id": "PJ_CH_ca99e09a5c32c8a3",
+  "p": "X m husband_suspect;Y f injured_wife",
+  "note": "Strangulation caused petechiae and acute danger. Avoid intent finding. C appeal and unrelated narcotics count excluded.",
+  "spans": [
+   [
+    16,
+    576
+   ]
+  ],
+  "cat": null,
+  "kind": "domestic_strangulation",
+  "profile": {
+   "874.X": {
+    "marital_status_ar": "متزوج"
+   },
+   "874.Y": {
+    "marital_status_ar": "متزوجة"
+   }
+  },
+  "ages": {
+   "874.X": 32,
+   "874.Y": 35
+  }
+ },
+ "893": {
+  "id": "PJ_CH_da6434844dd95485",
+  "p": "Y m courier;X m principal;A m recipient;B u second_principal;C f cutting_agent_recipient",
+  "note": "May 30 unknown heroin plus 25 kg cutting agent. June 3 separate 1 kg for B. June 7–8 2 kg for X, EUR 28770. C received 12 kg cutting agent. Section C appeal.",
+  "spans": [
+   [
+    323,
+    998
+   ]
+  ]
+ },
+ "917": {
+  "id": "PJ_CH_eab29ecf06f3b5b2",
+  "p": "X m alleged_kicker;A m injured_person;unknown u initial_assailant",
+  "note": "Unknown initial blow then alleged kick. Double jaw fracture and concussion caused or worsened, uncertain. C contests.",
+  "spans": [
+   [
+    16,
+    624
+   ]
+  ]
+ },
+ "938": {
+  "id": "PJ_CH_f8617bef08c8c4a2",
+  "p": "X m seller;sister f transfer_recipient",
+  "note": "At least 300 g 36.9%, total uncertain. CHF 1000 transfer to sister on arrest day mentioned twice, use once. C contests laundering, do not infer origin.",
+  "spans": [
+   [
+    372,
+    605
+   ],
+   [
+    610,
+    710
+   ]
+  ]
+ },
+ "943": {
+  "id": "PJ_CH_fa59ec81082f321f",
+  "p": "X f employee_suspect;A f cousin_employee_suspect",
+  "note": "Separate thefts almost daily from late September to 27 November. CHF 2100 minimum for X alone. July job start. C disputes.",
+  "spans": [
+   [
+    547,
+    1188
+   ]
+  ],
+  "profile": {
+   "943.X": {
+    "profession": "عاملة نظافة"
+   },
+   "943.A": {
+    "profession": "عاملة نظافة"
+   }
+  }
+ },
+ "946": {
+  "id": "PJ_CH_fe6b4b55ad29c7b7",
+  "p": "X f employee_seller",
+  "note": "Unknown quantity, THC 15–22%. Distinguish shop turnover through Sept from personal CHF 10500 share and sales through Aug. No C.",
+  "spans": [
+   [
+    254,
+    789
+   ]
+  ],
+  "profile": {
+   "946.X": {
+    "profession": "عاملة بمحل تجاري"
+   }
+  }
+ }
+}

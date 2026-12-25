@@ -1,0 +1,349 @@
+{
+  "previous": "reports_pj_800_reviewed.json",
+  "previous_sha256": "f224a9ea7ab85f36473c4ff9d9186588e246e93fe6f16603db0a9dd49eb51de8",
+  "output": "reports_pj_809.json",
+  "output_sha256": "4486cd387a97f04409078e394aa295828bef20b2f858d0a617071aa83a746262",
+  "source_sha256": "f4af520e7dc5d17edc59e627f55ce4a7d8c7c0fd018d04098142b5a97866e054",
+  "counts": {
+    "revised": 28,
+    "added": 9,
+    "unchanged": 772,
+    "total": 809
+  },
+  "scope": "AI review of 37 Chinese packets. Prior 772 texts carried forward. Synthesized local profiles, not human verification. Amounts converted at 20.7809 DZD per yuan. Original inputs unchanged.",
+  "records": [
+    {
+      "id": "SRPJ_000794",
+      "action": "revised",
+      "source_line": 794,
+      "packet_sha256": "e9eeb92cb7f1ab06f7c89cfaa9a5e380f47fd7921f116a47e74eba4b9d2301c3",
+      "decision": "Damaged text after cry cannot establish another casualty.",
+      "before": "5b2be173fcc91718ee67656761dc30c113751aecfb16b6fa3b7d33e7f0db2603",
+      "after": "977b702240b8ab89031cb47f35f5723934d1efc23314b46ac08a7d2d9631b25f"
+    },
+    {
+      "id": "SRPJ_000804",
+      "action": "revised",
+      "source_line": 804,
+      "packet_sha256": "c95eada1383865f872358f1114b9c5ee95263752ec986a1c4c42721bd4a3f45e",
+      "decision": "Three payers, four transfers. Separate account holders from suspect.",
+      "before": "384c732fd5d0399cbc6205952b842cd4064b883d87ad480b0d6ed371663315ed",
+      "after": "df489e45a85d77cd78e03e9157d8184e5c920f49ac7d9e66487bf02e317063c1"
+    },
+    {
+      "id": "SRPJ_000840",
+      "action": "revised",
+      "source_line": 840,
+      "packet_sha256": "c55fd07aaa6c5a41da7110fee462051b4ab688938b9354c8b4926fd29c25c5b9",
+      "decision": "Arrest stated after March 8 2015 but dated August 4 2014. Preserve day and month only.",
+      "before": "a6fddd78285b1d5fa89eff19c53f0fe2d5732b88b4d2a262b6aa96cb1211bfe6",
+      "after": "5445d17e2c577185267c3208203611a8c76d2a8de7cc2fcdf5a78c03b51857a3"
+    },
+    {
+      "id": "SRPJ_000867",
+      "action": "added",
+      "source_line": 867,
+      "packet_sha256": "106917275927414bffbdf2ec7f874e1aa73ea14fb1619df2c46b7a92f6d11f07",
+      "decision": "Three distinct episodes. Masked 万 read as 10000 yuan at 20.7809, supported by 99500 plus 500. Malformed 2015月2月 read as February 2015.",
+      "before": null,
+      "after": "d17616ed0fec309236883eb0d26e7f2080df6117bad8542c91d8c29fefec33f6"
+    },
+    {
+      "id": "SRPJ_000868",
+      "action": "revised",
+      "source_line": 868,
+      "packet_sha256": "1dfa2ed52b135d7de22294ec67f34d767214a73813c81e2b0a95bcc3b67ed54b",
+      "decision": "26344．07 normalized, three claims total 71797.67 yuan. Nephew synthetic age 62 to 26.",
+      "before": "099b8d3a77fe7d6e0a66726a3ae1b96ca025883295392065acaeadb8aa6ded9f",
+      "after": "0a77ab0993aa0cce7981c6cd51b4edbad2df8faa445c2f0f7d2612fd932a3711"
+    },
+    {
+      "id": "SRPJ_000879",
+      "action": "revised",
+      "source_line": 879,
+      "packet_sha256": "9a5fd251249379b1de0bd03176ba0bded953ee3c10f8357a1dbcd47593624086",
+      "decision": "Assumed masked 万1某 means ten thousand yuan. Aggregate supports both 20000 payments. Daughter synthetic age 51 to 23.",
+      "before": "1fbd5d1465ba1f8ea69d47c09ea8d5add468776a4432445aec833b82fc690b59",
+      "after": "0dde4d117b6ccae76cdc8cbed2d559882d079b5393d23cd3dbd3bb24789f3652"
+    },
+    {
+      "id": "SRPJ_000881",
+      "action": "revised",
+      "source_line": 881,
+      "packet_sha256": "58d7ea3441c5bc7411a2b62a56b0f38be53cbba0f1b23a129cd60f200ecd7a04",
+      "decision": "Pregnancy and nursing. Synthetic صالح 62 replaced by مريم 29.",
+      "before": "38f972cf355d47b349d3ff60786a6748c0d379dc08fe1f36ba7edc1e416594c1",
+      "after": "0f5d4567047dd05cfdfd229a3cc240a0887bc51971a62fdc9451228952b3a7d3"
+    },
+    {
+      "id": "SRPJ_000887",
+      "action": "revised",
+      "source_line": 887,
+      "packet_sha256": "461a91d80b252c3c9afae5c151814d8d5b2c0e9d015c6781bc4213afed90646b",
+      "decision": "Female minor, corrected synthetic first name and retained age.",
+      "before": "475582e247bc98974d93ca9f8d4dfdc55c07f20574383bd3d57ce3b8e64c64ff",
+      "after": "d1e6998109bf4136fb4af11f8df055ae2395d0c01017c41b995f17c81fd9f4bc"
+    },
+    {
+      "id": "SRPJ_000899",
+      "action": "revised",
+      "source_line": 899,
+      "packet_sha256": "6e7d24e4bf035d1e8b2a3137a2094708b929f127b2ee1d6568964dd9344b3b76",
+      "decision": "Male suspect synthetic first name corrected. Removed false female confession.",
+      "before": "70be4c4d2552e4bf832b6b6dd69d797ee6377d992d523e489bc7ca8fbb7cfe83",
+      "after": "695164cbc808c386739f89cc4c4c5dc8282b36d0ce96571b6c40a1319bcb1456"
+    },
+    {
+      "id": "SRPJ_000934",
+      "action": "revised",
+      "source_line": 934,
+      "packet_sha256": "b84f6a2a8f508a8850cd8981c47e93822a8bcb275fb154c9b0ecf04fc7b11979",
+      "decision": "Female victim synthetic first name corrected. Hospital interval kept separate because mask changes.",
+      "before": "8da0f96bdf89a5c5e7b1a89850353db6cb2253564e896a5e20cd7a608409ccbc",
+      "after": "bd47f94574be487ed3cd87f6ed340ddef1548113465d7022d3037ce2c9b7c034"
+    },
+    {
+      "id": "SRPJ_000998",
+      "action": "revised",
+      "source_line": 998,
+      "packet_sha256": "22cbdb771751811201889a834ed776224e8cc82864ed3d26ec7bbcb478c7863d",
+      "decision": "Separate January appearance and March recovery. Wife synthetic first name corrected, kept carrier distinct.",
+      "before": "7c0e2ffc3752b40cdcc5fd71fa41e6932ff99b198fafb8a8200df3906e153170",
+      "after": "f743457015c981ab747af7310a24e5eba67250aee4ea50f3c79e34663c40c64e"
+    },
+    {
+      "id": "SRPJ_001002",
+      "action": "revised",
+      "source_line": 1002,
+      "packet_sha256": "c919b93dd65f0dee42d4fd7b0400009ad74b8cdc91d64e8edabf58c5ad7ddb84",
+      "decision": "Preserved four sites and demand recipients without adding victims from short masks.",
+      "before": "9d47892aef324943cff9fab917f63fa8761ea4913d976d6b3a782097fbc46f6d",
+      "after": "058e301edaa08247fda07c3b787b9fc99c1e93f3afd3e3c73b6dec7865dd65ce"
+    },
+    {
+      "id": "SRPJ_001012",
+      "action": "added",
+      "source_line": 1012,
+      "packet_sha256": "c0910bf74dd3f1f90e5120eac72d6e1ff1ce3301641f859e84eddd09750e15c8",
+      "decision": "Six injured. Kept similar masks separate.",
+      "before": null,
+      "after": "b3d0b1f98899315a16cd9389971d61537071dc03d1b563436777d433768cadc8"
+    },
+    {
+      "id": "SRPJ_001017",
+      "action": "added",
+      "source_line": 1017,
+      "packet_sha256": "277170ca83491192a35da067857989144c0a3bb03f1c50b192afed7d379559a5",
+      "decision": "Ear and eye injuries kept at group level due to masks.",
+      "before": null,
+      "after": "816cdea891b6e172e546d077f30dbeecd2fd0c1176ed0a2b1aed502a3ac5fa0a"
+    },
+    {
+      "id": "SRPJ_001035",
+      "action": "added",
+      "source_line": 1035,
+      "packet_sha256": "d578434951f760a0042cddf087b271071051082ab313367238762b711289353f",
+      "decision": "Death masks conflict. Kept one fatality and two injuries without assigning names.",
+      "before": null,
+      "after": "069e9b477a5ce35f01e3fd3105a685bf0150fe86bd1e265bf37c3ef48d4ce86e"
+    },
+    {
+      "id": "SRPJ_001038",
+      "action": "revised",
+      "source_line": 1038,
+      "packet_sha256": "a4e03afa01a2ba01962141cd70d35467de5a466e272caec9a3d2ecbff859e6e7",
+      "decision": "Two robberies and brawl. 70–80 yuan range. Distinct planned and actual encounter.",
+      "before": "86943e94dee725289bf1eeee3a9192ac79fe36a79621f1d909568c0aee61d352",
+      "after": "e0776dbf4846073806c244cedd1f93bf25a2313e2fff38a288292e14d9c89b16"
+    },
+    {
+      "id": "SRPJ_001080",
+      "action": "added",
+      "source_line": 1080,
+      "packet_sha256": "d832c4ed23b38415cfa0133339d71718314f03a97f2ec719229eaa0b74901bc8",
+      "decision": "Uncertain head injury identity left unnamed. Nine sessions across five sites.",
+      "before": null,
+      "after": "7a275073fb06eb0c914bdc6f3f4f0fad70bae45d67947af2326ec79029da502a"
+    },
+    {
+      "id": "SRPJ_001147",
+      "action": "revised",
+      "source_line": 1147,
+      "packet_sha256": "21407631b7a91fd10a33703d3b45e6943b6fb4c278bad6d7df9c79a514bcc6a0",
+      "decision": "Four interventions, recurring officer mask preferred. Brother-in-law kept role-only. Synthetic ages adjusted to sibling order.",
+      "before": "e40a8a9e6a134a413d24f14ca9d2139a014e34d16d461f9cc3070bb871d3ec17",
+      "after": "aaf69a6fee716880f7c247e1b9c08fa535914c898dfd98ed820b3d671538d800"
+    },
+    {
+      "id": "SRPJ_001153",
+      "action": "added",
+      "source_line": 1153,
+      "packet_sha256": "842f3b7356b94b35206b8a82c876caf3e30b50e2f632c4fea7be6477fde50dc0",
+      "decision": "Three individual events within 18 group incidents. Son age 22 synthetic.",
+      "before": null,
+      "after": "3e88d07362c3d33c5e6ae0fc5907af8913700c2167eb81987f45c2abf07b87fb"
+    },
+    {
+      "id": "SRPJ_001181",
+      "action": "revised",
+      "source_line": 1181,
+      "packet_sha256": "53e604654660694bed3f436e268e5d897c80260479e1f4e4c4b863f87f9dbf24",
+      "decision": "Separate injuries, bidder and female detainee.",
+      "before": "dd8ecdb6daa67445faa45af73b6d794975ac722ffcb4016c32c9dc1024027bcf",
+      "after": "407a2919ec8509d9838db8de218a7fd4fa555ba713cb730336f88de87a5737e1"
+    },
+    {
+      "id": "SRPJ_001199",
+      "action": "added",
+      "source_line": 1199,
+      "packet_sha256": "9773f6e65192c33ef315e31ef82bc32ae9359482e0590b44cad12caaea0ace63",
+      "decision": "Distinguish chairman as witness and victim. Malformed l20万 principal omitted. Separate note, company payment and attributed share.",
+      "before": null,
+      "after": "2df46babcd0e27ac9ab8f940b093a4bf6fc912cdbcde54a2dfeb1b162fcb0183"
+    },
+    {
+      "id": "SRPJ_001200",
+      "action": "added",
+      "source_line": 1200,
+      "packet_sha256": "556ea41dc6718381d5740504007399742ff6a88b5dea6691a56468acbc99f7a2",
+      "decision": "Four payers. Group proceeds distinct from individual share.",
+      "before": null,
+      "after": "ed05911e39ad1b7a97ad82aeccc97bd5c6f591478c6508c7e534ec077b8f976a"
+    },
+    {
+      "id": "SRPJ_001203",
+      "action": "revised",
+      "source_line": 1203,
+      "packet_sha256": "6e94edfa73dc5249aa9a93e8d2e6bd37358739f3483ca8115162098227f14aad",
+      "decision": "Bus passenger not also assigned car ride. Six purchased, four recovered.",
+      "before": "82171f743728edf18afd38f9b4c676291f7ddd11b466a383c3a7a1e4ae35a8e7",
+      "after": "a80871b6320ab88cb6a28817ebd6fd8d3e3f596fc4e933237ce14d3d1fd715c4"
+    },
+    {
+      "id": "SRPJ_001241",
+      "action": "revised",
+      "source_line": 1241,
+      "packet_sha256": "7f630594d59efa91b58739936285f643ab74f38a22684ced1c9b2fde306c4451",
+      "decision": "Direct seizure 0.0989 g preferred to later 0.989 g. Second sale interrupted.",
+      "before": "b35efc1b246ef307bb927371b6d18b3f9adf8f21a2ecd3f55fd88af6712d9722",
+      "after": "93948d9b6d77af2ed8337634c978995e06bfbf54f9832c7b3bcc596cb3f81e59"
+    },
+    {
+      "id": "SRPJ_001270",
+      "action": "revised",
+      "source_line": 1270,
+      "packet_sha256": "425ae8d42bee51ee531478c1b47ab9f5b1fccbe71d5a3cfcd0319442dc67a3e5",
+      "decision": "February arrest and July sales independent. Combined weight includes sales.",
+      "before": "1ab45b9a9dffdff99c5859f97a058a77aba33629131574e2a0c958a789b9bd0c",
+      "after": "f718a46ea4a1b9f04480dcb6c54741cf8732912eb7ab13306a98bdddcb744069"
+    },
+    {
+      "id": "SRPJ_001297",
+      "action": "revised",
+      "source_line": 1297,
+      "packet_sha256": "b994ae9e0874eed5880b53fe0d0b29ac66ad6ede9d8f68d54ebeaf5163f8c98e",
+      "decision": "First caller differs from recipient. Driver made three deliveries. Bag and room inventories overlap.",
+      "before": "87f37bd740a03aa2650dc39620700f67c235499bcec48ea5369f5a2088f04465",
+      "after": "f805cd712552b6b5f267e3a965b0d09e10c47f6a73820074ff9a1f304e84d4eb"
+    },
+    {
+      "id": "SRPJ_001380",
+      "action": "revised",
+      "source_line": 1380,
+      "packet_sha256": "baf0f9bd07efbf5fa7eed75fad3e6871ec1128bc0ca44883bbd7f992c30c431e",
+      "decision": "Birth years only. Age ranges as of March 2014. Duplicate meeting mask.",
+      "before": "7addc8a779ba388cf1d9eafff33243a29e8ca359a0f40d3343320508df6890bd",
+      "after": "45d5be15d7895541933f5c1ac5315e2dc328b295d9b9075416c0ace748c05dc4"
+    },
+    {
+      "id": "SRPJ_001401",
+      "action": "revised",
+      "source_line": 1401,
+      "packet_sha256": "3cf4ef4f3f2bf09a899b17f44f600fddf0e4b544f86a7e5eb15900374b832f75",
+      "decision": "April receipt and May surrender separately retained.",
+      "before": "6045d6767f09760778739f88d261bce8979e6bc8c3e86118ee7b35fec19cb9b2",
+      "after": "2d3fb85408c9f0f2f79acf9f7668f5037a430c11e18aa6b6d68299cbb2c798ad"
+    },
+    {
+      "id": "SRPJ_001405",
+      "action": "revised",
+      "source_line": 1405,
+      "packet_sha256": "bdc11d22a1234fe5554d0276a6c6880ef400fbe75fdd90a30c594dd216ca4519",
+      "decision": "500万元 paid, 100万 returned. Two vessels grade three.",
+      "before": "b2f39d6a7085317cfa6ded832c92af211ff782a5889b6814921abf8d35914b40",
+      "after": "df8f1833e89ccb472b435322ba628fcf104ea227c26057d386d1c5f07fe6bb8b"
+    },
+    {
+      "id": "SRPJ_001453",
+      "action": "revised",
+      "source_line": 1453,
+      "packet_sha256": "b8f992d6406022541d8d223f520a307b82f6e8c29434d4f69aa9960f3144d778",
+      "decision": "Distinguish total impact, unserved order and requested replanting.",
+      "before": "7ad64f5104b3633ae98881e30efb23d59183226341ed5051a36a43fb8cdbd270",
+      "after": "f8a59c1d005384ba75797f624fd63759778e1a868baf3a383d13943008c66018"
+    },
+    {
+      "id": "SRPJ_001476",
+      "action": "revised",
+      "source_line": 1476,
+      "packet_sha256": "e4b1b215995aa5579f1077e2421ccc6d19b07413836eab578a03d5c0b85cacdf",
+      "decision": "September 2013 order independent of November work. No unsupported date substitution.",
+      "before": "456c460dfa95a802b980b4ddb6bb3a9951ce89dd168915b4bd34475e9993e135",
+      "after": "db936ddab12ee6f9e0795a37f2f40219acd94cbb0f9efe7f9f7f764a273993d1"
+    },
+    {
+      "id": "SRPJ_001479",
+      "action": "revised",
+      "source_line": 1479,
+      "packet_sha256": "3cdfa0fc491754d7a254b01491da747258fa5eb068d8b3f92e358ea89e50a162",
+      "decision": "Explicit elder brother replaces female profile with synthetic male age 32.",
+      "before": "3b12ee79c67677cd0bf7fc035aecb41c697d36f5caab916121a170bc77cbe615",
+      "after": "b7fd282ff94b0abb851f0879800326e52d6a295ca216280799a81faffb376815"
+    },
+    {
+      "id": "SRPJ_001491",
+      "action": "revised",
+      "source_line": 1491,
+      "packet_sha256": "075f72ec9822598eea50d693c998b4e88b2caa124f583c186ab6520f24786c36",
+      "decision": "Forest guard overrides synthetic taxi driver. Distinct wages and sale testimony.",
+      "before": "5d124a79bfd3c65eab5a8e053f887e2a81ad25a9e468e3b9766772a609741cd6",
+      "after": "6360f900009f58d4ee732a7f765e44e380a0902561f0f882fb8e262e13c3b389"
+    },
+    {
+      "id": "SRPJ_001495",
+      "action": "revised",
+      "source_line": 1495,
+      "packet_sha256": "189be3f6981aa654efdd53ce988a473cbfc34ac1eb5e965f7fec15f6c49e0a09",
+      "decision": "Prior work approximate. Retained attributed 65.33 mu without forced subtraction.",
+      "before": "ae6cdd823f3b6d191ddbf45ad2d2cd80e4a671828cbfaaeffa6b5e7b81d8e1a6",
+      "after": "915a85149eb815a7843317e2a5be42116224548669756e1902cc2778053048f1"
+    },
+    {
+      "id": "SRPJ_001538",
+      "action": "revised",
+      "source_line": 1538,
+      "packet_sha256": "1bcf18c4be3a021636c408619e48a6853bd09894dfbf5c192d4a7b770adee763",
+      "decision": "One mirror. Sold and recovered lots distinct. 2011 arrest separate from 1994 excavation.",
+      "before": "3db5ea618b67f43fdb8c19323f1a2db8367947d44c8788fed36156931e9d20c6",
+      "after": "9587af9877932e9b970550425e8d5dbb9aa779852c14c96b2f66db4b7fcfbcfb"
+    },
+    {
+      "id": "SRPJ_001540",
+      "action": "added",
+      "source_line": 1540,
+      "packet_sha256": "7e4a4487ddc1bbf503fd900cf203a77b943922247a0558a2d478de19249966ab",
+      "decision": "Three sites, two visits at first. No recovery assumed.",
+      "before": null,
+      "after": "0afb859e7e67bc94ee28221d4041cc2db0961f3f9c69cc40b594d3cb12721fd6"
+    },
+    {
+      "id": "SRPJ_001557",
+      "action": "revised",
+      "source_line": 1557,
+      "packet_sha256": "a2fe1e97eaf5654a236ffb0a55e96f79ce6192ab0fb9ea604ee4c20843451f84",
+      "decision": "692 at home versus 691 classified. One unit unexplained. 32 sets plus 6 consigned separately.",
+      "before": "7fab88a9b50976b661e7b87f616876c99ce2abec53b1614aa7717ed5ceeb5df9",
+      "after": "b0192cb75e4c73b6ef0254bb9885e5d3c6ba3905a73556235a30de4de6e2a5ea"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+ "492": {
+  "id": "SR_CH_ffb2ee737a6dc3df",
+  "p": "X m31 injured_driver;other m oncoming_driver;train u road_train_driver",
+  "note": "Other driver passing road train, not rail. Exclude 1978 fall in C and 1998 ankle injury. Age at July 1972.",
+  "spans": [
+   [
+    399,
+    821
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "492.X": {
+    "birth_date": "07/04/1941",
+    "profession": "صاحب صيدلية"
+   }
+  }
+ },
+ "557": {
+  "id": "PJ_CH_1f6c416ae0d896b5",
+  "p": "A m partner_suspect;C f injured_partner;D m reporting_friend;E u friend_witness;F f reporting_neighbor;police u responding_officers",
+  "note": "Add March fork wound, five stitches, Dec 12 trauma, Dec 15 threats and refusal of entry. F heard, did not see blows. Independent September theft with C excluded. C appeal.",
+  "spans": [
+   [
+    1466,
+    3962
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "557.A": 21,
+   "557.C": 23
+  }
+ },
+ "726": {
+  "id": "PJ_CH_8241f622ef677792",
+  "p": "X m40 suspect;A m39 deceased_friend;B u earlier_disputant;neighbor m rescuer_caller;medics u ambulance_team",
+  "note": "Restore childhood connection, Jan 17 dispute with B then repeated attacks on A, 21:44 response. Correct truncated death time to 18:25 next day, two tests and four tablets once. C appeal.",
+  "spans": [
+   [
+    1282,
+    1554
+   ],
+   [
+    2015,
+    4997
+   ]
+  ],
+  "profile": {
+   "726.X": {
+    "birth_year": 1960
+   },
+   "726.A": {
+    "birth_year": 1961
+   }
+  }
+ },
+ "769": {
+  "id": "PJ_CH_97bc60585a4e7497",
+  "p": "X m alleged_attacker;Y m injured_cardholder",
+  "note": "Restore linked CHF 200 withdrawal 20:43. Presence eventually admitted, violence alleged. Exclude independent phone theft and separate July police chase (BOTH if extracted separately). C appeal.",
+  "spans": [
+   [
+    191,
+    1118
+   ],
+   [
+    1261,
+    1576
+   ]
+  ]
+ },
+ "812": {
+  "id": "PJ_CH_acb719d460490d82",
+  "p": "A m suspected_arsonist;B m surviving_business_partner;D f deceased_wife;rescue u firefighters",
+  "note": "Restore business and boat dispute, failed attack, two abandoned visits, April 18 fire, rescue and transfers. D died April 20, B mild smoke effects. C concerns B.",
+  "spans": [
+   [
+    634,
+    4796
+   ]
+  ],
+  "cat": null,
+  "kind": "fatal_arson",
+  "profile": {
+   "812.B": {
+    "marital_status_ar": "متزوج"
+   },
+   "812.D": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "816": {
+  "id": "PJ_CH_ae8559159f84eda0",
+  "p": "X m suspect_seller;A m injured_visitor_and_buyer;neighbor m other_buyer",
+  "note": "Two blows from behind, later surgery. Minimum 30 g sold distinct from 9 g held for mixed purposes, no established motive connecting sales to attack. C treatment.",
+  "spans": [
+   [
+    1150,
+    1956
+   ]
+  ],
+  "kind": "hammer_assault_and_heroin_sales"
+ },
+ "829": {
+  "id": "PJ_CH_b40f5e1dc0045fc4",
+  "p": "X m injured_escapee;guards u border_guards;doctors u clinicians",
+  "note": "Add neuropathy and muscle symptoms. Keep Gondo and guards of Chiasso distinct. No road check established. C appeal. Omit named doctor and other trafficking case.",
+  "spans": [
+   [
+    541,
+    1327
+   ],
+   [
+    1427,
+    1670
+   ]
+  ],
+  "kind": "escape_and_gunshot_injury"
+ },
+ "839": {
+  "id": "PJ_CH_b9865f20304dd552",
+  "p": "X m24 suspect;victims u attacked_passersby",
+  "note": "Four attacks, three takings, one severe injury. Do not allocate weapons or property to specific people. C concerns later treatment.",
+  "spans": [
+   [
+    29,
+    340
+   ]
+  ],
+  "cat": null,
+  "kind": "serial_assault_and_robbery",
+  "profile": {
+   "839.X": {
+    "birth_date": "15/06/1974"
+   }
+  }
+ },
+ "850": {
+  "id": "PJ_CH_bc273bdfb115503d",
+  "p": "A m separated_husband_suspect;B f wife_victim;C b son;D f second_victim;brother m threatened_relative;security u interveners;passers u interveners",
+  "note": "Restore marriage, son and separation. D distinct from spouse, 3 and 28 December. Two phone incidents. C expulsion.",
+  "spans": [
+   [
+    1917,
+    2062
+   ],
+   [
+    2228,
+    5060
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "850.C": {
+    "reported_birth_year": 2016
+   },
+   "850.A": {
+    "marital_status_ar": "متزوج ومنفصل عن زوجته"
+   },
+   "850.B": {
+    "marital_status_ar": "متزوجة ومنفصلة عن زوجها"
+   }
+  }
+ },
+ "875": {
+  "id": "PJ_CH_cb8a8d7e8d28a089",
+  "p": "A f mother_suspect;B v7 daughter_victim;C b4 son_victim;D f sister_suspect;E v10 deceased_niece;F v7 child_witness_victim;G v3 child_witness_victim;P u accused_by_sisters;police u police",
+  "note": "Restore 1997 abuse and March hospital removal, separate December killing of D’s daughter and confinement of two witnesses until 15 January. P accused by sisters only. Ages at 1998. C appeal.",
+  "spans": [
+   [
+    1830,
+    5094
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "875.A": 34,
+   "875.D": 37
+  },
+  "profile": {
+   "875.B": {
+    "birth_year": 1990
+   },
+   "875.C": {
+    "birth_year": 1993
+   },
+   "875.E": {
+    "birth_year": 1987
+   },
+   "875.F": {
+    "birth_year": 1990
+   },
+   "875.G": {
+    "birth_year": 1994
+   }
+  }
+ },
+ "936": {
+  "id": "PJ_CH_f4af6abb5bfeeaf8",
+  "p": "X f injured_complainant;Y m husband_suspect;manager f reported_witness;police u investigators",
+  "note": "Add May protection card, husband's account and August clarification once. Fall intent unresolved. Witness reportedly present, not interviewed. Car mentioned in allegation only. C appeal.",
+  "spans": [
+   [
+    17,
+    1207
+   ],
+   [
+    1848,
+    2444
+   ]
+  ],
+  "kind": "disputed_assault_and_phone_taking"
+ }
+}

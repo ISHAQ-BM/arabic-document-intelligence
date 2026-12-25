@@ -1,0 +1,188 @@
+{
+ "385": {
+  "id": "SR_CH_c1068fdda4b5eadd",
+  "p": "H f22 driver;R m treating_doctor;B u neurologist;T m rheumatologist",
+  "note": "Initial exam negative. Restore overnight vomiting and later visits. Mechanism unknown, long-term causation disputed in C. No second vehicle inferred.",
+  "spans": [
+   [
+    203,
+    1179
+   ]
+  ],
+  "profile": {
+   "385.H": {
+    "birth_year": 1966,
+    "profession": "مساعدة إدارية"
+   }
+  }
+ },
+ "437": {
+  "id": "SR_CH_e01e23536bf6cde3",
+  "p": "G f27 injured_driver;other u oncoming_driver;A m treating_doctor",
+  "note": "Restore admission through Dec 19, concussion, whiplash, amnesia and delayed pain. Oncoming vehicle crossed line, no intent given. C benefits.",
+  "spans": [
+   [
+    214,
+    805
+   ]
+  ],
+  "profile": {
+   "437.G": {
+    "birth_year": 1970,
+    "profession": "عاملة منزلية"
+   }
+  }
+ },
+ "546": {
+  "id": "PJ_CH_1b0bd74eb1526483",
+  "p": "X m alleged_armed_intruder;Y m second_intruder;Z f information_provider;A m victim;rescue u rescuers",
+  "note": "Restore nearly six hours tied before rescue. Over four hours searching. X attribution contested after retractions, C reversal, no link to later death.",
+  "spans": [
+   [
+    134,
+    1520
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "546.A": {
+    "age": null,
+    "age_basis": "source_range",
+    "age_range": [
+     80,
+     89
+    ]
+   }
+  }
+ },
+ "590": {
+  "id": "PJ_CH_3665cf7f29c8647f",
+  "p": "X m suspect;Y m accomplice;other u accomplice",
+  "note": "Restore two prescription episodes ~150 then 750–1050 tablets. X stole one software product and helped sell eleven stolen by Y. Birth 1973, incident year unstated, omit exact age. C appeal.",
+  "spans": [
+   [
+    1121,
+    1788
+   ]
+  ],
+  "cat": null,
+  "kind": "prescription_and_software_theft",
+  "profile": {
+   "590.X": {
+    "age": null,
+    "age_basis": "undated_event",
+    "reported_birth_year": 1973
+   }
+  }
+ },
+ "760": {
+  "id": "PJ_CH_94a6fa09874e033e",
+  "p": "A.X m suspect;B.X b accompanying_brother;C.X v younger_sister_taken_by_force;G.Y m injured_victim;H.Y m intervening_father;friend m sister_partner;doctor m treating_doctor",
+  "note": "G opened door, not sister’s partner. Father unsuccessful disarming, no proven attack on him. Add life danger once. C duplicated judgment.",
+  "spans": [
+   [
+    17,
+    1851
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "760.A.X": 25,
+   "760.G.Y": 24,
+   "760.H.Y": 52
+  }
+ },
+ "790": {
+  "id": "PJ_CH_a2405b45629485ae",
+  "p": "X m suspect;B m injured_participant;C f companion;A m injured_owner;witnesses u witnesses",
+  "note": "Add wrist wound of intervening A first then B neck and other wounds. Neck hold indoors, knife outside. Alcohol ranges distinct, all but one threat after knife blows. C disputes.",
+  "spans": [
+   [
+    896,
+    1859
+   ],
+   [
+    2170,
+    3309
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "790.X": {
+    "children_minimum": 2
+   },
+   "790.A": {
+    "profession": "صاحب المحل"
+   }
+  }
+ },
+ "833": {
+  "id": "PJ_CH_b67f94c983154b0c",
+  "p": "X m father_suspect;Y f partner_victim;daughter v12 victim_daughter;son b9 son;doctor m school_doctor",
+  "note": "Restore family context, June 1996 daughter assault and medical findings, July 2000 threats, Aug attack on Y and Nov 2003 assault once. Daughter age at 1996, son at 2000, parents at 2000. C judicial.",
+  "spans": [
+   [
+    1046,
+    1948
+   ],
+   [
+    2131,
+    2322
+   ],
+   [
+    2408,
+    2846
+   ],
+   [
+    2942,
+    3231
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "833.X": {
+    "children_count": 2
+   },
+   "833.Y": {
+    "children_count": 2
+   },
+   "833.daughter": {
+    "birth_year": 1983
+   },
+   "833.son": {
+    "birth_year": 1990
+   }
+  },
+  "ages": {
+   "833.X": 45,
+   "833.Y": 41
+  }
+ },
+ "852": {
+  "id": "PJ_CH_bd88765c3aeaf810",
+  "p": "X m suspected_attacker;Y m first_injured_victim;A m second_injured_victim",
+  "note": "Restore May 14 blow and fall preceding brain injury. January parking assault separate, X broke own hand. February 2006 knuckles found, use in assaults not stated. C intent disputed.",
+  "spans": [
+   [
+    128,
+    1672
+   ]
+  ]
+ },
+ "900": {
+  "id": "PJ_CH_de1e0553d806e7b6",
+  "p": "X m suspect_shooter;A u co_suspect;B b7 abducted_child;father m ransom_target;callers u two_remote_accomplices;guest u shot_guest;second u other_guest;seller f threatened_seller;husband m threatened_husband;couple u home_robbery_victims",
+  "note": "Three robberies then kidnapping. Separate couples unless established. Ransom receipt reported by callers. Remove duplicated entry history. C appeal.",
+  "spans": [
+   [
+    29,
+    1456
+   ]
+  ],
+  "kind": "kidnapping_and_armed_robberies"
+ }
+}

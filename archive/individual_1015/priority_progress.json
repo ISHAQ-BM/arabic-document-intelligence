@@ -1,0 +1,2189 @@
+{
+  "log": [
+    {
+      "id": "SR_000009",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000014",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000016",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000019",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000023",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000033",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000035",
+      "note": "Injury cue in statutory wording."
+    },
+    {
+      "id": "SR_000037",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000045",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000058",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000066",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000068",
+      "note": "Negative screen."
+    },
+    {
+      "id": "SR_000071",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000077",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000082",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000092",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000093",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000098",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000106",
+      "note": "Injury cue in statutory wording."
+    },
+    {
+      "id": "SR_000110",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000111",
+      "note": "Two fatalities. Earlier fall does not add another casualty."
+    },
+    {
+      "id": "SR_000113",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000117",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000126",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000154",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000155",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000163",
+      "note": "Earlier injury evidence superseded by death in hospital."
+    },
+    {
+      "id": "SR_000171",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000186",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000196",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000199",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000219",
+      "note": "Later tip concerning another person, not drug use by driver."
+    },
+    {
+      "id": "SR_000229",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "SR_000237",
+      "note": "Second rider travelling against traffic; first rider blood result. Reconsider category."
+    },
+    {
+      "id": "SR_000285",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "SR_000325",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "SR_000327",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "SR_000396",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "BOTH_000208",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000247",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000815",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000266",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000823",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000508",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000525",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000542",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000551",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000976",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000998",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000652",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000308",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000331",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000349",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000418",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000489",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000515",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000618",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000871",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000888",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000889",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000896",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000941",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000955",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000211",
+      "note": "حادث مرور أعقبته مقاومة أعوان الأمن"
+    },
+    {
+      "id": "BOTH_000218",
+      "note": "حادث على الطريق السيار أعقبه اعتراض مركبات"
+    },
+    {
+      "id": "BOTH_000808",
+      "note": "اصطدام دراجة نارية كهربائية بدراجة هوائية"
+    },
+    {
+      "id": "BOTH_000292",
+      "note": "اصطدام دراجة نارية بسيارة أعقبه اعتداء على سائقها وعونين"
+    },
+    {
+      "id": "BOTH_000302",
+      "note": "حادث مرور أعقبه اعتداء على عونين أثناء محاولة رفع السيارة"
+    },
+    {
+      "id": "BOTH_000305",
+      "note": "احتكاك بسيارة متوقفة عند إشارة حمراء متبوع بالفرار"
+    },
+    {
+      "id": "BOTH_000339",
+      "note": "الاعتداء على عونين أثناء أخذ عينة دم"
+    },
+    {
+      "id": "BOTH_000358",
+      "note": "الاعتداء على أعوان أثناء التحقق من بلاغ عن سرقة"
+    },
+    {
+      "id": "BOTH_000067",
+      "note": "حادث مرور مميت أعقبه ادعاء شخص آخر قيادة المركبة (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000190",
+      "note": "دهس راجلين على ممر المشاة والفرار (01 متوفى + 01 جريح)"
+    },
+    {
+      "id": "BOTH_000605",
+      "note": "بناء غير مرخص يهدد سلامة جسر بالطريق السيار"
+    },
+    {
+      "id": "BOTH_000608",
+      "note": "تخريب تجهيزات الطريق السيار لتسهيل تهريب سلع مجمدة"
+    },
+    {
+      "id": "BOTH_000636",
+      "note": "حفر الطريق العام دون ترخيص وتعريض حركة المرور للخطر"
+    },
+    {
+      "id": "BOTH_000637",
+      "note": "سرقة كابلات اللوحات الإلكترونية بالطريق السيار"
+    },
+    {
+      "id": "BOTH_000645",
+      "note": "تعطيل إشارات المرور بمفترق طرق في أربع مناسبات"
+    },
+    {
+      "id": "BOTH_000638",
+      "note": "التخريب المتكرر لسيارة إثر خلاف مروري"
+    },
+    {
+      "id": "BOTH_000646",
+      "note": "التهديد بإحراق حافلة داخل محطة نقل المسافرين"
+    },
+    {
+      "id": "BOTH_000649",
+      "note": "إتلاف إطارات ثلاث شاحنات لنقل الحجارة"
+    },
+    {
+      "id": "BOTH_000656",
+      "note": "تخريب سيارة أدى إلى توقف محركها أثناء السير"
+    },
+    {
+      "id": "BOTH_000657",
+      "note": "ابتزاز ناقلي الأخشاب وإتلاف إطارات الشاحنات"
+    },
+    {
+      "id": "BOTH_000633",
+      "note": "الاعتداء على سائقة حافلة أثناء السير على الطريق السيار"
+    },
+    {
+      "id": "BOTH_000640",
+      "note": "اعتداء راكب على سائق حافلة بسبب ثمن التذكرة"
+    },
+    {
+      "id": "BOTH_000641",
+      "note": "اصطدام حافلة بالحاجز الفاصل للطريق"
+    },
+    {
+      "id": "BOTH_000650",
+      "note": "منازعة سائق حافلة على المقود بالطريق السيار"
+    },
+    {
+      "id": "BOTH_000653",
+      "note": "اعتداء على سائق حافلة عقب اعتراض مستعملي الطريق"
+    },
+    {
+      "id": "BOTH_000655",
+      "note": "انحراف حافلة نحو الرصيف (02 جريحان)"
+    },
+    {
+      "id": "BOTH_000663",
+      "note": "اصطدام حافلة بحافة الرصيف وإصابة عدد من الركاب"
+    },
+    {
+      "id": "BOTH_000665",
+      "note": "انحراف حافلة واصطدامها بشجرتين (04 جرحى)"
+    },
+    {
+      "id": "BOTH_000699",
+      "note": "انحراف مركبة ووفاة عامل نظافة (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000702",
+      "note": "توقف مفاجئ لحافلة ليلية وإصابة راكب (01 جريح)"
+    },
+    {
+      "id": "BOTH_000710",
+      "note": "تعريض ركاب حافلة للخطر أثناء السير على الطريق السيار"
+    },
+    {
+      "id": "BOTH_000711",
+      "note": "انحراف سيارة أجرة وصعودها على الرصيف (03 جرحى)"
+    },
+    {
+      "id": "BOTH_001235",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000033",
+      "note": "قيادة دراجة بلوحة تخص مركبة أخرى تحت تأثير الكحول"
+    },
+    {
+      "id": "BOTH_000043",
+      "note": "صدم راجل أمام حي سكني (01 جريح)"
+    },
+    {
+      "id": "BOTH_000102",
+      "note": "قيادة مركبة تحت تأثير الكحول واعتداء سابق"
+    },
+    {
+      "id": "BOTH_000404",
+      "note": "سرقتان من مسكنين والاعتداء على زوجين"
+    },
+    {
+      "id": "BOTH_000432",
+      "note": "حادث مرور مميت أثناء الفرار عقب سرقة بالعنف (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000451",
+      "note": "سقوط سائق دراجة نارية (01 جريح)"
+    },
+    {
+      "id": "BOTH_000510",
+      "note": "حادث مرور مميت بدراجة مسروقة متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000555",
+      "note": "خروج دراجة نارية عن الطريق (01 جريح)"
+    },
+    {
+      "id": "BOTH_000561",
+      "note": "اصطدام أمامي بين شاحنتين (02 وفيات)"
+    },
+    {
+      "id": "BOTH_000034",
+      "note": "اصطدامات متتالية إثر رفض الامتثال (01 وفاة + 03 جرحى)"
+    },
+    {
+      "id": "BOTH_000391",
+      "note": "اصطدام سيارة أجرة بتجهيزات عمومية بعد الاستيلاء عليها"
+    },
+    {
+      "id": "BOTH_000238",
+      "note": "انتحال هوية الأخ بعد ضبط سائقة دون رخصة"
+    },
+    {
+      "id": "BOTH_000275",
+      "note": "اصطدام سيارة بشجرة ومأخذ مياه الإطفاء (01 جريح)"
+    },
+    {
+      "id": "BOTH_000301",
+      "note": "اصطدام دراجة تحمل لوحة تخص مركبة أخرى بدراجة ثلاثية العجلات"
+    },
+    {
+      "id": "BOTH_000347",
+      "note": "تناوب شخصين على سياقة دراجة تحت تأثير الكحول ودخول مسكن دون إذن"
+    },
+    {
+      "id": "BOTH_000603",
+      "note": "ثلاثة اعتداءات على متن حافلات نقل المسافرين"
+    },
+    {
+      "id": "BOTH_000617",
+      "note": "الاعتداء على سائق شاحنة وسرقة أمواله عقب تسوية حادث"
+    },
+    {
+      "id": "BOTH_000666",
+      "note": "اعتراض دراجتين ناريتين وسرقة ركابهما تحت التهديد"
+    },
+    {
+      "id": "BOTH_000667",
+      "note": "محاولة سرقة سائق سيارة أجرة تحت التهديد"
+    },
+    {
+      "id": "BOTH_000673",
+      "note": "محاولة سرقة سائق أجرة وإصابته بجروح"
+    },
+    {
+      "id": "BOTH_000610",
+      "note": "حادث مرور عقب الاستيلاء على سيارة أجرة (وفاتان)"
+    },
+    {
+      "id": "BOTH_000612",
+      "note": "الاعتداء على أربعة سائقين والاستيلاء على مركبتين في وقائع متفرقة"
+    },
+    {
+      "id": "BOTH_000613",
+      "note": "سرقة سائق أجرة بالعنف وواقعتا سرقة واحتيال بمحلي خردة"
+    },
+    {
+      "id": "BOTH_000615",
+      "note": "الاعتداء على سائق أجرة وانتحال صفة طبيب"
+    },
+    {
+      "id": "BOTH_000616",
+      "note": "اعتداء على سائقة أجرة وسرقة شاحنة في واقعة لاحقة"
+    },
+    {
+      "id": "BOTH_000619",
+      "note": "محاولة سرقة سائق أجرة وثلاث سرقات سابقة"
+    },
+    {
+      "id": "BOTH_000626",
+      "note": "استدراج سائقة أجرة وسرقة هاتفها وأموالها"
+    },
+    {
+      "id": "BOTH_000639",
+      "note": "أربع سرقات بالعنف وابتزاز عائلات الضحايا"
+    },
+    {
+      "id": "BOTH_000678",
+      "note": "استهداف ثلاثة سائقي أجرة واعتداء لاحق داخل مكان الاحتجاز"
+    },
+    {
+      "id": "BOTH_000679",
+      "note": "استدراج سائقي أجرة واحتجاز سائقة ومحاولة اغتصابها"
+    },
+    {
+      "id": "BOTH_000680",
+      "note": "اعتداء بموقف سيارات وسرقتان تحت التهديد"
+    },
+    {
+      "id": "BOTH_000681",
+      "note": "سرقة سائقة أجرة واحتجازها والاعتداء الجنسي عليها"
+    },
+    {
+      "id": "BOTH_000682",
+      "note": "استدراج سائقتي أجرة وسرقتهما والاعتداء عليهما"
+    },
+    {
+      "id": "BOTH_000604",
+      "note": "اصطدام سيارتين أثناء التجاوز (02 جريحان)"
+    },
+    {
+      "id": "BOTH_000852",
+      "note": "اصطدام دراجة بالحاجز الفاصل (01 جريح)"
+    },
+    {
+      "id": "BOTH_000895",
+      "note": "اصطدام سيارة بدراجة كهربائية (01 جريح)"
+    },
+    {
+      "id": "BOTH_000906",
+      "note": "اصطدام بسيارة متوقفة متبوع بالفرار وانتحال صفة السائق"
+    },
+    {
+      "id": "BOTH_000918",
+      "note": "اصطدام متتابع بين ثلاث مركبات"
+    },
+    {
+      "id": "BOTH_000928",
+      "note": "اصطدام بسيارة المصلحة وحجز مخدرات"
+    },
+    {
+      "id": "BOTH_000931",
+      "note": "اصطدام بمؤخرة مركبة متوقفة على مسار السير"
+    },
+    {
+      "id": "BOTH_000853",
+      "note": "صدم دراجتين والفرار (01 وفاة + 03 جرحى)"
+    },
+    {
+      "id": "BOTH_000860",
+      "note": "حادث مرور مميت متبوع بالفرار (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000892",
+      "note": "وفاة قاصر في اصطدام سيارة بدراجة هوائية (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000894",
+      "note": "حادث مرور مميت متبوع بالفرار (01 وفاة + 03 جرحى)"
+    },
+    {
+      "id": "BOTH_000658",
+      "note": "وفاة عامل نظافة بعد صدمه والفرار (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000929",
+      "note": "اصطدام بمؤخرة نصف مقطورة متبوع بالفرار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000936",
+      "note": "وفاة راجل إثر صدمه وفرار السائقة (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000937",
+      "note": "اصطدام دراجة نارية بأشجار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000938",
+      "note": "اصطدام شاحنة بسيارة والفرار (01 وفاة + 02 جريحان)"
+    },
+    {
+      "id": "BOTH_000939",
+      "note": "سقوط دراجة نارية غير مرقمة (01 جريح)"
+    },
+    {
+      "id": "BOTH_000942",
+      "note": "اصطدامات متكررة أثناء مطاردة بين سيارتين"
+    },
+    {
+      "id": "BOTH_000943",
+      "note": "اصطدام سيارة بحافلة أثناء الاستدارة"
+    },
+    {
+      "id": "BOTH_000944",
+      "note": "حادث مرور مادي بمفترق طرق"
+    },
+    {
+      "id": "BOTH_000947",
+      "note": "اصطدام دراجة ثلاثية بسيارة عند مفترق طرق"
+    },
+    {
+      "id": "BOTH_000948",
+      "note": "اصطدام دراجة نارية بدراجة هوائية (01 جريح)"
+    },
+    {
+      "id": "BOTH_000949",
+      "note": "حادث جسماني متبوع بالفرار ومحاولة تضليل التحقيق (01 جريح)"
+    },
+    {
+      "id": "BOTH_000950",
+      "note": "اصطدام خلفي بدراجة نارية (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000951",
+      "note": "وفاة راجلة إثر صدمها وفرار السائق (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000952",
+      "note": "صدم راكب دراجة كهربائية والفرار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000583",
+      "note": "السياقة تحت تأثير الكحول وانتحال صفة موظف عمومي"
+    },
+    {
+      "id": "BOTH_000601",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000851",
+      "note": "حادث مرور جسماني (02 جريحان)"
+    },
+    {
+      "id": "BOTH_000865",
+      "note": "حادث مرور جسماني (01 جريح)"
+    },
+    {
+      "id": "BOTH_000620",
+      "note": "حادث مرور جسماني (01 جريحة)"
+    },
+    {
+      "id": "BOTH_000629",
+      "note": "حادث مرور مميت (01 متوفى و01 جريح)"
+    },
+    {
+      "id": "BOTH_000878",
+      "note": "حادثا مرور مميتان (02 وفيات و02 جرحى) مع فرار السائق في الحادث الثاني"
+    },
+    {
+      "id": "BOTH_000880",
+      "note": "حادث مرور مميت (01 متوفى و01 جريح)"
+    },
+    {
+      "id": "BOTH_000881",
+      "note": "اصطدامان متتاليان مع الفرار من مكان الحادث الأول"
+    },
+    {
+      "id": "BOTH_000882",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفاة)"
+    },
+    {
+      "id": "BOTH_000643",
+      "note": "حادث مرور جسماني (01 جريح) مع ثبوت تناول السائقين للكحول"
+    },
+    {
+      "id": "BOTH_000884",
+      "note": "حادث مرور مميت (01 متوفى و02 جرحى)"
+    },
+    {
+      "id": "BOTH_000886",
+      "note": "حادث مرور مميت (01 متوفاة و01 جريح) مع حجز مواد مخدرة"
+    },
+    {
+      "id": "BOTH_000899",
+      "note": "صدم سيارة مركونة عمدا والسياقة تحت تأثير الكحول"
+    },
+    {
+      "id": "BOTH_000903",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000907",
+      "note": "حادث مرور جسماني متبوع بالفرار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000908",
+      "note": "ضبط سائق تحت تأثير الكحول بحاجز مروري"
+    },
+    {
+      "id": "BOTH_000916",
+      "note": "شجار بسبب التجاوز والسياقة تحت تأثير الكحول"
+    },
+    {
+      "id": "BOTH_000924",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000706",
+      "note": "حادث مرور جسماني (01 جريح)"
+    },
+    {
+      "id": "BOTH_000953",
+      "note": "حادث مرور جسماني متبوع بالفرار (02 جرحى)"
+    },
+    {
+      "id": "BOTH_000954",
+      "note": "حادث مرور جسماني متبوع بالفرار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000956",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000959",
+      "note": "حادث مرور جسماني (04 جرحى)"
+    },
+    {
+      "id": "BOTH_000962",
+      "note": "حادث مرور مميت (01 متوفاة)"
+    },
+    {
+      "id": "BOTH_000963",
+      "note": "حادث مرور مميت (01 متوفى و10 جرحى)"
+    },
+    {
+      "id": "BOTH_000964",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000966",
+      "note": "حادث مرور جسماني (02 جرحى)"
+    },
+    {
+      "id": "BOTH_000969",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى) بمركبة مسروقة"
+    },
+    {
+      "id": "BOTH_001010",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_001014",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_001019",
+      "note": "حادث مرور مادي مع السياقة تحت تأثير الكحول"
+    },
+    {
+      "id": "BOTH_000793",
+      "note": "حادث مرور مادي بين مركبتين"
+    },
+    {
+      "id": "BOTH_000991",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000794",
+      "note": "حادث مرور مميت بمركبة مسروقة (01 متوفى)"
+    },
+    {
+      "id": "BOTH_001022",
+      "note": "السياقة تحت تأثير الكحول واحتجاز شخص داخل مسكن"
+    },
+    {
+      "id": "BOTH_000252",
+      "note": "اصطدام دراجتين ناريتين مع ثبوت تناول الكحول"
+    },
+    {
+      "id": "BOTH_000407",
+      "note": "انفجار أثناء تفريغ صهريج غاز مسال (04 جرحى)"
+    },
+    {
+      "id": "BOTH_000607",
+      "note": "تهديد سائق وإرغامه على تغيير وجهته"
+    },
+    {
+      "id": "BOTH_000614",
+      "note": "اعتداءات وسرقات بمساكن وعلى متن حافلة"
+    },
+    {
+      "id": "BOTH_000623",
+      "note": "الاستيلاء على سيارة أجرة بعد استدراج سائقها"
+    },
+    {
+      "id": "BOTH_000625",
+      "note": "سرقات بالعنف استهدفت مركبات متوقفة وحافلة مسافرين"
+    },
+    {
+      "id": "BOTH_000628",
+      "note": "انتزاع حقيبتين من مستعملي الطريق باستعمال دراجة نارية"
+    },
+    {
+      "id": "BOTH_000632",
+      "note": "سرقة سيارة أجرة بالعنف ومحاولتان سابقتان"
+    },
+    {
+      "id": "BOTH_000634",
+      "note": "مطاردة وصدم دراجة نارية (01 متوفى و01 جريح)"
+    },
+    {
+      "id": "BOTH_000635",
+      "note": "التهرب من دفع رسوم الطريق السيار ببطاقات محرفة"
+    },
+    {
+      "id": "BOTH_000642",
+      "note": "انتزاع حقائب وسرقة مركبات والاستيلاء عليها بالاحتيال"
+    },
+    {
+      "id": "BOTH_000644",
+      "note": "اعتداءات متكررة على سائقي الشاحنات وسرقة أموال وهواتف"
+    },
+    {
+      "id": "BOTH_000648",
+      "note": "سرقات متكررة للمازوت واقتحام حاجز مروري"
+    },
+    {
+      "id": "BOTH_000651",
+      "note": "اعتراض شاحنة والاعتداء على ركابها وسرقة مسحوق غرافيت في واقعة أخرى"
+    },
+    {
+      "id": "BOTH_000654",
+      "note": "الاستيلاء على سيارة أجرة تحت التهديد"
+    },
+    {
+      "id": "BOTH_000660",
+      "note": "اعتداءات وسرقات استهدفت أصحاب ثلاث شاحنات"
+    },
+    {
+      "id": "BOTH_000661",
+      "note": "الاستيلاء على سيارة بالقوة واحتراقها بعد التخلي عنها"
+    },
+    {
+      "id": "BOTH_000662",
+      "note": "اعتراض شاحنتين والاعتداء على صاحب البضاعة"
+    },
+    {
+      "id": "BOTH_000664",
+      "note": "انتزاع هاتف وجر صاحبه بدراجة نارية"
+    },
+    {
+      "id": "BOTH_000668",
+      "note": "سرقتان تحت التهديد على نفس الطريق"
+    },
+    {
+      "id": "BOTH_000669",
+      "note": "سرقتان تحت التهديد استهدفتا سائقي أجرة"
+    },
+    {
+      "id": "BOTH_000670",
+      "note": "أربع سرقات بالعنف استهدفت سائقي أجرة"
+    },
+    {
+      "id": "BOTH_000671",
+      "note": "انتزاع حقائب وحلي ذهبية باستعمال دراجة نارية"
+    },
+    {
+      "id": "BOTH_000672",
+      "note": "احتجاز سائقة مركبة نقل وصاحب مصنع وسرقتهما بالعنف"
+    },
+    {
+      "id": "BOTH_000674",
+      "note": "سلسلة سرقات تحت التهديد على الطريق العام"
+    },
+    {
+      "id": "BOTH_000675",
+      "note": "الاستيلاء على سيارة أجرة والسرقة من مسكن"
+    },
+    {
+      "id": "BOTH_000676",
+      "note": "الاستيلاء على سيارة أجرة واعتداء عقب حادث مرور"
+    },
+    {
+      "id": "BOTH_000677",
+      "note": "سرقة مواش ودراجة كهربائية والاعتداء على أحد أفراد أسرة الضحية"
+    },
+    {
+      "id": "BOTH_000683",
+      "note": "ثلاث سرقات بالعنف استهدفت سائقي شاحنات"
+    },
+    {
+      "id": "BOTH_000686",
+      "note": "سرقات ومحاولات سرقة استهدفت سائقي مركبات ثقيلة"
+    },
+    {
+      "id": "BOTH_000687",
+      "note": "سرقة سائقة أجرة تحت التهديد"
+    },
+    {
+      "id": "BOTH_000688",
+      "note": "ثلاث سرقات بالعنف على الطريق السيار"
+    },
+    {
+      "id": "BOTH_000689",
+      "note": "سرقتان بالعنف استهدفتا سائقتي دراجتين كهربائيتين"
+    },
+    {
+      "id": "BOTH_000690",
+      "note": "استدراج سائق أجرة والاستيلاء على مركبته وأمواله"
+    },
+    {
+      "id": "BOTH_000691",
+      "note": "سرقات تحت التهديد استهدفت ثلاثة سائقين لسيارات الأجرة وشخصا بمحطة المسافرين"
+    },
+    {
+      "id": "BOTH_000692",
+      "note": "سرقة راكب ومحاولة ابتزازه باستعمال سيارة أجرة وهمية"
+    },
+    {
+      "id": "BOTH_000693",
+      "note": "احتجاز سائق أجرة وسرقة أمواله ومحاولة السحب ببطاقتيه"
+    },
+    {
+      "id": "BOTH_000694",
+      "note": "الاستيلاء على سيارة أجرة ومحاولة ابتزاز مالكها"
+    },
+    {
+      "id": "BOTH_000695",
+      "note": "الاستيلاء على دراجة كهربائية بالقوة قرب محطة حافلات"
+    },
+    {
+      "id": "BOTH_000698",
+      "note": "خمس سرقات حقائب باستعمال دراجة كهربائية"
+    },
+    {
+      "id": "BOTH_000700",
+      "note": "ثماني سرقات ومحاولتان استهدفت سائقي أجرة"
+    },
+    {
+      "id": "BOTH_000701",
+      "note": "ابتزاز سائقي نقل غير مرخص بادعاء التعرض لإصابات"
+    },
+    {
+      "id": "BOTH_000703",
+      "note": "محاولة سرقة سيارة أجرة وإصابة سائقها"
+    },
+    {
+      "id": "BOTH_000704",
+      "note": "سرقة كوابل كهربائية وتعطل إشارات المرور"
+    },
+    {
+      "id": "BOTH_000705",
+      "note": "سرقة مازوت والاعتداء على دورية أثناء المطاردة"
+    },
+    {
+      "id": "BOTH_000707",
+      "note": "سرقة بالعنف على الطريق واعتداء على عناصر الأمن لتحرير موقوفين"
+    },
+    {
+      "id": "BOTH_000708",
+      "note": "سرقات من مقصورات شاحنات وإصابة مواطن أثناء ضبط مشتبه فيه"
+    },
+    {
+      "id": "BOTH_000709",
+      "note": "انقلاب حافلة إثر تدخل راكب في القيادة (05 جرحى)"
+    },
+    {
+      "id": "BOTH_000712",
+      "note": "احتجاز سائقة أجرة والاعتداء على سائقة أخرى"
+    },
+    {
+      "id": "BOTH_000713",
+      "note": "احتجاز سائق حافلة وقابضها تحت التهديد"
+    },
+    {
+      "id": "BOTH_000714",
+      "note": "اعتراض مركبات نقل وسرقة أموال ركابها"
+    },
+    {
+      "id": "BOTH_000716",
+      "note": "محاولتا اغتصاب وسرقة أموال وهاتف ودراجة نارية"
+    },
+    {
+      "id": "BOTH_000717",
+      "note": "اعتداء وسرقة قرب جسر وسرقة أخرى بورشة بناء"
+    },
+    {
+      "id": "BOTH_000718",
+      "note": "اعتراض شاحنات وسرقة أموال سائقيها"
+    },
+    {
+      "id": "BOTH_000719",
+      "note": "سرقة سائق أجرة ومحاولة سرقة سائق آخر"
+    },
+    {
+      "id": "BOTH_000720",
+      "note": "اعتراض مركبة وسرقة سائقها ثم شجار أمام مصنع"
+    },
+    {
+      "id": "BOTH_000721",
+      "note": "سرقة ثلاث دراجات نارية والاعتداء على حارس مصنع"
+    },
+    {
+      "id": "BOTH_000722",
+      "note": "الاعتداء على سائقي شاحنة وسرقة سبع دراجات نارية في وقائع لاحقة"
+    },
+    {
+      "id": "BOTH_000723",
+      "note": "سرقة مرايا مركبتين وابتزاز أحد المالكين والاعتداء على سائق أجرة"
+    },
+    {
+      "id": "BOTH_000724",
+      "note": "سرقات مازوت وصدم مركبتين لمصالح الأمن"
+    },
+    {
+      "id": "BOTH_000725",
+      "note": "سرقتان بالعنف استهدفتا ركاب شاحنتين"
+    },
+    {
+      "id": "BOTH_000726",
+      "note": "احتجاز سائق والاستيلاء على سيارته وأمواله"
+    },
+    {
+      "id": "BOTH_000727",
+      "note": "اعتراض سيارة وسرقة شحنة لحوم مجمدة"
+    },
+    {
+      "id": "BOTH_000729",
+      "note": "الاستيلاء على سيارة أجرة وإصابة سائقها"
+    },
+    {
+      "id": "BOTH_000730",
+      "note": "تهديد ثلاثة سائقين والاستيلاء على أموالهم"
+    },
+    {
+      "id": "BOTH_000731",
+      "note": "استدراج سائق أجرة وسرقته بالعنف"
+    },
+    {
+      "id": "BOTH_000732",
+      "note": "احتجاز سائق أجرة وسرقة هاتفه ونقوده"
+    },
+    {
+      "id": "BOTH_000735",
+      "note": "محاولة سرقة وانتزاع حقيبة أثناء السير"
+    },
+    {
+      "id": "BOTH_000736",
+      "note": "اعتراض مركبتين وسرقة 113 طردا من لحم البقر المجمد"
+    },
+    {
+      "id": "BOTH_000737",
+      "note": "حادث مرور مميت أثناء مطاردة (01 متوفى و01 جريح)"
+    },
+    {
+      "id": "BOTH_000738",
+      "note": "انتحال صفة أعوان الجمارك وسرقة حمولة شاحنة"
+    },
+    {
+      "id": "BOTH_000739",
+      "note": "خمس سرقات تحت التهديد استهدفت سائقي أجرة"
+    },
+    {
+      "id": "BOTH_000740",
+      "note": "ثلاثة اعتداءات وسرقات في أمسية واحدة"
+    },
+    {
+      "id": "BOTH_000741",
+      "note": "اعتراض مركبات نقل وسرقة ركابها في أربع وقائع"
+    },
+    {
+      "id": "BOTH_000743",
+      "note": "سرقة سائقي أجرة تحت التهديد في زقاق خلف السوق"
+    },
+    {
+      "id": "BOTH_000744",
+      "note": "انتزاع حقيبة وإصابة سائقة دراجة كهربائية"
+    },
+    {
+      "id": "BOTH_000745",
+      "note": "سرقة ثماني دراجات نارية على عدة محاور"
+    },
+    {
+      "id": "BOTH_000746",
+      "note": "سرقة سائق شاحنة عالقة في ازدحام مروري"
+    },
+    {
+      "id": "BOTH_000747",
+      "note": "أربع سرقات بالعنف استهدفت سائقي شاحنات نقل الفحم"
+    },
+    {
+      "id": "BOTH_000748",
+      "note": "سرقات استهدفت سائقي أجرة وترويج الهيروين"
+    },
+    {
+      "id": "BOTH_000749",
+      "note": "استدراج طالب عمل وسرقة معداته وأمواله"
+    },
+    {
+      "id": "BOTH_000750",
+      "note": "اعتراض مركبة زوجين وسرقة أموالهما"
+    },
+    {
+      "id": "BOTH_000751",
+      "note": "اعتراض شاحنة وإصابة سائقها وسرقة ركابها"
+    },
+    {
+      "id": "BOTH_000752",
+      "note": "محاولة سرقة ركاب شاحنة وإتلاف جانبها"
+    },
+    {
+      "id": "BOTH_000753",
+      "note": "سلسلة اعتداءات على ركاب مركبات بالطريق الوطني 108"
+    },
+    {
+      "id": "BOTH_000754",
+      "note": "سرقتان تحت التهديد استهدفتا ركاب جرار وشاحنة"
+    },
+    {
+      "id": "BOTH_000755",
+      "note": "ثلاث سرقات تحت التهديد استهدفت راكبي دراجات نارية"
+    },
+    {
+      "id": "BOTH_000756",
+      "note": "اعتراض مركبة وسرقة ركابها الخمسة"
+    },
+    {
+      "id": "BOTH_000757",
+      "note": "إجبار سائقة على تغيير وجهتها وسرقتها تحت التهديد"
+    },
+    {
+      "id": "BOTH_000758",
+      "note": "سبع سرقات بالعنف استهدفت سائقات نقل غير مرخص"
+    },
+    {
+      "id": "BOTH_000760",
+      "note": "ست سرقات استهدفت سائقي شاحنات"
+    },
+    {
+      "id": "BOTH_000761",
+      "note": "سرقة هاتفين ومحاولة انتزاع هاتف ثالث"
+    },
+    {
+      "id": "BOTH_000762",
+      "note": "اعتراض شاحنات والاستيلاء على نقود سائقيها"
+    },
+    {
+      "id": "BOTH_000764",
+      "note": "أربع عشرة واقعة سرقة تحت التهديد استهدفت سيارات أجرة"
+    },
+    {
+      "id": "BOTH_000765",
+      "note": "اعتداءان على ركاب شاحنتين قرب مصنع للأسمدة"
+    },
+    {
+      "id": "BOTH_000766",
+      "note": "اعتراض شاحنة بنصف مقطورة وسرقة سائقها"
+    },
+    {
+      "id": "BOTH_000767",
+      "note": "الاعتداء على سائقة أجرة والاستيلاء على مركبتها"
+    },
+    {
+      "id": "BOTH_000768",
+      "note": "انتزاع حقيبة وهاتف من راكبة دراجة هوائية"
+    },
+    {
+      "id": "BOTH_000769",
+      "note": "اعتراض شاحنة بدعوى احتكاكها بمركبة أخرى"
+    },
+    {
+      "id": "BOTH_000770",
+      "note": "ثلاث سرقات بالعنف استهدفت سائقي شاحنات"
+    },
+    {
+      "id": "BOTH_000772",
+      "note": "اعتراض زوجين وسرقة حصيلة تحصيل ديون تجارية"
+    },
+    {
+      "id": "BOTH_000773",
+      "note": "سرقتان تحت التهديد قرب محجرة"
+    },
+    {
+      "id": "BOTH_000774",
+      "note": "سقوط سائقة دراجة نارية إثر مطاردة واعتداء (01 جريحة)"
+    },
+    {
+      "id": "BOTH_000775",
+      "note": "سرقة سائقة مركبة كهربائية لنقل الأشخاص"
+    },
+    {
+      "id": "BOTH_000776",
+      "note": "اعتراض مركبة ثلاثية العجلات وإصابة اثنين من ركابها"
+    },
+    {
+      "id": "BOTH_000778",
+      "note": "انتزاع حقائب واعتداءات على الطريق العام"
+    },
+    {
+      "id": "BOTH_000779",
+      "note": "ثلاث سرقات بالعنف على الطريق الوطني 310"
+    },
+    {
+      "id": "BOTH_000781",
+      "note": "محاولتا سرقة استهدفتا سيارتي أجرة"
+    },
+    {
+      "id": "BOTH_000782",
+      "note": "أربع سرقات بالعنف على محاور مختلفة"
+    },
+    {
+      "id": "BOTH_000783",
+      "note": "احتكاك مركبتين أثناء اعتراض شاحنة والاعتداء على راكبيها (01 جريح)"
+    },
+    {
+      "id": "BOTH_000784",
+      "note": "ثلاثة اعتداءات على ركاب مركبات نقل"
+    },
+    {
+      "id": "BOTH_000785",
+      "note": "سرقة شاحنة واعتداءات على ناقلين"
+    },
+    {
+      "id": "BOTH_000787",
+      "note": "سرقة راكب دراجة ومحاولة سرقة آخر"
+    },
+    {
+      "id": "BOTH_000788",
+      "note": "محاولة سرقة سائق شاحنة وإتلاف زجاجها"
+    },
+    {
+      "id": "BOTH_000789",
+      "note": "اعتداءات متكررة على سائقي شاحنات وركابها"
+    },
+    {
+      "id": "BOTH_000790",
+      "note": "انتزاع حلي ذهبية باستعمال سيارة دون لوحات"
+    },
+    {
+      "id": "BOTH_000791",
+      "note": "الاستيلاء على دراجة نارية وهاتفين"
+    },
+    {
+      "id": "BOTH_000795",
+      "note": "ثلاث سرقات ومحاولة رابعة استهدفت مركبات نقل"
+    },
+    {
+      "id": "BOTH_000796",
+      "note": "اعتداءات وسرقات استهدفت دراجة نارية وثلاث مركبات"
+    },
+    {
+      "id": "BOTH_000797",
+      "note": "اعتداءات على سائقي شاحنات وسرقة هاتفين من متجرين"
+    },
+    {
+      "id": "BOTH_000798",
+      "note": "ثلاث سرقات باستعمال سيارة سوداء"
+    },
+    {
+      "id": "BOTH_000799",
+      "note": "احتجاز سائقة دراجة نارية وسرقتها بالعنف"
+    },
+    {
+      "id": "BOTH_000800",
+      "note": "اعتداءان على شاحنتين إحداهما متوقفة للإصلاح"
+    },
+    {
+      "id": "BOTH_000763",
+      "note": "اعتداءات متكررة على سائقي شاحنات وسيارات أجرة"
+    },
+    {
+      "id": "BOTH_000606",
+      "note": "التهرب من رسوم الطريق السيار باستعمال بطاقات محرفة"
+    },
+    {
+      "id": "BOTH_000609",
+      "note": "تعريض حركة السير للخطر وإتلاف مركبتين"
+    },
+    {
+      "id": "BOTH_000621",
+      "note": "سرقتان تحت التهديد استهدفتا سائقي أجرة"
+    },
+    {
+      "id": "SR_000001",
+      "note": "Station approach and pedestrian"
+    },
+    {
+      "id": "SR_000002",
+      "note": "Aid, reporting and medical findings"
+    },
+    {
+      "id": "SR_000006",
+      "note": "Licensed driver, tractor, passenger vehicle unspecified"
+    },
+    {
+      "id": "SR_000009",
+      "note": "Missing plate and emergency calls"
+    },
+    {
+      "id": "SR_000010",
+      "note": "Speed, rear collision, individual outcomes"
+    },
+    {
+      "id": "SR_000011",
+      "note": "Curve, direction, quantified alcohol. Check BOTH classification"
+    },
+    {
+      "id": "SR_000012",
+      "note": "Speed and heavy articulated combination"
+    },
+    {
+      "id": "SR_000013",
+      "note": "Head injury and assistance"
+    },
+    {
+      "id": "SR_000014",
+      "note": "Village proximity and voluntary appearance"
+    },
+    {
+      "id": "SR_000015",
+      "note": "Direction, passenger fatality and four injuries"
+    },
+    {
+      "id": "SR_000016",
+      "note": "Flight, surrender, non-confirmatory intoxication tests, delayed death. Check BOTH"
+    },
+    {
+      "id": "SR_000017",
+      "note": "Brake defect, departure, police call and surrender"
+    },
+    {
+      "id": "SR_000055",
+      "note": "Synthetic ages aligned to report for father and wife, son surname aligned, fatal injuries"
+    },
+    {
+      "id": "SR_000018",
+      "note": "Surrender date after flight, both unlicensed"
+    },
+    {
+      "id": "SR_000019",
+      "note": "Noncompliant load, call and wait, fatal head injury"
+    },
+    {
+      "id": "SR_000020",
+      "note": "Second car left after fatal impact, first driver called and waited"
+    },
+    {
+      "id": "SR_000022",
+      "note": "Notification already present. Passenger, blood alcohol, injuries"
+    },
+    {
+      "id": "SR_000025",
+      "note": "Plate already specified. Flight and grade II serious injury"
+    },
+    {
+      "id": "SR_000028",
+      "note": "Flight followed by surrender, precise location, two medical findings"
+    },
+    {
+      "id": "SR_000029",
+      "note": "Same-day surrender, inattention, hospital outcome. Breath test listed as evidence"
+    },
+    {
+      "id": "SR_000030",
+      "note": "Call, wait, traumatic shock and lane crossing"
+    },
+    {
+      "id": "SR_000032",
+      "note": "Relative called both services, death at home 23:00 and clinical findings"
+    },
+    {
+      "id": "SR_000033",
+      "note": "Call and waiting already present, village direction and injuries"
+    },
+    {
+      "id": "SR_000036",
+      "note": "Departure already implicit, mixer, tyre evidence, arrest"
+    },
+    {
+      "id": "SR_000037",
+      "note": "Bystander call, aid, no registration, temporary seizure and alcohol excluded"
+    },
+    {
+      "id": "SR_000038",
+      "note": "Morning return already present, impact direction and head injury"
+    },
+    {
+      "id": "SR_000039",
+      "note": "General notification already present. Both calls, voluntary appearance and damage"
+    },
+    {
+      "id": "SR_000040",
+      "note": "Owner, call after flight, death date, farmer profile and two children; synthetic co-parent and children profiles corrected, ages 15 and 12 inferred, not source ages."
+    },
+    {
+      "id": "SR_000043",
+      "note": "Crossing directions, call and voluntary appearance, injury severity"
+    },
+    {
+      "id": "SR_000046",
+      "note": "Other caller, overtaking, three injury assessments, removed unsupported damage"
+    },
+    {
+      "id": "SR_000048",
+      "note": "Unlicensed car driver, flight and dated surrender"
+    },
+    {
+      "id": "SR_000049",
+      "note": "Removed contradictory plate, detailed injuries and dated surrender"
+    },
+    {
+      "id": "SR_000051",
+      "note": "Truck weighed load vs limit, motorcycle unplated, injuries, surrender"
+    },
+    {
+      "id": "SR_000200",
+      "note": "Unregistered motorcycle, rider unlicensed, licensed truck driver, left turn and passenger fatality"
+    },
+    {
+      "id": "SR_000052",
+      "note": "Phone surrender during scene examination. Removed place name misidentified as person and unsupported overtaking"
+    },
+    {
+      "id": "SR_000053",
+      "note": "Driver account contradicts rear impact. Calls, ownership, negative test"
+    },
+    {
+      "id": "SR_000056",
+      "note": "Notification already present. Removed false plate, documented brakes and statement"
+    },
+    {
+      "id": "SR_000057",
+      "note": "Hired truck driver turned right, called and waited"
+    },
+    {
+      "id": "SR_000059",
+      "note": "Driver call and assistance, speed, fatal injury. Malformed 高某1 not counted as second victim"
+    },
+    {
+      "id": "SR_000061",
+      "note": "Same-day surrender already present. Driver-specific alcohol, speed and injuries"
+    },
+    {
+      "id": "SR_000062",
+      "note": "Voluntary appearance and death from fall"
+    },
+    {
+      "id": "SR_000064",
+      "note": "Two dated appearances. Inconsistent masked names for post-impact driver and victim kept role-based"
+    },
+    {
+      "id": "SR_000069",
+      "note": "Passenger asked to call, driver cooperated"
+    },
+    {
+      "id": "SR_000070",
+      "note": "SUV driver distracted by phone and called both services. Alcohol attributed to tricycle driver"
+    },
+    {
+      "id": "SR_000073",
+      "note": "126 metres dragged, initial call and separate September appearance"
+    },
+    {
+      "id": "SR_000074",
+      "note": "Parking brake only, no established causal link. Both calls and fractures"
+    },
+    {
+      "id": "SR_000080",
+      "note": "Both unplated, tricycle driver unlicensed, left turn, injury grade, call and appearance"
+    },
+    {
+      "id": "SR_000084",
+      "note": "Delayed death April 2016, injuries, directions, call and cooperation"
+    },
+    {
+      "id": "SR_000085",
+      "note": "Call, wait and interview, pedestrian gender"
+    },
+    {
+      "id": "SR_000086",
+      "note": "Left pass, cargo, licence categories, post-treatment surrender"
+    },
+    {
+      "id": "SR_000088",
+      "note": "South of railway bridge, side of road, shock, voluntary appearance"
+    },
+    {
+      "id": "SR_000091",
+      "note": "Four passengers, fatal 陈某雄 distinct from 陈某. Three added synthetic passenger profiles. Driver called and was apprehended"
+    },
+    {
+      "id": "SR_000092",
+      "note": "Delegated calls, aid, surrender and measured alcohol"
+    },
+    {
+      "id": "SR_000093",
+      "note": "Roundabout, pedestrian crossing, licence and voluntary cooperation"
+    },
+    {
+      "id": "SR_000095",
+      "note": "Negated notification. Both unlicensed after drinking, no overtaking, later arrest"
+    },
+    {
+      "id": "SR_000096",
+      "note": "Call already present, hospital interview sequence and separate blood results and injuries"
+    },
+    {
+      "id": "SR_000099",
+      "note": "Surrender already present at 15:00. Four passengers, two crashes, no immediate aid or call"
+    },
+    {
+      "id": "SR_000103",
+      "note": "Flight already present. Crossing direction, injury mechanism and gender"
+    },
+    {
+      "id": "SR_000108",
+      "note": "Four fell, two casualties. Aid, call and wait. Same-day hospital death"
+    },
+    {
+      "id": "SR_000110",
+      "note": "Full victim code, nonmotor lane, failed brake test, call and wait"
+    },
+    {
+      "id": "SR_000111",
+      "note": "Separate deaths three months apart, call and voluntary appearance"
+    },
+    {
+      "id": "SR_000112",
+      "note": "Other caller, driver waited. Passenger vehicle not explicit"
+    },
+    {
+      "id": "SR_000113",
+      "note": "8KM+4OOM read as 8+400. Failure to keep right, call and wait"
+    },
+    {
+      "id": "SR_000114",
+      "note": "Unlicensed works vehicle driver, unplated electric bike, flight and appearance"
+    },
+    {
+      "id": "SR_000115",
+      "note": "Motorway, four passengers in car, double impact, call and wait"
+    },
+    {
+      "id": "SR_000117",
+      "note": "Factory gate, driver called, waited and gave statement"
+    },
+    {
+      "id": "SR_000118",
+      "note": "Pedal tricycle, calls before flight, voluntary return and cause of death"
+    },
+    {
+      "id": "SR_000121",
+      "note": "Notification register only, caller unknown. Second motorcycle, passenger assignments, phone, helmet and capacity"
+    },
+    {
+      "id": "SR_000122",
+      "note": "Opposing bikes, both alcohol results, transfer, injuries and disability assessment"
+    },
+    {
+      "id": "SR_000124",
+      "note": "Crossing manoeuvre, vehicle colours, calls and wait"
+    },
+    {
+      "id": "SR_000126",
+      "note": "Tricycle driver not pedestrian. Immediate call and wait"
+    },
+    {
+      "id": "SR_000128",
+      "note": "Opposing tricycle already unplated, calls, chest injuries"
+    },
+    {
+      "id": "SR_000133",
+      "note": "Restored four passengers, sanitation worker occupation and driver aid"
+    },
+    {
+      "id": "SR_000135",
+      "note": "Arrest before intended surrender. A2 licence, father transport and friend timeline"
+    },
+    {
+      "id": "SR_000136",
+      "note": "Driver hired June 20, sanitation worker, brake and steering defects, shock"
+    },
+    {
+      "id": "SR_000137",
+      "note": "Four distinct causes of death, two graded passenger injuries, driver treatment and inquiry"
+    },
+    {
+      "id": "SR_000141",
+      "note": "Truck driver unaware, answered summons November 17. Three synthetic car profiles mapped by distinct masked identifiers"
+    },
+    {
+      "id": "SR_000143",
+      "note": "No plate already stated. Distinct injured grandchild given synthetic name and age, not the deceased or parent"
+    },
+    {
+      "id": "SR_000144",
+      "note": "Separate impacts from opposite directions, first driver called and waited"
+    },
+    {
+      "id": "SR_000147",
+      "note": "Pedestrian gender, logistics centre, calls, aid and wait"
+    },
+    {
+      "id": "SR_000148",
+      "note": "Tanker left turn, lighting defect, departure and appearance next morning. Intent disputed"
+    },
+    {
+      "id": "SR_000150",
+      "note": "Road unopened, two impacts, other caller and truck driver stayed"
+    },
+    {
+      "id": "SR_000154",
+      "note": "Other caller already implicit, village road and fatal head injury"
+    },
+    {
+      "id": "SR_000155",
+      "note": "Overloaded truck, gate, call and same-day death"
+    },
+    {
+      "id": "SR_000164",
+      "note": "Delegated call, bend, oncoming direction and age fragment removed"
+    },
+    {
+      "id": "SR_000166",
+      "note": "Driver called. Breath 45 mg/100ml, blood 49.2 mg/100mg verbatim, anomalous denominator not converted"
+    },
+    {
+      "id": "SR_000169",
+      "note": "Pedestrian approaching, driver called and waited, brakes confirmed"
+    },
+    {
+      "id": "SR_000170",
+      "note": "Other caller, overload, right front impact. No brake defect. Masked plates do not resolve passenger vehicle"
+    },
+    {
+      "id": "SR_000171",
+      "note": "Call and wait, individual clinical findings"
+    },
+    {
+      "id": "SR_000173",
+      "note": "C1, delayed perception, aid outcome and call. Removed place fragment"
+    },
+    {
+      "id": "SR_000177",
+      "note": "Rebuilt overtaking, two unhelmeted riders, licence, call and separate injuries"
+    },
+    {
+      "id": "SR_000178",
+      "note": "Oncoming tricycle, passenger, immediate call and account"
+    },
+    {
+      "id": "SR_000179",
+      "note": "Red semi, opposing directions, immediate call and voluntary appearance"
+    },
+    {
+      "id": "SR_000183",
+      "note": "Junction and passenger counts. Distinct masked driver and deceased codes unresolved, avoid assigning deaths to a vehicle"
+    },
+    {
+      "id": "SR_000185",
+      "note": "Owner was younger brother, synthetic age 32. Company removed as person. Separate postmortem and breath tests"
+    },
+    {
+      "id": "SR_000186",
+      "note": "Malformed 7时许时10分 interpreted as approximately 07:10. Two impacts, report and chest injury"
+    },
+    {
+      "id": "SR_000187",
+      "note": "Assigned ambulance, damage and surrender, two breath tests vs one blood test"
+    },
+    {
+      "id": "SR_000189",
+      "note": "Borrowed car, west end of bridge, flight and next-day appearance"
+    },
+    {
+      "id": "SR_000191",
+      "note": "Home yard not national road. Reverse manoeuvre, driver unlicensed, other caller and head injuries"
+    },
+    {
+      "id": "SR_000192",
+      "note": "Return at 04:29 after flight, subsequent run-over and fatal injuries, unsupported damage removed"
+    },
+    {
+      "id": "SR_000194",
+      "note": "Two successive impacts, second driver volunteered, delayed death"
+    },
+    {
+      "id": "SR_000195",
+      "note": "Morning, unlicensed motorcyclist, three vehicles, driver call, detention and forensic match. Removed direction token"
+    },
+    {
+      "id": "SR_000196",
+      "note": "Front left contact, immediate call, head injury"
+    },
+    {
+      "id": "SR_000197",
+      "note": "Surrender already present. Grade II serious injury and postoperative disability. Rider mapping unspecified"
+    },
+    {
+      "id": "SR_000198",
+      "note": "Tractor driver made both calls. Trailer and forensic findings"
+    },
+    {
+      "id": "SR_000199",
+      "note": "Opposing unplated electric bike, wife called, driver helped"
+    },
+    {
+      "id": "SR_000201",
+      "note": "Tricycle driver unlicensed after drinking. Separate blood tests and graded injuries"
+    },
+    {
+      "id": "SR_000203",
+      "note": "Passenger tricycle, blood result, voluntary appearance after initial wait"
+    },
+    {
+      "id": "SR_000204",
+      "note": "Call register only. Scene apprehension, minor injury and blood result"
+    },
+    {
+      "id": "SR_000205",
+      "note": "Motorcycle versus oncoming car, car driver called. Separate tests"
+    },
+    {
+      "id": "SR_000210",
+      "note": "Dinner vs passenger roles, reversing, unlicensed flight and apprehension at lodging"
+    },
+    {
+      "id": "SR_000211",
+      "note": "Host called, neutral downhill with ignition on. Separate tests. Synthetic profile for 蹇某"
+    },
+    {
+      "id": "SR_000213",
+      "note": "Evening, motorway junction. Rider unlicensed and came forward February 27"
+    },
+    {
+      "id": "SR_000244",
+      "note": "Call already correct, left turn, no plate and test assigned to car driver"
+    },
+    {
+      "id": "SR_000246",
+      "note": "Unplated motorcycle, car driver reported, rider tested"
+    },
+    {
+      "id": "SR_000254",
+      "note": "Synthetic passerby profile for 唐XX, scene apprehension, two results and injury grade"
+    },
+    {
+      "id": "SR_000262",
+      "note": "Plate absence already present. Split 罗某平 car and 罗某东 motorcycle with synthetic rider profile, May 27 summons"
+    },
+    {
+      "id": "SR_000282",
+      "note": "Four-car queue, caller, minor injuries and blood result"
+    },
+    {
+      "id": "SR_000284",
+      "note": "Notification and missing plate already covered. Date limited to year. Restored midday drinking and companion"
+    },
+    {
+      "id": "SR_000286",
+      "note": "Tractor driver called, hospital apprehension, passenger injury and alcohol"
+    },
+    {
+      "id": "SR_000287",
+      "note": "Licensed driver, school entrance, caller, breath test and venous result"
+    },
+    {
+      "id": "SR_000296",
+      "note": "Unknown caller. Synthetic pedestrian 芮某; unlicensed rider, result dated January 10"
+    },
+    {
+      "id": "SR_000297",
+      "note": "Car driver followed to zoo parking, called police. C1 and result"
+    },
+    {
+      "id": "SR_000308",
+      "note": "Motorcycle not two cars, separate blood results, licensed rider"
+    },
+    {
+      "id": "SR_000315",
+      "note": "Roller operator, impact sides, other caller and driver waited"
+    },
+    {
+      "id": "SR_000321",
+      "note": "Driver switch, owner report, apprehension, separate results"
+    },
+    {
+      "id": "SR_000330",
+      "note": "Two reversing manoeuvres and two collisions. Apprehended after second impact"
+    },
+    {
+      "id": "SR_000336",
+      "note": "Both drivers reported. Added synthetic 展某 and differentiated results"
+    },
+    {
+      "id": "SR_000338",
+      "note": "Car driver called, rider waited, distinct tests"
+    },
+    {
+      "id": "SR_000340",
+      "note": "Control on ramp, register does not identify caller. Result and summons"
+    },
+    {
+      "id": "SR_000343",
+      "note": "Garage not bridge. Security guard located driver and called"
+    },
+    {
+      "id": "SR_000345",
+      "note": "Alert record only, waited and provided account"
+    },
+    {
+      "id": "SR_000346",
+      "note": "Passerby call, driver detained on site. Distinct tests"
+    },
+    {
+      "id": "SR_000348",
+      "note": "Owner distinct from rider. Drinking companions, calls, fractures, test and interview"
+    },
+    {
+      "id": "SR_000350",
+      "note": "Motorcycle unplated and due for scrapping. Unnamed caller, hospital test"
+    },
+    {
+      "id": "SR_000353",
+      "note": "Licence mismatch, breakfast drink, call, separate results"
+    },
+    {
+      "id": "SR_000364",
+      "note": "Plate and tests belong to rider, car driver called"
+    },
+    {
+      "id": "SR_000368",
+      "note": "Opposing car driver called, rider stayed, both tests"
+    },
+    {
+      "id": "SR_000373",
+      "note": "Two drinking stops, public alert, hospital sample; removed route token"
+    },
+    {
+      "id": "SR_000383",
+      "note": "Dinner, calls, vehicle classification and two results"
+    },
+    {
+      "id": "SR_000392",
+      "note": "Unregistered motorcycle, injuries to separate pedestrians, surrender and detention"
+    },
+    {
+      "id": "SR_000395",
+      "note": "许某 and 许某菊 treated as same injured rider. Caller, hospital and written summons"
+    },
+    {
+      "id": "SR_000413",
+      "note": "Village name not bridge. Service route, excess and subsequent appearance"
+    },
+    {
+      "id": "SR_000464",
+      "note": "Register only, caller unknown. Stop at intersection followed by summons"
+    },
+    {
+      "id": "SR_000471",
+      "note": "Municipal staff reported. Oral fee agreement using input conversion, 22 pupils plus driver"
+    },
+    {
+      "id": "SR_000493",
+      "note": "Owner hired by principal and travelled with driver. Voluntary appearance of owner"
+    },
+    {
+      "id": "SR_000509",
+      "note": "Voluntary appearance already in report; expressway patrol and percentage"
+    },
+    {
+      "id": "SR_000518",
+      "note": "Surrender already present. Packet states excess 8 but 14 passengers plus driver totals 15 with capacity 8. Retained counts only"
+    },
+    {
+      "id": "SR_000533",
+      "note": "September 1 contract versus September 27 stop. No identified caller"
+    },
+    {
+      "id": "SR_000541",
+      "note": "Surrender already present. Missing school placard and exact return time"
+    },
+    {
+      "id": "SR_000571",
+      "note": "Alert register only. Stop distinct from later meeting on bridge. Owner identified"
+    },
+    {
+      "id": "SR_000590",
+      "note": "Transport inspectors stopped bus and called; patrol counted"
+    },
+    {
+      "id": "BOTH_001237",
+      "note": "Voluntary appearance following summons in 2018, crash 2017"
+    },
+    {
+      "id": "BOTH_000001",
+      "note": "Taxi used by victims in 2011, private car stop after midnight 2013. Repeated 陈某某 not assumed identical across incidents. Ages at first incident."
+    },
+    {
+      "id": "BOTH_000003",
+      "note": "No patrol stop or disability recorded. Market to factory, fight and fractures."
+    },
+    {
+      "id": "BOTH_000004",
+      "note": "SUV not bus. Only cyclist died in crash. Earlier assault injury excluded from crash count. Masked surrender offence unresolved."
+    },
+    {
+      "id": "BOTH_000005",
+      "note": "Suspect 胥某某, brother-in-law witness. Ages 2013 vs 2014 based on dates, synthetic DOB assigned to suspect. Distinct breath and blood units."
+    },
+    {
+      "id": "BOTH_000006",
+      "note": "Removed city and injury numbering mistaken for people. Synthetic family ages and surnames corrected. Two sons injured, no road stop. Added 小某."
+    },
+    {
+      "id": "BOTH_000007",
+      "note": "Driver of white vehicle left it behind. Motorcyclist died, pillion injured. Earlier birthday assault involved different victim."
+    },
+    {
+      "id": "BOTH_000008",
+      "note": "Injury from push after interception, not impact. Separate pursuit car."
+    },
+    {
+      "id": "BOTH_000010",
+      "note": "Older brother synthetic age adjusted. Debt dispute, accidental blow, actual victim, separate surrender and unplated motorcycle."
+    },
+    {
+      "id": "BOTH_000011",
+      "note": "Crash 27 August, arrest 5 February. Separate assault victim 於积明 given synthetic profile, not witness 余某. No assumed event order."
+    },
+    {
+      "id": "BOTH_000012",
+      "note": "Traffic stop in 2014, assault in 2013. Event ages from DOB, maxillary fracture, no invented incapacity."
+    },
+    {
+      "id": "BOTH_000014",
+      "note": "Two people injured in subsequent fight. Licence temporarily withheld. Breath 87, blood 93."
+    },
+    {
+      "id": "BOTH_000016",
+      "note": "Fishing dispute and four vehicle contacts. False plate, injury after last crash, same-day voluntary appearance. First three vehicle assignments unspecified."
+    },
+    {
+      "id": "BOTH_000017",
+      "note": "2017 roadside check not crash. 2016 property impact and two assault injuries. Four distinct alcohol readings. Removed two compensation fragments."
+    },
+    {
+      "id": "BOTH_000018",
+      "note": "Three October crash injuries distinct from August nasal fractures. Passenger vehicle not bus."
+    },
+    {
+      "id": "BOTH_000022",
+      "note": "Pedestrian and husband injured separately. Corrected sister profile and traffic assistant. Drinking location distinct from scene."
+    },
+    {
+      "id": "BOTH_000025",
+      "note": "Distinct nonfatal April assault and fatal September collision. Full cyclist code, no invented arrest."
+    },
+    {
+      "id": "BOTH_000028",
+      "note": "Removed county token 高某. January surrender refers to December stabbing only."
+    },
+    {
+      "id": "BOTH_000029",
+      "note": "Sept 2 drinking, crash Sept 3. Rider requested bus. July shop dispute separate."
+    },
+    {
+      "id": "BOTH_000030",
+      "note": "Three trucks, two injured, one death on scene. Former spouse wounded in July. Synthetic spouse corrected and driver linked."
+    },
+    {
+      "id": "BOTH_000031",
+      "note": "March motorcycle fatality distinct from May detention yard assault. Ages at May event updated in prose."
+    },
+    {
+      "id": "BOTH_000032",
+      "note": "Passenger fracture caused by steering lock after collision, no crash injury established."
+    },
+    {
+      "id": "BOTH_000802",
+      "note": "No patrol stop. Restored two guards, spouse, karaoke trip, surrender and medical findings. Kept localized vehicle."
+    },
+    {
+      "id": "BOTH_000035",
+      "note": "One rear impact and assault. August MRI was not another attack. Synthetic mother and sister aligned with testimony, Zhang witness treated as mother alias."
+    },
+    {
+      "id": "BOTH_000036",
+      "note": "Two vehicles hit one pedestrian. First driver surrendered next morning. Separate August assault on photographer and separate surrender."
+    },
+    {
+      "id": "BOTH_000037",
+      "note": "Two fatalities on electric bicycle. Earlier glass assault victim distinct."
+    },
+    {
+      "id": "BOTH_000038",
+      "note": "Restored actual driver, opposing car, departure and separate 2015 stone assault. Rami age 28 at collision."
+    },
+    {
+      "id": "BOTH_000039",
+      "note": "Oct 1 unplated motorcycle crash distinct from Aug 2002 ambush. Synthetic births shifted 14 years for two assailants to avoid implied ages 8 and 11. Old motorcycle plate omitted."
+    },
+    {
+      "id": "BOTH_000045",
+      "note": "April assault at age 51, June surrender and September stop at age 52. Preserved mg/ml."
+    },
+    {
+      "id": "BOTH_000047",
+      "note": "January driver Wang Jia, pedestrian died on scene. July restaurant attack separate. Two additional accomplices unnamed in localization."
+    },
+    {
+      "id": "BOTH_000054",
+      "note": "Van driver Lu fled. Pursuing Toyota driver Li fractured hand during ensuing fight."
+    },
+    {
+      "id": "BOTH_000056",
+      "note": "Driver Jiang stayed. Opposing electric tricycle on shoulder. Ages at January crash. June assault outside hotel."
+    },
+    {
+      "id": "BOTH_000057",
+      "note": "Three consecutive impacts. Waiting motorist died, cyclist injured. April ear injury at construction site."
+    },
+    {
+      "id": "BOTH_000059",
+      "note": "Parked electric tricycle. Assault after stopping 30 m further. Three named injured, surrender February."
+    },
+    {
+      "id": "BOTH_000063",
+      "note": "Two scenes three minutes apart. Blood sampling does not establish alcohol. Distinct market assault and two voluntary appearances."
+    },
+    {
+      "id": "BOTH_000065",
+      "note": "1962 is Teng birth date. Distinct driver Pi. Unplated motorcycle and self-report, no roadblock."
+    },
+    {
+      "id": "BOTH_000803",
+      "note": "Hu drove sedan, Guo drove van. Third person Wang injured with brick after impact."
+    },
+    {
+      "id": "BOTH_000069",
+      "note": "Employer separate from probationary driver. Zhang passenger per incident clause, unexplained Wang in liability clause not counted. February wage fight separate."
+    },
+    {
+      "id": "BOTH_000070",
+      "note": "Breath 148 and blood 156. January surrender relates to stair incident only. Synthetic elder brother aligned."
+    },
+    {
+      "id": "BOTH_000073",
+      "note": "Unregistered tractor vs car. Separate June clinic dispute. Female spouse profile restored."
+    },
+    {
+      "id": "BOTH_000074",
+      "note": "He is female passenger and girlfriend. May 2017 kitchen knife attack distinct from June 2016 collision."
+    },
+    {
+      "id": "BOTH_000075",
+      "note": "Pedestrian knocked down, friends intercepted fleeing driver. Fractures attributed to friend only."
+    },
+    {
+      "id": "BOTH_000076",
+      "note": "Added missing wife Yan with synthetic age 52. March date is medical assessment. Stone aimed at driver hit spouse."
+    },
+    {
+      "id": "BOTH_000077",
+      "note": "Minor reversing collision. Three fractured ribs sustained five days earlier at rail freight yard."
+    },
+    {
+      "id": "BOTH_000079",
+      "note": "2014 garage dispute, March appearance, September 2015 stop. Removed false person extracted from ethanol string."
+    },
+    {
+      "id": "BOTH_000081",
+      "note": "Separated July punch after tail lamp impact and January tricycle stop. Removed place token Ding."
+    },
+    {
+      "id": "BOTH_000082",
+      "note": "Passenger Zhang distinct from assault victim Cui. Police attended after assault. Restored test dates."
+    },
+    {
+      "id": "BOTH_000083",
+      "note": "Wrong-way impact with Cai. An was separate assaulted driver. Damage localized using supplied DZD reference."
+    },
+    {
+      "id": "BOTH_000086",
+      "note": "Three injured. Adjusted synthetic elder sister and girlfriend. Separate 2015 assault and surrender."
+    },
+    {
+      "id": "BOTH_000087",
+      "note": "Other rider fled. Driver stayed and called. Synthetic married couple aligned. Birthday on crash date."
+    },
+    {
+      "id": "BOTH_000088",
+      "note": "April 2014 apartment assault distinct from February 2015 stop. Added missing Zuo with synthetic name and age."
+    },
+    {
+      "id": "BOTH_000804",
+      "note": "Packet 90. February arrest was not another assault. Added synthetic Gu driver and aged uncle by marriage consistently."
+    },
+    {
+      "id": "BOTH_000091",
+      "note": "Restored flight and west-east direction. Earlier assault at karaoke venue. Ages calculated at crash."
+    },
+    {
+      "id": "BOTH_000092",
+      "note": "Loader rear wheel hit pedestrian. Distinct April hoe assault and November surrender. Removed geographic origin Jiang."
+    },
+    {
+      "id": "BOTH_000094",
+      "note": "Repair shop assault involved three people. No patrol stop. Fracture sustained by intervener."
+    },
+    {
+      "id": "BOTH_000095",
+      "note": "Deliberate rear strike after pursuit. Wife disarmed driver. Surrender with father-in-law. Split collapsed dinner guests using synthetic second name."
+    },
+    {
+      "id": "BOTH_000096",
+      "note": "August deliberate strike and October rear impact, two different injured pairs. BAC only October. Damage conversion concerns dagger only."
+    },
+    {
+      "id": "BOTH_000097",
+      "note": "April victim was former spouse's partner. September disturbance without established injury. Synthetic ex-wife profile aligned."
+    },
+    {
+      "id": "BOTH_000098",
+      "note": "Separated two Zhang identities using synthetic victim. Removed vehicle brand token. No checkpoint."
+    },
+    {
+      "id": "BOTH_000103",
+      "note": "Both acts around midnight. No chronology inferred. Restored fractures and BAC."
+    },
+    {
+      "id": "BOTH_000105",
+      "note": "November 2012 right-of-way fight and surrender. October 2013 unrelated assistance to police omitted."
+    },
+    {
+      "id": "BOTH_000106",
+      "note": "Median barrier damage at input conversion. Waited after third-party call. Separate planned knife attack."
+    },
+    {
+      "id": "BOTH_000107",
+      "note": "Four taxis. Two parked taxis shared one vehicle extraction. Third parked by Marwan before birthday. February assault distinct."
+    },
+    {
+      "id": "BOTH_000108",
+      "note": "Near miss only. Driver blocked van. Both men pursued fallen driver. May surrender."
+    },
+    {
+      "id": "BOTH_000112",
+      "note": "Added synthetic Zhu and Su profiles. April instigation, electric baton seizure, August crossing fatality and next day surrender."
+    },
+    {
+      "id": "BOTH_000113",
+      "note": "Parking employee fatally stabbed after parking dispute. No checkpoint. Surrender one hour later."
+    },
+    {
+      "id": "BOTH_000114",
+      "note": "Former spouses corrected. Arrest on site and later appearance both retained. Victim reported driving."
+    },
+    {
+      "id": "BOTH_000116",
+      "note": "Gao blocked vehicle. Passenger Yong accidentally stabbed while intervening. Phone surrender after departure."
+    },
+    {
+      "id": "BOTH_000117",
+      "note": "One incident. Caller distinct from sword victim. Source 84.2mg/100mg has uncertain denominator; no conversion or numerical claim in narrative."
+    },
+    {
+      "id": "BOTH_000118",
+      "note": "Intentional impact after restaurant fight. Iron bar used on store door, not person."
+    },
+    {
+      "id": "BOTH_000119",
+      "note": "Source 90.21mg/100m1 read as mg/100ml. Rider injured, no plate. Separate nursery assault in 2017."
+    },
+    {
+      "id": "BOTH_000121",
+      "note": "Packet BOTH_000121 reviewed. أخذت عينة دم نذير على الساعة 06:05 فبلغ تركيز الكحول 1.20 ملغ لكل مل."
+    },
+    {
+      "id": "BOTH_000123",
+      "note": "Packet BOTH_000123 reviewed. انتظر هشام بالمكان بعد علمه بالبلاغ وأظهر تحليل دمه 143.4 ملغ من الكحول لكل 100 مل. وفي واقعة النادي أبلغ بنفسه وانتظر وصول المصالح المختصة وأقر بالوقائع."
+    },
+    {
+      "id": "BOTH_000126",
+      "note": "Packet BOTH_000126 reviewed. كشف تحليل دم رؤى في اليوم نفسه عن 283.96 ملغ من الكحول لكل 100 مل."
+    },
+    {
+      "id": "BOTH_000127",
+      "note": "Packet BOTH_000127 reviewed. اتصل شعيب موساوي بالإسعاف والأمن وانتظر بالمكان، وأجري الفحص الطبي الشرعي للمتوفيين."
+    },
+    {
+      "id": "BOTH_000128",
+      "note": "Packet BOTH_000128 reviewed. سماع الشهود والضحيتين وتحليل دم يوسف الذي احتوى على 137.10 ملغ من الكحول لكل 100 مل."
+    }
+  ],
+  "remaining_high": []
+}

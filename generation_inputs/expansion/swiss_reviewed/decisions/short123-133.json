@@ -1,0 +1,175 @@
+{
+ "351": {
+  "id": "SR_CH_a96d5f7c7900fcd9",
+  "p": "Y f51 injured_driver;other u other_driver;doctor m first_doctor",
+  "note": "Stationary rear impact, cervical injury. Restore rehabilitation. Fibromyalgia predates crash. C benefits.",
+  "spans": [
+   [
+    222,
+    475
+   ],
+   [
+    588,
+    713
+   ]
+  ],
+  "profile": {
+   "351.Y": {
+    "birth_year": 1949
+   }
+  }
+ },
+ "360": {
+  "id": "SR_CH_b0aabe6a1d3e3d32",
+  "p": "B m39 injured_driver;other m intoxicated_driver;S m examiner;M m treating_doctor;T m ophthalmologist",
+  "note": "Other driver intoxicated, no BAC. Restore full incapacity dates, later symptoms and suspected connection. C benefits.",
+  "spans": [
+   [
+    310,
+    836
+   ],
+   [
+    869,
+    1103
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "head_on_collision_intoxicated_other_driver",
+  "accident": true,
+  "profile": {
+   "360.B": {
+    "birth_year": 1956
+   }
+  }
+ },
+ "477": {
+  "id": "SR_CH_f8a74643c43260cc",
+  "p": "A m exiting_driver;B f slowing_driver;X m motorcyclist_complainant",
+  "note": "Remove repeated passage. Overtaking allowed, speeding unestablished. B complaint only, injuries unspecified. C seeks prosecution.",
+  "spans": [
+   [
+    29,
+    928
+   ],
+   [
+    1194,
+    1283
+   ]
+  ]
+ },
+ "525": {
+  "id": "PJ_CH_114a6b1fe507961f",
+  "p": "T m manager_and_driver;buyers u customers",
+  "note": "Restore recovery and CHF 445.30 expenses, pistol brokering and March 2002 cocaine driving once. Distinguish trade from consumption, no stop inferred. C appeal.",
+  "spans": [
+   [
+    29,
+    1111
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "cocaine_driving_and_connected_drug_activity",
+  "accident": false,
+  "profile": {
+   "525.T": {
+    "profession": "مسير شركة إدارة عقارية"
+   }
+  }
+ },
+ "562": {
+  "id": "PJ_CH_213370f532a003f5",
+  "p": "X f daughter_suspect;A m deceased_father;B f injured_mother;C m intervening_brother",
+  "note": "Father attacked first, disarmed then mother attacked while brother called emergency number. D mentioned only in compensation. C appeal.",
+  "spans": [
+   [
+    16,
+    1067
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "562.X": 25,
+   "562.A": 58,
+   "562.B": 53,
+   "562.C": 29
+  }
+ },
+ "577": {
+  "id": "PJ_CH_2daccf4d62582c4e",
+  "p": "X m alleged_supplier;Y u associate;Z u buyer;subscriber m registered_subscriber;others u intermediaries",
+  "note": "5.450 kg includes 5.1 kg. Separate phone registration and use. X denied, later acknowledged orders for Y. C disputes facts.",
+  "spans": [
+   [
+    377,
+    910
+   ],
+   [
+    963,
+    1178
+   ]
+  ]
+ },
+ "586": {
+  "id": "PJ_CH_3320aa7ac6de8440",
+  "p": "X m suspect_driver;owner u plate_owner;client f threatened_customer;employee m bank_employee",
+  "note": "Restore unpaid fuel July 10 and plate theft same or previous day. July 11 CHF 62800 and ~EUR 8800. Dec traffic interception and search. C sentence.",
+  "spans": [
+   [
+    474,
+    1485
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "vehicle_stop_recovery_after_robbery",
+  "accident": false
+ },
+ "596": {
+  "id": "PJ_CH_3a059eee6dfb319c",
+  "p": "Y m driver_complainant;Z f passenger;A.X m suspected_pedestrian;B.X f accompanying_wife",
+  "note": "Crossing dispute, passenger inferred kick from sound. 20 cm mark. Add police, repair 1965.80 CHF and complaint. C challenges attribution.",
+  "spans": [
+   [
+    679,
+    1771
+   ],
+   [
+    1848,
+    1867
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "suspected_vehicle_damage_at_crossing",
+  "accident": false
+ },
+ "717": {
+  "id": "PJ_CH_7e0f033f86b14f86",
+  "p": "X m suspect;A u supplier;B u joint_seller;C u main_buyer;D u assistant;E u second_buyer",
+  "note": "Two distinct lots ~10kg each. B involved in both resales but only second purchase. Add surveillance and arrest period without inferring precise date. C denial.",
+  "spans": [
+   [
+    470,
+    1959
+   ]
+  ]
+ },
+ "794": {
+  "id": "PJ_CH_a4498da788e655f5",
+  "p": "X m38 suspect;buyers u customers;family u recipients",
+  "note": "Age at start. 1650 minimum, 779 alleged, 592 seized of 3021 g at average 48.4%. Transfer CHF 22721 once. C dispute.",
+  "spans": [
+   [
+    831,
+    1708
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "794.X": {
+    "birth_year": 1964,
+    "children_count": 5
+   }
+  }
+ }
+}

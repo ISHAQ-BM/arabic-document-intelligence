@@ -1,0 +1,249 @@
+{
+ "364": {
+  "id": "SR_CH_b42aa0e62a463084",
+  "p": "A m driver;passenger m witness;officers u two_endangered_officers",
+  "note": "Retain one account including repeated refusal to obey. Two officers stepped aside, no contact. Above 60 estimate disputed by driver and passenger. C contest.",
+  "spans": [
+   [
+    296,
+    851
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "checkpoint_endangerment_and_disobedience",
+  "accident": false
+ },
+ "370": {
+  "id": "SR_CH_b80d4dd3878f3534",
+  "p": "P f29 injured_rear_passenger;husband m driver;other u wrong_way_motorist;R m treating_doctor",
+  "note": "Wrong-way car on motorway prompted evasive turn. Guardrail contact only. Husband below 100. Separate immediate findings and later symptoms. C insurance.",
+  "spans": [
+   [
+    10,
+    89
+   ],
+   [
+    225,
+    987
+   ],
+   [
+    1020,
+    1346
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "wrong_way_motorway_avoidance",
+  "accident": true,
+  "ages": {
+   "370.husband": 34
+  },
+  "profile": {
+   "370.P": {
+    "birth_year": 1974,
+    "profession": "عاملة",
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "383": {
+  "id": "SR_CH_bfad44b331493c34",
+  "p": "H f23 injured_driver;other m following_driver;passenger f injured_rear_passenger;R u treating_doctor;K u subsequent_doctor",
+  "note": "Restore H and early treatment. Cervical fracture belongs to rear passenger. H sprain and thoracic bruise. C benefits.",
+  "spans": [
+   [
+    20,
+    544
+   ],
+   [
+    667,
+    841
+   ]
+  ],
+  "profile": {
+   "383.H": {
+    "birth_year": 1972,
+    "profession": "أستاذة تربية بدنية"
+   }
+  }
+ },
+ "389": {
+  "id": "SR_CH_c36419e0eff17254",
+  "p": "X m injured_driver",
+  "note": "Add D deer distraction and 5–20 km/h estimated excess at times. No deer collision. 100 alleged in B not established. C contests gravity. Wet dark road, tree and fire rescue.",
+  "spans": [
+   [
+    16,
+    758
+   ],
+   [
+    2495,
+    2800
+   ]
+  ]
+ },
+ "438": {
+  "id": "SR_CH_e021d98cb07e318a",
+  "p": "K f53 injured_driver",
+  "note": "Crash and admission 18 May 2010 supported repeatedly. Omit anomalous 2001 clinic report date. Clockwise ~170 degrees, landed on wheels. Retain trauma and surgery, later psychiatric causation unresolved. C insurance.",
+  "spans": [
+   [
+    16,
+    37
+   ],
+   [
+    183,
+    637
+   ],
+   [
+    656,
+    1166
+   ]
+  ],
+  "profile": {
+   "438.K": {
+    "birth_year": 1956,
+    "profession": "موظفة تجارية"
+   }
+  }
+ },
+ "570": {
+  "id": "PJ_CH_2739c0aba4e970e3",
+  "p": "Z m rider_and_assault_victim;S m officer_accused;U u accompanying_officer",
+  "note": "Helmet stop leads directly to custody assault. S alone attributed blows in cell and entrance. Detention about one hour. C challenge.",
+  "spans": [
+   [
+    79,
+    1659
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "moped_stop_and_custodial_assault",
+  "accident": false
+ },
+ "582": {
+  "id": "PJ_CH_3125c49375e105f1",
+  "p": "X m organizer;A m intermediary_and_abductee;B m accomplice;C m accomplice;D m injured_resident;E m accomplice;client m intended_buyer;cousin m relative",
+  "note": "Restore B.b abduction and release during arrests. 26500 CHF per A. D defended himself and escaped earlier. Car confinement unrelated to driving offence. C sentence.",
+  "spans": [
+   [
+    791,
+    2573
+   ]
+  ]
+ },
+ "642": {
+  "id": "PJ_CH_51ddae3ee36b1e58",
+  "p": "V m farm_operator;F u former_cohabitant;I m injured_visitor;N m injured_helper;S m injured_helper",
+  "note": "Remove duplicate. 80 cm level. I right arm, N head, S left hand fracture. N sprayed first and S recovered can. C appeal.",
+  "spans": [
+   [
+    29,
+    1285
+   ]
+  ],
+  "profile": {
+   "642.V": {
+    "profession": "مزارع"
+   }
+  }
+ },
+ "649": {
+  "id": "PJ_CH_547408d24737ab56",
+  "p": "X.B m attacker_with_pipe;A u first_restrainer;Y m injured_victim;X.A m brother_who_kicked;passers u interveners",
+  "note": "Separate A from X.A. Injuries outside only. Initial jumping kick and pipe missed, passers restrained brothers. Remove inferred mental state. C procedural.",
+  "spans": [
+   [
+    16,
+    1844
+   ]
+  ]
+ },
+ "680": {
+  "id": "PJ_CH_668fcddc355c131b",
+  "p": "X m father_suspect;A.Y v infant_daughter;B.Y f mother_and_partner",
+  "note": "Feb 13 or 14–15, child about two weeks old. Distinguish rib, neck, brain and feeding injuries from later bilateral arm fractures. C intent disputed. D identifies mother.",
+  "spans": [
+   [
+    16,
+    1585
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "680.X": 32,
+   "680.B.Y": 30
+  }
+ },
+ "699": {
+  "id": "PJ_CH_6f13025ea1ac86c8",
+  "p": "A u wallet_owner;B u wallet_owner;unknown u unidentified_perpetrator;X m excluded_person",
+  "note": "Restore images, identity doubts, search and passport alibi. X in Brazil, never identify him as thief. 4500 withdrawn vs three failed attempts. C compensation.",
+  "spans": [
+   [
+    21,
+    644
+   ],
+   [
+    1213,
+    1365
+   ],
+   [
+    1716,
+    2005
+   ]
+  ]
+ },
+ "792": {
+  "id": "PJ_CH_a327666bea3d1fb8",
+  "p": "A m suspect_son;B f elderly_mother;C u issuer;D m check_provider;E m colleague;director m bank_director;courier u unidentified_courier;employee m reporting_employee",
+  "note": "Restore cheque origin and false painting story. Keep FF 370000, CHF 90465 credit, CHF 10000 and 60000 transfers, FF 250000 shipment distinct. Theft reported, thief unknown. C fraud contested.",
+  "spans": [
+   [
+    174,
+    2039
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "792.A": 46,
+   "792.B": 74
+  }
+ },
+ "885": {
+  "id": "PJ_CH_d41aafd8587ab1a7",
+  "p": "B.X v daughter_caller;A.X m arrested_father_and_complainant;patrol u four_officers;Y u police_civilian;Z u police_civilian;C m prison_doctor;D u witness;E u witness",
+  "note": "Competing accounts Aug 11, alleged Aug 12 assault uncorroborated in B. No assignment of grey-haired person. Aug 14 exam, findings unavailable. Nov complaint. C seeks inquiry.",
+  "spans": [
+   [
+    16,
+    979
+   ],
+   [
+    2365,
+    2408
+   ],
+   [
+    2441,
+    2630
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "885.A.X": 48
+  }
+ },
+ "899": {
+  "id": "PJ_CH_ddf0304eb43f2914",
+  "p": "X m courier;Y m supplier;Z m commissioning_party",
+  "note": "Jan 10 received about 40 capsules of ~8 g. Delivery described as 320 capsules inconsistently, mention delivery without count. Jan 30 second trip 60 at ~10 g each and airport arrest. C group involvement contested.",
+  "spans": [
+   [
+    964,
+    1520
+   ]
+  ]
+ }
+}

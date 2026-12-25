@@ -1,0 +1,184 @@
+{
+ "358": {
+  "id": "SR_CH_af68692e8dcfbf36",
+  "p": "X m turning_driver;A m injured_cyclist",
+  "note": "Right turn toward parking, same direction cycle lane. Bike damaged, no damage found on car. C disputes facts.",
+  "spans": [
+   [
+    16,
+    598
+   ]
+  ]
+ },
+ "371": {
+  "id": "SR_CH_b8b0ff979b705940",
+  "p": "X f turning_driver;A m injured_motorcyclist;truck m signalling_driver",
+  "note": "Truck stopped in queue signalled X. A passed to right, hip replacement, inpatient care and rehab. C disputes negligence.",
+  "spans": [
+   [
+    16,
+    996
+   ]
+  ]
+ },
+ "375": {
+  "id": "SR_CH_ba6eb4f2fd4a576c",
+  "p": "A m driver;other u struck_driver",
+  "note": "Restore stated maximum 120–130, radio change, airbags. Limit 120. Other car at 80 spun to parapet then shoulder. C licence.",
+  "spans": [
+   [
+    11,
+    709
+   ],
+   [
+    1034,
+    1085
+   ]
+  ]
+ },
+ "544": {
+  "id": "PJ_CH_1ab2616f638633c5",
+  "p": "X m intermediary;Y m buyer;Z m supplier",
+  "note": "Add Dec 4 first contact. 250 g first delivery, four more at bar and two at fuel station. No traffic context. C contests involvement.",
+  "spans": [
+   [
+    16,
+    807
+   ]
+  ]
+ },
+ "607": {
+  "id": "PJ_CH_40e63342cdd80243",
+  "p": "X m38 alleged_importer",
+  "note": "Age range at start 1993. 614 t, value >9m CHF, gain >1m, duties and VAT estimates distinct from later assessment. Profession alone insufficient for traffic. C appeal.",
+  "spans": [
+   [
+    10,
+    454
+   ]
+  ],
+  "profile": {
+   "607.X": {
+    "birth_year": 1954,
+    "profession": "سائق شاحنة وزن ثقيل"
+   }
+  }
+ },
+ "666": {
+  "id": "PJ_CH_5f85c1bc8e34b45b",
+  "p": "X m suspect;C u associated_person",
+  "note": "Damaged drinks dispenser and theft. Bottle DNA on neck, two friends. B notes inadequate explanation, no direct observation. C denial.",
+  "spans": [
+   [
+    16,
+    552
+   ],
+   [
+    1555,
+    1744
+   ]
+  ]
+ },
+ "775": {
+  "id": "PJ_CH_9aea28ace98d5e9b",
+  "p": "X m suspect;B m injured_guard_at_door;A m injured_intervening_guard;third u assisting_guard",
+  "note": "Closing time refusal. A throat wound 16 cm ten stitches, jacket cut. B left hand. Pepper spray until police. C further inquiry.",
+  "spans": [
+   [
+    1047,
+    2025
+   ]
+  ],
+  "profile": {
+   "775.A": {
+    "profession": "عون أمن"
+   },
+   "775.B": {
+    "profession": "عون أمن"
+   }
+  }
+ },
+ "826": {
+  "id": "PJ_CH_b2b95d7a80fd4cfa",
+  "p": "X m buyer;A u supplier;B u courier",
+  "note": "Restore Aug 11 180 g and entry prohibition with source end 2099. Sep 2 65 units net 721.8 g, B expelling, X detained. C contested.",
+  "spans": [
+   [
+    573,
+    1379
+   ]
+  ]
+ },
+ "831": {
+  "id": "PJ_CH_b47457dcfacc7a74",
+  "p": "A m suspect;B f card_owner;employee f bank_employee",
+  "note": "Account and ID cards stolen. Alteration of given name and signature, photo attached. CHF 1000 attempted only. Employee noticed and called police. C unrelated counts.",
+  "spans": [
+   [
+    177,
+    1030
+   ]
+  ]
+ },
+ "897": {
+  "id": "PJ_CH_dc292120518f825d",
+  "p": "X m suspect;A f former_partner;B m deceased_husband_of_cousin;cousin f host;sister f threatened_relative;relative m threatened_brother_in_law",
+  "note": "B used pepper spray. Four shots then X returned and fired fatal fifth. Add alleged unauthorized carrying. Separate 2007 vehicle case. C appeal.",
+  "spans": [
+   [
+    16,
+    867
+   ],
+   [
+    971,
+    1063
+   ]
+  ]
+ },
+ "921": {
+  "id": "PJ_CH_eccdfc0e633ee230",
+  "p": "A m injured_target_and_prior_shooter;C f daughter_injured_in_2004;X m son_in_law;D u shooter_2007;E u friend_reference",
+  "note": "Restore earlier five shots by A at daughter causing paralysis. In 2007 D shot A who survived. Instigator unknown. C seeks finding against X, no implication of X or E as fact.",
+  "spans": [
+   [
+    392,
+    1137
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "921.A": 56,
+   "921.C": 29,
+   "921.X": 31
+  },
+  "profile": {
+   "921.C": {
+    "marital_status_ar": "متزوجة",
+    "relation": "wife of X._"
+   },
+   "921.X": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "932": {
+  "id": "PJ_CH_f1c73762cf5bdaa8",
+  "p": "X m29 regional_collector;A m national_fund_manager;B u predecessor;C m operational_contact;G u alleged_leader;july u two_july_participants;sept u two_september_participants;others u intervening_bystanders",
+  "note": "Restore organization roles, July attempt, Sept burglary CHF 8556.50. Two others entered. Nine transfers CHF 3468.51 and Sep 26, 29, 30 movements 2000 and 4330, latter twice in same chain. B disputes organization and laundering. No C.",
+  "spans": [
+   [
+    2580,
+    5995
+   ]
+  ],
+  "cat": null,
+  "kind": "organized_theft_and_alleged_money_laundering",
+  "profile": {
+   "932.X": {
+    "birth_year": 1979,
+    "education_ar": "شهادة جامعية في الحقوق"
+   }
+  }
+ }
+}

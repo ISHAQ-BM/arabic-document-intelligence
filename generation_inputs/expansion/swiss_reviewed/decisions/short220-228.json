@@ -1,0 +1,128 @@
+{
+ "345": {
+  "id": "SR_CH_a5deb593166e2859",
+  "p": "S f22 injured_motorist;other m oncoming_driver;doctor m treating_doctor",
+  "note": "April date only. Right elbow and left knee. July diagnosis and April 16 incapacity start distinct from collision date. Oncoming car drift in bend. C pension.",
+  "spans": [
+   [
+    16,
+    598
+   ]
+  ],
+  "profile": {
+   "345.S": {
+    "birth_year": 1980,
+    "profession": "طالبة إدارة أعمال"
+   }
+  }
+ },
+ "487": {
+  "id": "SR_CH_fc750c1edd94082e",
+  "p": "S f22 injured_driver;other u other_driver",
+  "note": "1994 rear collision only. Sept 1998 second rear impact and 1999 icy fall with right shoulder injury separate. C pension.",
+  "spans": [
+   [
+    29,
+    280
+   ]
+  ],
+  "profile": {
+   "487.S": {
+    "birth_year": 1971,
+    "profession": "موظفة بنك"
+   }
+  }
+ },
+ "527": {
+  "id": "PJ_CH_118c50fb7e1f66f2",
+  "p": "X m suspect;Y f abducted_victim",
+  "note": "Restore July 28 meeting at 15:00. Threats of sale and homicide unverified, CHF 30000 offered not paid. July 29 04:45 complaint. Hypothetical border control only. No C.",
+  "spans": [
+   [
+    843,
+    2614
+   ]
+  ]
+ },
+ "545": {
+  "id": "PJ_CH_1ad020bde20a3e92",
+  "p": "X m alleged_organizer;A u co_organizer;B m courier;C u supplier;others u intermediaries_and_buyers",
+  "note": "Seven assignments, three successful total 4 kg, four unrealized incl seventh never started. Restore aliases, countries, CHF 258860 deposits and withdrawals. Omit unsupported separate F transactions. C denial.",
+  "spans": [
+   [
+    719,
+    1990
+   ]
+  ]
+ },
+ "689": {
+  "id": "PJ_CH_6bfac38d738bedd7",
+  "p": "X m former_husband;Y f former_wife_victim",
+  "note": "Restore attempts to prevent help and eventual police call. Mutual slaps then X compressed neck. Alcohol unit corrupted, omit numeric value. C disputes coercion.",
+  "spans": [
+   [
+    540,
+    1881
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "689.X": {
+    "marital_status_ar": "مطلق"
+   },
+   "689.Y": {
+    "marital_status_ar": "مطلقة"
+   }
+  }
+ },
+ "747": {
+  "id": "PJ_CH_8df80af6bf153417",
+  "p": "X m21 suspect;friend f accompanying_partner;dealer m deceased_seller;witness m threatened_passerby",
+  "note": "Restore Feb 23–24 date and consumption. Payment dispute, witness threatened, money and drugs taken. Death in hospital March 2. Bus stop location only. C challenge.",
+  "spans": [
+   [
+    1221,
+    2728
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "747.X": {
+    "birth_date": "18/11/1980"
+   }
+  }
+ },
+ "805": {
+  "id": "PJ_CH_a842b97d0437ace9",
+  "p": "X m suspect;A f former_partner_victim",
+  "note": "Restore cohabitation dates. At least five reported assaults. Summary ends Apr 27, specific final event Apr 28. Use late April 2013 for period and retain specific date without adding to count. C contested.",
+  "spans": [
+   [
+    1195,
+    2065
+   ]
+  ]
+ },
+ "807": {
+  "id": "PJ_CH_aaaa9a5b4320a419",
+  "p": "X m shop_owner;buyers u customers",
+  "note": "101 kg purchased, reported 75 kg sold, profit ~7500. A 11.985 kg seizure vs B 11.895 cultivated, preserve distinct figures. Separate 1998 inventory. C appeal.",
+  "spans": [
+   [
+    4,
+    1792
+   ],
+   [
+    2325,
+    2557
+   ]
+  ],
+  "profile": {
+   "807.X": {
+    "profession": "صاحب محل"
+   }
+  }
+ }
+}

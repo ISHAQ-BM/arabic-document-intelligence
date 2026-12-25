@@ -1,0 +1,351 @@
+{
+ "352": {
+  "id": "SR_CH_aa252f7b70486392",
+  "p": "X f car_driver;A u van_driver",
+  "note": "Indicator left, X checked right only after seeing van stopped. Rear right corner struck. Remove duplicated fine. C appeal.",
+  "spans": [
+   [
+    29,
+    808
+   ]
+  ]
+ },
+ "391": {
+  "id": "SR_CH_c5d6f0f87e68cd44",
+  "p": "A m injured_cyclist;other u truck_driver",
+  "note": "Left elbow dislocation with bone avulsion. Add one week in hospital and fifty days in cast. C insurance.",
+  "spans": [
+   [
+    4,
+    173
+   ],
+   [
+    272,
+    356
+   ]
+  ],
+  "profile": {
+   "391.A": {
+    "profession": "جزار بدون عمل"
+   }
+  }
+ },
+ "392": {
+  "id": "SR_CH_c5f592058e2d4a4e",
+  "p": "A m32 injured_person;other u car_driver",
+  "note": "Parking garage, approximately 20 km/h. Left knee and shoulder. C later causality disputed.",
+  "spans": [
+   [
+    210,
+    512
+   ]
+  ],
+  "profile": {
+   "392.A": {
+    "birth_year": 1981,
+    "profession": "عامل عزل"
+   }
+  }
+ },
+ "398": {
+  "id": "SR_CH_c9d045d35319c6f3",
+  "p": "A m driver",
+  "note": "Snow skid across opposite lane, marker and fence then slope. No deliberate wrong way. C licence.",
+  "spans": [
+   [
+    16,
+    414
+   ]
+  ]
+ },
+ "408": {
+  "id": "SR_CH_cec18000c3a969c9",
+  "p": "C.A m deceased_motorcyclist;D f car_driver;A.A f spouse_reference;B.A u son_reference",
+  "note": "Yamaha main road, BMW entering. Death at scene. B speed estimate 115–131 versus 80. C wife and son are relatives only.",
+  "spans": [
+   [
+    10,
+    337
+   ],
+   [
+    753,
+    849
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "408.C.A": {
+    "marital_status_ar": "متزوج",
+    "children_minimum": 1
+   }
+  },
+  "ages": {
+   "408.C.A": 47
+  }
+ },
+ "416": {
+  "id": "SR_CH_d039fe3792299e1f",
+  "p": "L m27 injured_cyclist;other m car_driver",
+  "note": "Morning crash and cranial CT bleeding. Later psychiatric assessment separate. C coverage.",
+  "spans": [
+   [
+    16,
+    239
+   ]
+  ],
+  "profile": {
+   "416.L": {
+    "birth_year": 1979,
+    "profession": "موظف"
+   }
+  }
+ },
+ "419": {
+  "id": "SR_CH_d5d8d80415a9ffbe",
+  "p": "X m driver;friend m towing_helper;employee m road_maintenance_recipient",
+  "note": "Snow, deer, nine posts. Towed with help, reported next day. B test evasion issue, C contested. No intoxication or pollution established.",
+  "spans": [
+   [
+    16,
+    534
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "delayed_notification_and_suspected_test_evasion",
+  "accident": true
+ },
+ "446": {
+  "id": "SR_CH_e46651c1b9d69286",
+  "p": "X m truck_driver;lead m car_driver;pedestrian f intending_to_cross",
+  "note": "Truck rear-ended still rolling car braking for woman. No injuries, CHF 2000 total. Category C since 1967. C licence.",
+  "spans": [
+   [
+    188,
+    705
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "446.X": 61
+  },
+  "profile": {
+   "446.X": {
+    "profession": "سائق شاحنة"
+   }
+  }
+ },
+ "475": {
+  "id": "SR_CH_f5dda8696bf504aa",
+  "p": "S m porsche_driver;alfa u overtaken_driver;other u second_overtaken_driver",
+  "note": "Pass on right of two vehicles then return. No impact or specific endangerment described. C traffic fine.",
+  "spans": [
+   [
+    145,
+    507
+   ]
+  ],
+  "cat": null,
+  "kind": "passing_on_right",
+  "accident": false
+ },
+ "548": {
+  "id": "PJ_CH_1bccd45ab0d2c89e",
+  "p": "A m courier;friend m vehicle_provider_companion;X m remote_contact;payer u unidentified_payer",
+  "note": "Restore debt arrangement and car provider. Arrest awaiting balance, no road check. Distinguish 17100 received from 17135.55 seized, 1890 g gross drug vs 893.9 g pure. C laundering.",
+  "spans": [
+   [
+    183,
+    1032
+   ]
+  ]
+ },
+ "569": {
+  "id": "PJ_CH_254b65b0e61bce1e",
+  "p": "X m suspect;A m injured_party;doctor u examiner",
+  "note": "Cafe, blows and fall. April 2 findings distinct from nonspecific MRI April 5. C denial.",
+  "spans": [
+   [
+    715,
+    1537
+   ]
+  ]
+ },
+ "580": {
+  "id": "PJ_CH_2f0c24bdb54f5ea5",
+  "p": "X m intermediary_and_courier;C m brother_in_law_recipient;D u unidentified_supplier",
+  "note": "Two transactions 50 and 150 g. X guaranteed payment and carried 500 g but C absent. 35% average. No traffic stop. C acquittal request.",
+  "spans": [
+   [
+    582,
+    1426
+   ]
+  ]
+ },
+ "616": {
+  "id": "PJ_CH_43c57c2b03c41271",
+  "p": "X m waiter_suspect;Y m injured_cook",
+  "note": "Waiter stabbed cook once after towel missed, plate into sink. B ends with fatal wording but A describes attempted killing. C unresolved. Hold outcome.",
+  "spans": [
+   [
+    558,
+    1634
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true,
+  "profile": {
+   "616.X": {
+    "profession": "نادل"
+   },
+   "616.Y": {
+    "profession": "طباخ"
+   }
+  }
+ },
+ "648": {
+  "id": "PJ_CH_544a57ac60ca4178",
+  "p": "X f reporting_party_suspect;daughter v4 reported_finder;owner v watch_owner_daughter",
+  "note": "Four reported, three located in wardrobe. Two rings reportedly found by child. False watch report admitted. Daughter roles may overlap. No C.",
+  "spans": [
+   [
+    29,
+    853
+   ]
+  ],
+  "cat": null,
+  "kind": "suspected_false_theft_claim",
+  "profile": {
+   "648.X": {
+    "children_minimum": 1
+   }
+  }
+ },
+ "742": {
+  "id": "PJ_CH_8823e4f87261f0d8",
+  "p": "X b17 rider_and_seller;B u buyer",
+  "note": "Stolen plate used on unregistered moped, then sold with plate. Separate delivery vehicle speed 75/50 in 2018. Age 17–18 at first event, protect identity. C disputed.",
+  "spans": [
+   [
+    893,
+    1326
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "stolen_plate_use_and_separate_speeding",
+  "accident": false,
+  "profile": {
+   "742.X": {
+    "birth_year": 1999
+   }
+  }
+ },
+ "780": {
+  "id": "PJ_CH_9bfd4956ce553754",
+  "p": "X m suspect;B m owner_complainant",
+  "note": "Unlocked car, phone from rear seat bag returned. Restore entry ban and Sep arrest as distinct context. C disputes immigration allegation. Preserve countries for this context.",
+  "spans": [
+   [
+    580,
+    1281
+   ]
+  ]
+ },
+ "803": {
+  "id": "PJ_CH_a7ec1304f1eb090c",
+  "p": "X m suspect;A u apprehended_participant;B u participant",
+  "note": "44 watches worth 441865 CHF, three recovered. Only A caught in woods. Bicycle found, perpetrator of bike theft unspecified. C remand.",
+  "spans": [
+   [
+    470,
+    1513
+   ]
+  ]
+ },
+ "828": {
+  "id": "PJ_CH_b3d72403c24e5ca6",
+  "p": "B m victim;A m nearby_associate;group m threatening_group;striker m member_who_hit_victim",
+  "note": "Homophobic threat. One group member struck B. A several metres away. No assault attributed to A. C compensation.",
+  "spans": [
+   [
+    16,
+    416
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "828.A": 22
+  }
+ },
+ "884": {
+  "id": "PJ_CH_d26f263a3bdad7ff",
+  "p": "X m attacker;Y m accomplice_tracking_victim;Z m victim",
+  "note": "Planning 6–7 March, attack 13 March. Pistol butt. Two parcels, second lost in flight. C contested.",
+  "spans": [
+   [
+    570,
+    1547
+   ]
+  ]
+ },
+ "888": {
+  "id": "PJ_CH_d663b78f05ecda60",
+  "p": "X m courier;suppliers u unnamed_suppliers;recipients u unnamed_recipients",
+  "note": "Vehicle interception at customs. Five packs 2967 g at 32.4–39.2%. Two prior journeys by admission. EUR 4000 each. Exclude later aggregate court amount. C remand.",
+  "spans": [
+   [
+    10,
+    1096
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "vehicle_customs_drug_interception",
+  "accident": false
+ },
+ "892": {
+  "id": "PJ_CH_d999c180af1e8e8f",
+  "p": "X m suspect;A u deceased_victim;other1 u theft_participant;other2 u theft_participant",
+  "note": "X alone applied headlock. Two others involved afterward. Just under 50000 CHF. Financial motive alleged. C contests legal characterization.",
+  "spans": [
+   [
+    16,
+    501
+   ]
+  ]
+ },
+ "909": {
+  "id": "PJ_CH_e71840bcdc9c5df6",
+  "p": "X m alleged_buyer_driver;A u seller",
+  "note": "CHF 23 cocaine purchase then use alleged. Restore A's detention. C challenges signature and raises alibi. No evidence of impaired driving or traffic stop.",
+  "spans": [
+   [
+    520,
+    806
+   ],
+   [
+    836,
+    891
+   ]
+  ]
+ },
+ "945": {
+  "id": "PJ_CH_fe36bb4a5918e217",
+  "p": "X m suspect;A f threatened_cashier;B m threatened_bystander",
+  "note": "Cashier then B threatened, X grabbed B twice. Failed till opening. Knife discarded, recovery unspecified. C attempt.",
+  "spans": [
+   [
+    16,
+    843
+   ]
+  ],
+  "profile": {
+   "945.A": {
+    "profession": "أمينة صندوق"
+   }
+  },
+  "kind": "attempted_armed_robbery"
+ }
+}

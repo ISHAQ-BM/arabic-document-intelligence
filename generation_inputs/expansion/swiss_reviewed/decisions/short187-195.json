@@ -1,0 +1,121 @@
+{
+ "329": {
+  "id": "SR_CH_9c3f9df488fe21c1",
+  "p": "S m van_driver;F m deceased_moped_rider",
+  "note": "Overtaking across solid line and hatched area, moped turns left. Preserve decreasing distances and speeds. One crash July 6, transfer 13th and death 19th once. C appeal.",
+  "spans": [
+   [
+    29,
+    1559
+   ]
+  ]
+ },
+ "403": {
+  "id": "SR_CH_cbe6c62ef5f26a83",
+  "p": "X m72 driver;other m van_driver;pedestrian u crossing_pedestrian",
+  "note": "Van stopped to let pedestrian cross. Rear impact after braking and attempted avoidance. No attribution to 2012 evaluation. C licence.",
+  "spans": [
+   [
+    10,
+    475
+   ]
+  ],
+  "profile": {
+   "403.X": {
+    "birth_year": 1938
+   }
+  }
+ },
+ "425": {
+  "id": "SR_CH_d8412443ec2693a6",
+  "p": "A m19 injured_motorcyclist;other f car_driver;bus u bus_driver",
+  "note": "Sep 7 collision after car grazed bus and crossed involuntarily. Left fractures, right wrist, four surgeries by Oct 2. C benefits.",
+  "spans": [
+   [
+    224,
+    1297
+   ]
+  ],
+  "profile": {
+   "425.A": {
+    "birth_year": 1992,
+    "profession": "مختص في الإعلام الآلي"
+   }
+  }
+ },
+ "529": {
+  "id": "PJ_CH_127d60d539d37cd3",
+  "p": "X m suspect;A u injured_first_victim;B m injured_second_victim",
+  "note": "Separate Jan 2010 and three months later assaults, A recovered. Sep 2011 luggage 1000 g mixture equals 777 pure. C sentence.",
+  "spans": [
+   [
+    16,
+    949
+   ]
+  ]
+ },
+ "720": {
+  "id": "PJ_CH_7edf30b5214ccf5b",
+  "p": "X m suspect;A m injured_brother;B m deceased_brother;C u examiner;D u examiner",
+  "note": "Restore assault around 05:40 with stolen knives. A injured, B eight lesions and same-day death. Later psychiatric report distinct. C treatment.",
+  "spans": [
+   [
+    1104,
+    1826
+   ]
+  ],
+  "cat": null,
+  "kind": "burglary_followed_by_fatal_assault"
+ },
+ "824": {
+  "id": "PJ_CH_b2218bcc563ee095",
+  "p": "X m suspect;B f threatened_employee;Y m night_porter",
+  "note": "Restore renewed struggle and shot hitting ground behind fleeing porter then shop window. Alcohol suspected. No casualty or amount stated. C appeal.",
+  "spans": [
+   [
+    16,
+    1634
+   ]
+  ],
+  "profile": {
+   "824.Y": {
+    "profession": "بواب ليلي"
+   },
+   "824.B": {
+    "profession": "موظفة فندق"
+   }
+  }
+ },
+ "890": {
+  "id": "PJ_CH_d725d232310953eb",
+  "p": "X m alleged_attacker;Y v alleged_attacker;A v injured_party;B m injured_intervener;C u companion;D u companion;group u later_attackers",
+  "note": "Restore B outpatient and incapacity dates, A facial injury, surgery >8 hours and three weeks inpatient. C sentence. No traffic event.",
+  "spans": [
+   [
+    10,
+    1427
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "890.X": 22,
+   "890.B": 21
+  }
+ },
+ "924": {
+  "id": "PJ_CH_eef67eb6b956eb0a",
+  "p": "X m suspected_courier;A u alleged_principal;witness u later_witness",
+  "note": "Transport suspicion only. Ten trace bags in bin distinct from alleged kg. Restore voice, translation and bag disputes. C appeal.",
+  "spans": [
+   [
+    210,
+    585
+   ],
+   [
+    1493,
+    2072
+   ]
+  ]
+ }
+}

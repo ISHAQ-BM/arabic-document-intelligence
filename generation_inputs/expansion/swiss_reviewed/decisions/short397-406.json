@@ -1,0 +1,142 @@
+{
+ "386": {
+  "id": "SR_CH_c126c5ffe8c8aa33",
+  "p": "E m driver;F m ejected_front_passenger;G u passenger;unknown u joining_driver;H u oncoming_driver",
+  "note": "80 limit not measured speed. Avoidance left and back right, fence and rollover. Only F severe back injury reported. No impact with H or other car established. C civil.",
+  "spans": [
+   [
+    29,
+    1033
+   ]
+  ]
+ },
+ "439": {
+  "id": "SR_CH_e0340471f8e8957e",
+  "p": "X u impact_driver;Y u other_alleged_racer;Z m other_alleged_racer;F.D m injured_turning_driver;passenger f seriously_injured_passenger;C.A v deceased_rear_passenger",
+  "note": "Restore alleged racing sequence, stage speeds and following distances. Only X impact 101–116. One death, two injuries. C contests Z causation. Exclude separate Oct event.",
+  "spans": [
+   [
+    16,
+    1364
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "suspected_race_with_fatal_collision",
+  "accident": true
+ },
+ "449": {
+  "id": "SR_CH_e61ebf13c6750648",
+  "p": "A m19 seriously_injured_passenger;driver m bmw_driver",
+  "note": "Single BMW crash just after 04:45. A passenger with multiple serious injuries. Employment disputed, no driver identity or specific injuries. C benefits.",
+  "spans": [
+   [
+    16,
+    211
+   ]
+  ],
+  "profile": {
+   "449.A": {
+    "birth_year": 1991
+   }
+  }
+ },
+ "536": {
+  "id": "PJ_CH_1694d6d6e8e44751",
+  "p": "X m suspect;A f victim;child n later_born_child;others u interveners;additional u other_victims",
+  "note": "Restore Aug assault, medical report, complaint, six Oct–Nov confinement dates, three alleged sexual assaults and escape. Child born later, paternity unspecified. Separate alcohol-related threats and key theft, no driving facts linked to assaults. B contests. No C.",
+  "spans": [
+   [
+    2130,
+    3814
+   ],
+   [
+    3922,
+    4111
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "536.X": 40,
+   "536.A": 32
+  }
+ },
+ "573": {
+  "id": "PJ_CH_28eda15fdedca129",
+  "p": "A m suspect;C m suspect;B f victim;other u helper",
+  "note": "Restore missed train, two time windows, first approach by A, C lure, A restraint. Both implicated in assault. Do not identify which took chain or phone. Oct 22 exam reported Nov 6. C A contests.",
+  "spans": [
+   [
+    2133,
+    4419
+   ]
+  ]
+ },
+ "592": {
+  "id": "PJ_CH_37181dcfa9eb9615",
+  "p": "A m former_partner_suspect;B f victim;brother m first_intervener;worker m second_intervener;parents u parents",
+  "note": "Restore separation, threats, May 8 unauthorized vehicle use and theft, probable May 10 forced door, May 11 abdominal injury, next day threats alone reported. June 12 distinct attack, injuries, calls and later contact. C contests. No linked traffic control.",
+  "spans": [
+   [
+    1167,
+    4404
+   ]
+  ]
+ },
+ "660": {
+  "id": "PJ_CH_5df71d8648825afe",
+  "p": "X m24 detained_suspect;staff u treatment_staff;inmate u other_inmate;later u later_altercation_participant",
+  "note": "Restore drug findings, October departure and Nov 1 second altercation. May arrest inventory combined with home search, rifle unloaded with full magazine inserted. No attribution of tools to burglary. No C.",
+  "spans": [
+   [
+    2083,
+    2621
+   ],
+   [
+    2627,
+    3289
+   ],
+   [
+    3581,
+    3719
+   ]
+  ],
+  "profile": {
+   "660.X": {
+    "birth_year": 1992
+   }
+  }
+ },
+ "752": {
+  "id": "PJ_CH_9094448dd1804ed9",
+  "p": "X m suspected_company_owner;C m brother_and_informant;D u co_suspect;E u co_suspect;G u co_suspect;police u search_team",
+  "note": "Reported active lab and approx 21000 tablets. Ownership per C. X abroad, May 4 warrant. C jurisdiction, no assumption of criminal organization membership.",
+  "spans": [
+   [
+    16,
+    1093
+   ]
+  ]
+ },
+ "913": {
+  "id": "PJ_CH_e9e76340cd7cadf2",
+  "p": "X m37 suspect;Y f deceased_victim",
+  "note": "Restore Sept 18 homicide including last fatal kick after stabbing, motive per X. 2000 180 acquired ~130 passed on and separate use. Age at 2004. C expertise request.",
+  "spans": [
+   [
+    1165,
+    3055
+   ]
+  ],
+  "cat": null,
+  "kind": "homicide_and_drug_distribution",
+  "ages": {
+   "913.Y": 39
+  },
+  "profile": {
+   "913.X": {
+    "birth_year": 1966
+   }
+  }
+ }
+}

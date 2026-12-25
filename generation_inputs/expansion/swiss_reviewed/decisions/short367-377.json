@@ -1,0 +1,177 @@
+{
+ "347": {
+  "id": "SR_CH_a86901df4eb404c0",
+  "p": "A m motorcyclist;C f seriously_injured_pedestrian",
+  "note": "Restore glare between 100 and 11 m, ~40 km/h and 7–10 s. Pedestrian almost three quarters across, thrown 17 m. C disputes severity of fault.",
+  "spans": [
+   [
+    16,
+    1374
+   ]
+  ]
+ },
+ "356": {
+  "id": "SR_CH_ae298e4e758e8fdc",
+  "p": "A m motorcyclist;C m car_driver;police u attending_officers",
+  "note": "Restore attendance and photos, exhaust beneath front left tyre, motorcycle tyres on line. Conflicting narratives and later experts. No admission inferred from repair offer. C civil.",
+  "spans": [
+   [
+    11,
+    1421
+   ]
+  ]
+ },
+ "361": {
+  "id": "SR_CH_b1f05faa63a110b7",
+  "p": "K m28 injured_driver;other u following_driver",
+  "note": "Stopped before roundabout, hit from behind. Agreed accident statement. Hospital symptoms and normal X-rays, initial work absence. C benefits. No fraud inference from surveillance.",
+  "spans": [
+   [
+    14,
+    723
+   ],
+   [
+    859,
+    1037
+   ]
+  ],
+  "profile": {
+   "361.K": {
+    "birth_year": 1976,
+    "profession": "مساعد دهان"
+   }
+  }
+ },
+ "411": {
+  "id": "SR_CH_cf9097aa66fe8e5f",
+  "p": "A m30 injured_driver;other u left_turning_driver",
+  "note": "May collision oncoming vehicle turning left. Cervical sprain, sternum and right 11th rib fractures. Exclude January assault nasal fracture and dismissal. C pension.",
+  "spans": [
+   [
+    226,
+    471
+   ]
+  ],
+  "profile": {
+   "411.A": {
+    "birth_year": 1968
+   }
+  }
+ },
+ "523": {
+  "id": "PJ_CH_10831e6732fbc950",
+  "p": "X m suspect;first u unidentified_accomplice;B m victim;Y u passport_recipient;Z u passport_recipient;second u unidentified_accomplice;assistant f victim",
+  "note": "Restore passports in 2005 and separate Jan 2006 cafe theft. 2004 amounts 4600 and 2000 outside safes. B beaten but do not assign blows to X. Accomplice identity across events unknown. C contested.",
+  "spans": [
+   [
+    737,
+    969
+   ],
+   [
+    1078,
+    2472
+   ],
+   [
+    2585,
+    3227
+   ]
+  ]
+ },
+ "547": {
+  "id": "PJ_CH_1b5af3413171d659",
+  "p": "X m43 suspect;other u accomplice;guards u two_threatened_officers",
+  "note": "Nov 6 theft 11 watches total CHF 62105, threats following detention next day. Drug use separate, earlier driving excluded. C expulsion.",
+  "spans": [
+   [
+    2879,
+    3454
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "547.X": {
+    "birth_year": 1973,
+    "marital_status_ar": "مطلق"
+   }
+  }
+ },
+ "572": {
+  "id": "PJ_CH_28d3916c5f4176d7",
+  "p": "A m alleged_participant;D m alleged_participant;G.B f deceased_victim;E m alleged_participant;K u accompanying_person;F m alleged_participant_and_phone_thief",
+  "note": "Keep individual acts distinct. K only present and in dispute, A contacts E and F, F took phone. Mar 10 discovery at 07:24. Preserve blood vs urine and toxicology, cause of death unknown. C A disputes participation.",
+  "spans": [
+   [
+    1177,
+    3807
+   ]
+  ]
+ },
+ "593": {
+  "id": "PJ_CH_37ec7a0b69a1b9da",
+  "p": "X m suspect;Z m injured_victim;Y u second_injured_victim;friend u earlier_extortion_target;B u burglary_accomplice;C m lookout_and_card_user;others u group",
+  "note": "Restore May 7 2006 context. Five wounds Z, two Y. Corrected dates Feb 27 and May 22 2009. First card used by C, unsuccessful X. Second CHF 5500 plus failed 15800 attributed by indirect evidence. C appeal.",
+  "spans": [
+   [
+    957,
+    1899
+   ],
+   [
+    1958,
+    2617
+   ],
+   [
+    2783,
+    3993
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "593.X": 21,
+   "593.Z": 20
+  }
+ },
+ "725": {
+  "id": "PJ_CH_817f4f62ceedc309",
+  "p": "X m host_suspect;Z m injured_guest;A m threatened_intervener;B u guest;others u four_other_guests",
+  "note": "Add left neck injury 10 cm, nerve and muscle damage, permanent reduced sensation. Distinguish X 22:00 from Z 01:00 readings. Threat to A. C disputes intent.",
+  "spans": [
+   [
+    810,
+    2837
+   ]
+  ]
+ },
+ "918": {
+  "id": "PJ_CH_eb4386d61416a52d",
+  "p": "A m former_husband;B f complainant;children n two_children;friend m caller",
+  "note": "Restore marriage and 2008 divorce, pre-2005 knife threats, weekly violence and coercion with distinct periods. Dec 2010 firearm, Jan 13 documents, closed station, police intervention and Jan 14 complaint. B account contested in C.",
+  "spans": [
+   [
+    11,
+    381
+   ],
+   [
+    1413,
+    3796
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "918.A": 36,
+   "918.B": 33
+  },
+  "profile": {
+   "918.A": {
+    "marital_status_ar": "مطلق",
+    "children_count": 2
+   },
+   "918.B": {
+    "marital_status_ar": "مطلقة",
+    "children_count": 2
+   }
+  }
+ }
+}

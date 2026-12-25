@@ -1,0 +1,475 @@
+{
+ "494": {
+  "id": "PJ_CH_00744365fec710c1",
+  "p": "X m principal_suspect;A f cardholder_partner;B u struck_person;C u participant;D m accomplice;E u present;F u present;G v uninvolved;H m bottle_victim;I u arrival;J u arrival;K m robbery_victim;L f complainant;M f companion",
+  "note": "Four episodes. X took A’s card and withdrew CHF 2000. D struck H, not X. D took iPod and struck K while X took bag. L alleges sexual assault by X. C challenges several allegations. G uninvolved. Preserve distinct roles.",
+  "spans": [
+   [
+    1698,
+    2085
+   ],
+   [
+    2090,
+    2193
+   ],
+   [
+    2194,
+    2301
+   ],
+   [
+    2378,
+    3033
+   ],
+   [
+    3038,
+    3338
+   ],
+   [
+    3872,
+    3979
+   ],
+   [
+    4322,
+    4631
+   ],
+   [
+    4778,
+    6420
+   ]
+  ],
+  "cat": null,
+  "kind": "multi_episode_theft_assault_robbery_sexual_assault",
+  "ages": {
+   "494.X": 20,
+   "494.A": 21,
+   "494.D": 22,
+   "494.L": 24,
+   "494.M": 23
+  },
+  "profile": {
+   "494.L": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "495": {
+  "id": "PJ_CH_009ac82b50108f1a",
+  "p": "X m armed_suspect;Y u accomplice;O m injured_deputy;C m34 deceased_bystander",
+  "note": "CHF 7000 robbery followed by both men being restrained. X shot C fatally. O seriously wounded. O’s later suicide is a separate death. C concerns surviving family.",
+  "spans": [
+   [
+    159,
+    437
+   ],
+   [
+    438,
+    884
+   ]
+  ],
+  "cat": null,
+  "kind": "armed_robbery_homicide",
+  "profile": {
+   "495.C": {
+    "birth_year": 1962,
+    "children_minimum": 1,
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "496": {
+  "id": "PJ_CH_00bfdd86097766be",
+  "p": "A f cooperating_courier;B m later_traveller;C u contact_alias;D m husband;F u driver;X m pickup_suspect",
+  "note": "Airport customs, not a road stop. Restore surveillance, multiple calls, husband funding and two arrests. B carried no drugs. X reportedly used C’s identity, do not infer he made the calls. C seeks acquittal.",
+  "spans": [
+   [
+    1107,
+    1973
+   ],
+   [
+    1978,
+    3293
+   ],
+   [
+    3406,
+    3517
+   ]
+  ],
+  "profile": {
+   "496.A": {
+    "marital_status_ar": "متزوجة",
+    "relation": "wife of D._"
+   },
+   "496.D": {
+    "relation": "husband of A._"
+   }
+  }
+ },
+ "497": {
+  "id": "PJ_CH_0108600f2018cfc2",
+  "p": "X m assaulted_then_stabbing_suspect;Y u injured;Z u bottle_attacker_injured",
+  "note": "Parking area is a location only. Around four assailants. X punched then used 8 cm knife. Both Y and Z survived. C seeks reconsideration.",
+  "spans": [
+   [
+    16,
+    665
+   ]
+  ]
+ },
+ "498": {
+  "id": "PJ_CH_01b544c0c0acef57",
+  "p": "X m watch_theft_suspect;A m armed_accomplice",
+  "note": "Organised group. A restrained staff, X broke cases, 49 plus 3 watches valued at CHF 741250. Separate later arrest of A. C concerns sentence.",
+  "spans": [
+   [
+    1375,
+    1543
+   ],
+   [
+    1544,
+    2107
+   ]
+  ],
+  "cat": null,
+  "kind": "armed_robbery"
+ },
+ "499": {
+  "id": "PJ_CH_01c14ea0fbfc4b35",
+  "p": "X b suspect_age_disputed;Y u injured_person;doctor m rescuer",
+  "note": "Age materially disputed. Registered birth 1 January 1984 versus asserted 28 July 1987. C supplies passport evidence. No adult identity or age assigned. 18 June attack, 22 June arrest.",
+  "spans": [
+   [
+    1979,
+    2425
+   ],
+   [
+    2426,
+    2508
+   ]
+  ],
+  "hold": true
+ },
+ "500": {
+  "id": "PJ_CH_04f52aaadbaf215b",
+  "p": "A m shooter;B u threatened_worshipper;C u seriously_injured;X u worshipper",
+  "note": "Threats against family then mosque incident. B threatened at gunpoint, C hit during 12 shots. X is a different worshipper. C section concerns compensation.",
+  "spans": [
+   [
+    10,
+    581
+   ]
+  ],
+  "kind": "threats_and_shooting"
+ },
+ "501": {
+  "id": "PJ_CH_0550fa7118518282",
+  "p": "X m suspect;innkeeper m injured_innkeeper;woman f injured_person",
+  "note": "Two injured. Second victim mistaken for innkeeper. Glass broken after first blow. C contests legal qualification.",
+  "spans": [
+   [
+    16,
+    369
+   ]
+  ]
+ },
+ "502": {
+  "id": "PJ_CH_0760921710f01024",
+  "p": "X m suspect;A f partner;B m deceased",
+  "note": "Customary union only. B stabbed in fight. Separate drink-driving count has no proven link to this journey. C disputes charge.",
+  "spans": [
+   [
+    16,
+    563
+   ]
+  ],
+  "profile": {
+   "502.X": {
+    "relation": "customary partner of A._"
+   },
+   "502.A": {
+    "relation": "customary partner of X._"
+   }
+  },
+  "kind": "fatal_stabbing"
+ },
+ "503": {
+  "id": "PJ_CH_086cb70b3c12ac15",
+  "p": "B m waiter_coowner;A m injured_guest;X m disputed_participant",
+  "note": "A alleges memory loss. B and X give separate versions. Preserve pinch and punch as allegations. C seeks acquittal.",
+  "spans": [
+   [
+    16,
+    1050
+   ]
+  ],
+  "profile": {
+   "503.B": {
+    "profession": "نادل وشريك في ملكية الملهى"
+   }
+  }
+ },
+ "504": {
+  "id": "PJ_CH_086dbd4e5a05e982",
+  "p": "A f78 victim;X m suspect",
+  "note": "Attempted assault of 78-year-old. Alcohol history and range once only. C separates unrelated road offences.",
+  "spans": [
+   [
+    29,
+    518
+   ],
+   [
+    708,
+    877
+   ]
+  ],
+  "cat": null,
+  "kind": "attempted_sexual_assault"
+ },
+ "505": {
+  "id": "PJ_CH_0942ef9dd84ddcc9",
+  "p": "X u householder;officer m investigating_officer",
+  "note": "516 plants versus 2050 g dried flowers. Destruction on different dates. THC result applies to flowers only. C seeks remand.",
+  "spans": [
+   [
+    17,
+    476
+   ],
+   [
+    481,
+    660
+   ]
+  ]
+ },
+ "506": {
+  "id": "PJ_CH_09e81da1ff99b65b",
+  "p": "A u organiser;B f organiser;C m assistant;courier m courier",
+  "note": "Two separate 940 g consignments. Same courier. C received €1500. Second interrupted. Section C corroborates quantities and distinct roles.",
+  "spans": [
+   [
+    16,
+    787
+   ],
+   [
+    788,
+    1257
+   ]
+  ],
+  "kind": "cocaine_trafficking"
+ },
+ "507": {
+  "id": "PJ_CH_0a4438da85a37e6e",
+  "p": "X m suspected_assailant;B m suspected_bar_attacker;A m injured_person;C f treating_doctor",
+  "note": "Only B wielded metal bar. Restore prognosis and later symptoms separately. C concerns sanction.",
+  "spans": [
+   [
+    893,
+    1522
+   ],
+   [
+    1523,
+    2177
+   ]
+  ]
+ },
+ "508": {
+  "id": "PJ_CH_0a829db844d66dd6",
+  "p": "X m courier",
+  "note": "Four runs. 660 g pure equivalent total, no stated mode of travel or interception. C disputes grounds.",
+  "spans": [
+   [
+    10,
+    279
+   ]
+  ]
+ },
+ "509": {
+  "id": "PJ_CH_0c05d0dd3b5a91d4",
+  "p": "X m19 suspected_participant;Y m suspected_accomplice;A m deceased;E m confidant",
+  "note": "CHF 280 cash separate from unspecified postal debit. Joint suffocation. Add pre-arrest account to E as testimony, not observation. C procedural.",
+  "spans": [
+   [
+    543,
+    1085
+   ],
+   [
+    2038,
+    2284
+   ]
+  ],
+  "profile": {
+   "509.X": {
+    "birth_date": "13/04/1982",
+    "profession": "عامل في قطاع الفندقة"
+   }
+  },
+  "kind": "robbery_and_homicide"
+ },
+ "510": {
+  "id": "PJ_CH_0c1a2f2faf67f297",
+  "p": "A m collector;B u addressee;X m suspect;D u address_reference;E u address_reference;F u collaborator",
+  "note": "First package separate from two later seized parcels. 15 and 16 baskets, 1075 and 1090 g respectively. C references seized cash with no amount.",
+  "spans": [
+   [
+    16,
+    845
+   ]
+  ]
+ },
+ "511": {
+  "id": "PJ_CH_0ca9d0c47d70a78c",
+  "p": "X m traveller",
+  "note": "Eight candles. 2992 g mixture, 2691 g pure. Exact amount unknown to traveller. C sentencing.",
+  "spans": [
+   [
+    16,
+    473
+   ]
+  ]
+ },
+ "512": {
+  "id": "PJ_CH_0d0f2ddd4911bc0e",
+  "p": "X b juvenile_suspect;A u companion;B u injured_person;friend v companion_of_B",
+  "note": "Juvenile jurisdiction in B. Only X struck with board. A departed with him. C disputes extent of injury.",
+  "spans": [
+   [
+    16,
+    921
+   ]
+  ]
+ },
+ "513": {
+  "id": "PJ_CH_0d5dfad1d503b8ac",
+  "p": "X m injured_complainant;Y m bar_manager;A u companion;B m supporting_witness;C u companion;D m doorman",
+  "note": "Restore complaint and opposed accounts from B and D once each. C confirms uncertainty. Four sutures.",
+  "spans": [
+   [
+    17,
+    211
+   ],
+   [
+    216,
+    1189
+   ],
+   [
+    1194,
+    1410
+   ]
+  ],
+  "profile": {
+   "513.Y": {
+    "profession": "مسير حانة"
+   },
+   "513.D": {
+    "profession": "بواب"
+   }
+  }
+ },
+ "514": {
+  "id": "PJ_CH_0e1cb538d7c14d4c",
+  "p": "Y f seller;A u network_leader;X m proceeds_recipient;Y.A m husband",
+  "note": "Y and husband Y.A are distinct. Two periods, separate direct and indirect quantities. C references X in related appeal.",
+  "spans": [
+   [
+    16,
+    772
+   ]
+  ],
+  "profile": {
+   "514.Y": {
+    "marital_status_ar": "متزوجة",
+    "relation": "wife of Y.A._"
+   },
+   "514.Y.A": {
+    "relation": "husband of Y._"
+   }
+  }
+ },
+ "515": {
+  "id": "PJ_CH_0e78867c71060b9e",
+  "p": "X m injured_installer;A m site_manager;unknown u unidentified_person",
+  "note": "4.5 m fall. Unknown person removed central supports. A’s design responsibility alleged only. C cautions against blame.",
+  "spans": [
+   [
+    16,
+    891
+   ],
+   [
+    1103,
+    1209
+   ]
+  ],
+  "cat": null,
+  "kind": "worksite_injury"
+ },
+ "516": {
+  "id": "PJ_CH_0ef1b540f07e47c3",
+  "p": "C u injured_person;D u first_attacker;X n alleged_second_attacker",
+  "note": "D delivered first punch. Second attributed to juvenile X, disputed in C–E. A and B are places.",
+  "spans": [
+   [
+    16,
+    358
+   ],
+   [
+    443,
+    549
+   ]
+  ]
+ },
+ "517": {
+  "id": "PJ_CH_0f2ce54ef7246f0f",
+  "p": "X m father_suspect;A v child_victim;wife f injured_mother",
+  "note": "1996–March 2001 physical and sexual abuse allegations concerning daughter. Separate August 2001 hammer attack on mother who survived. Father surrendered. No C. Keep child anonymous.",
+  "spans": [
+   [
+    970,
+    1154
+   ],
+   [
+    1159,
+    1402
+   ],
+   [
+    1407,
+    2480
+   ]
+  ],
+  "cat": null,
+  "kind": "domestic_abuse_and_attempted_homicide",
+  "profile": {
+   "517.A": {
+    "source_birth_year": 1990,
+    "minor": true,
+    "gender": "female"
+   },
+   "517.X": {
+    "marital_status_ar": "منفصل عن زوجته"
+   }
+  },
+  "ages": {
+   "517.X": 41,
+   "517.wife": 38
+  }
+ },
+ "518": {
+  "id": "PJ_CH_0fb468cbbedc4494",
+  "p": "Y m officer;J m intercepted_person;X m arrested_suspect",
+  "note": "J and Z are aliases. X’s prints and DNA from two distinct premises. C contests accusation. Do not infer ownership.",
+  "spans": [
+   [
+    16,
+    746
+   ],
+   [
+    747,
+    853
+   ]
+  ],
+  "profile": {
+   "518.J": {
+    "aliases": [
+     "Z._"
+    ]
+   }
+  }
+ }
+}

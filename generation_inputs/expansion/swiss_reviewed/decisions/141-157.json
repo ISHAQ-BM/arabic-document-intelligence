@@ -1,0 +1,302 @@
+{
+ "141": {
+  "id": "SR_CH_29bc01c93116cd24",
+  "p": "Z f injured_driver;X m truck_driver",
+  "note": "Two impacts. Car came to rest beside rails, truck across track. Z later tetraplegic. B defect disputed. C standing only.",
+  "spans": [
+   [
+    10,
+    941
+   ]
+  ]
+ },
+ "142": {
+  "id": "SR_CH_2bcd4271eca42e5a",
+  "p": "X m overtaking_driver_with_abrasions;Y m injured_driver",
+  "note": "Both rolled on 4.8 m road. Y unbelted, eleven days hospital. X alleged Y accelerated. No C or established contact.",
+  "spans": [
+   [
+    16,
+    857
+   ],
+   [
+    2393,
+    2450
+   ]
+  ]
+ },
+ "143": {
+  "id": "SR_CH_2c3e294516590c6c",
+  "p": "X m driver;D.Y f68 deceased_pedestrian;B.Y m husband_ahead;A.Y f daughter_behind;C.Y m son_not_attributed_to_scene",
+  "note": "Explicit correction D.Y died, A.Y daughter behind. Separate later estimates 51–75 and 56–75. Expert at least 1.3 seconds, tribunal nearly two seconds excluded. C civil claim.",
+  "spans": [
+   [
+    668,
+    1717
+   ]
+  ],
+  "cat": null,
+  "kind": "fatal_pedestrian_collision",
+  "ages": {
+   "143.B.Y": 71,
+   "143.A.Y": 37,
+   "143.C.Y": 42
+  },
+  "profile": {
+   "143.D.Y": {
+    "birth_year": 1937,
+    "marital_status_ar": "متزوجة",
+    "children_count": 2
+   }
+  }
+ },
+ "144": {
+  "id": "SR_CH_2ca140ccedb34eda",
+  "p": "A f43 injured_rear_passenger;husband m driver;other u opposing_driver",
+  "note": "Asleep in rear during head-on impact. Transfer next day and discharge June 22. C benefits.",
+  "spans": [
+   [
+    245,
+    1073
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "144.husband": 46
+  },
+  "profile": {
+   "144.A": {
+    "birth_year": 1947,
+    "profession": "عاملة بمؤسسة",
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "145": {
+  "id": "SR_CH_2d5c10ed8d9b3741",
+  "p": "J f34 injured_driver;other u tractor_driver;B f treating_doctor",
+  "note": "Tractor from left. Same-day right arm and left knee symptoms distinct from later treatment. C pension.",
+  "spans": [
+   [
+    241,
+    808
+   ]
+  ],
+  "profile": {
+   "145.J": {
+    "birth_year": 1951,
+    "profession": "مسيرة شركة ومساهمة بالأغلبية"
+   }
+  }
+ },
+ "146": {
+  "id": "SR_CH_2e68dce7dbdac49e",
+  "p": "X m54 truck_driver;other u oncoming_driver",
+  "note": "Truck left front into car left rear after braking. B includes truck moved before marking, alleged speed and road position. C licence.",
+  "spans": [
+   [
+    17,
+    412
+   ],
+   [
+    1487,
+    1636
+   ]
+  ],
+  "profile": {
+   "146.X": {
+    "birth_year": 1945
+   }
+  }
+ },
+ "147": {
+  "id": "SR_CH_2ea055fe5c4ff0f2",
+  "p": "B f injured_driver;other u following_driver;W m treating_doctor;D m examining_doctor;U m followup_doctor",
+  "note": "Restore next-day diagnosis, collar, medication and June x-ray. C4–5 ligament injury suspected only, January 2005 follow-up negative. C appeal.",
+  "spans": [
+   [
+    147,
+    854
+   ],
+   [
+    984,
+    1269
+   ]
+  ],
+  "profile": {
+   "147.B": {
+    "profession": "موظفة"
+   }
+  }
+ },
+ "148": {
+  "id": "SR_CH_2ebadab6c7a54f91",
+  "p": "K m44 injured_motorcyclist;car f car_driver",
+  "note": "Bus lane queue pass. Car pulled left. Two right femur fractures operated same day. March hospital then April clinic discharge. C insurance.",
+  "spans": [
+   [
+    251,
+    806
+   ]
+  ],
+  "profile": {
+   "148.K": {
+    "birth_year": 1955,
+    "profession": "بائع"
+   }
+  }
+ },
+ "149": {
+  "id": "SR_CH_2efc68bd53e813c0",
+  "p": "X m following_driver;front m injured_driver",
+  "note": "Slowed to 20–30 before hard braking. Both cars damaged, front driver injured. C licence.",
+  "spans": [
+   [
+    16,
+    513
+   ]
+  ]
+ },
+ "150": {
+  "id": "SR_CH_3178d711f78be5f7",
+  "p": "Y m33 injured_motorcyclist;A u truck_driver",
+  "note": "Left turn across bike path. Left leg and back, went home then hospital Jan 29 to Mar 23. Preserve Y description, no blackout or amnesia. C insurer disputes long-term causation.",
+  "spans": [
+   [
+    14,
+    581
+   ],
+   [
+    2321,
+    2585
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "150.Y": {
+    "birth_date": "03/07/1961"
+   }
+  }
+ },
+ "151": {
+  "id": "SR_CH_321c9715d1d53160",
+  "p": "F f23 injured_passenger;driver u driver",
+  "note": "Passenger in reversing car in car park. Other vehicle occupancy unstated. Next-day cervical sprain. C benefits.",
+  "spans": [
+   [
+    16,
+    437
+   ]
+  ],
+  "profile": {
+   "151.F": {
+    "birth_year": 1976,
+    "profession": "متربصة في صياغة الذهب"
+   }
+  }
+ },
+ "152": {
+  "id": "SR_CH_3354a01a98211c3c",
+  "p": "J f50 injured_driver;other u following_driver",
+  "note": "Bridge collision. Apparently excessive speed and no braking, no number. Same-day cervical sprain. Remove broken prefix and later rehabilitation. C benefits.",
+  "spans": [
+   [
+    116,
+    386
+   ]
+  ],
+  "profile": {
+   "152.J": {
+    "birth_year": 1955,
+    "profession": "عاملة مساعدة"
+   }
+  }
+ },
+ "153": {
+  "id": "SR_CH_34298ccfeb954f6c",
+  "p": "X f driver;rider m deceased_motorcyclist",
+  "note": "U turn from bus bay across solid line. Oncoming rider struck right side and died later. Restore damage to both. C licence.",
+  "spans": [
+   [
+    16,
+    687
+   ]
+  ]
+ },
+ "154": {
+  "id": "SR_CH_34d940074578432b",
+  "p": "S m58 injured_cyclist;other u moped_rider",
+  "note": "Cyclist brainstem and bilateral frontal bleeding, occipital fracture. Hospital June 7–19. Wife a colleague, not an occupant. C benefits.",
+  "spans": [
+   [
+    29,
+    296
+   ],
+   [
+    1012,
+    1052
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "154.S": {
+    "birth_year": 1941,
+    "profession": "معلم ابتدائي",
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "155": {
+  "id": "SR_CH_34db05e257d03a01",
+  "p": "M m injured_scooter_rider;other u car_driver;C m treating_doctor",
+  "note": "Car cut across, scooter fell. Ambulance then home same day. May record describes brief loss of consciousness and contusions. C benefits.",
+  "spans": [
+   [
+    247,
+    526
+   ],
+   [
+    840,
+    1119
+   ]
+  ],
+  "cat": null,
+  "kind": "scooter_fall",
+  "profile": {
+   "155.M": {
+    "profession": "عامل في تنقية المعادن الثمينة"
+   }
+  }
+ },
+ "156": {
+  "id": "SR_CH_34f31d96d6cf4613",
+  "p": "A m driver;B f injured_pedestrian",
+  "note": "Heavy rain at 23:10. Near illuminated crossing by rail station, front left impact, unconscious. Separate trauma from later impairments, permanent incapacity tentative. C appeal.",
+  "spans": [
+   [
+    10,
+    1264
+   ]
+  ]
+ },
+ "157": {
+  "id": "SR_CH_357b39f8c435ce9d",
+  "p": "P f22 injured_driver;front u oncoming_driver;rear u following_driver;V f treating_doctor",
+  "note": "Around 30 km/h, braking for oncoming car then rear impact. Joint statement, delayed symptoms. June 17 diagnosis and incapacity through June 29. C benefits.",
+  "spans": [
+   [
+    271,
+    1068
+   ]
+  ],
+  "profile": {
+   "157.P": {
+    "birth_year": 1974,
+    "profession": "مربية أطفال ومساعدة منزلية"
+   }
+  }
+ }
+}

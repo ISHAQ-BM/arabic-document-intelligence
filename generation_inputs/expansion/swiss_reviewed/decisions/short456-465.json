@@ -1,0 +1,188 @@
+{
+ "343": {
+  "id": "SR_CH_a445490cffb72aa5",
+  "p": "X m56 van_driver;B m deceased_motorcyclist;C u following_driver;H m reconstruction_expert",
+  "note": "Add reconstruction estimates only. 61–74 before braking not impact speed. Fatal contact with van after fall, bike then hit car. Avoidability at 60 uncertain. C appeal.",
+  "spans": [
+   [
+    1737,
+    2659
+   ],
+   [
+    3674,
+    4543
+   ],
+   [
+    5974,
+    6057
+   ]
+  ],
+  "profile": {
+   "343.X": {
+    "birth_year": 1957
+   },
+   "343.H": {
+    "profession": "مهندس"
+   }
+  }
+ },
+ "519": {
+  "id": "PJ_CH_0fbe2d6d8b776bda",
+  "p": "A.X m36 suspect_father;Y f27 deceased_partner;B.X v12 daughter_witness_victim;C.X b11 son_victim;D.X v7 daughter;E.X v5 daughter;brothers u burial_helpers;nephew m burial_helper;friend m witness;mother f victim_mother",
+  "note": "Restore family history, prior violence, children of each union. Ages at 1998. B.X witnessed through window and was threatened. Do not identify brother sought by taxi with son. Later abuse separate. C appeal.",
+  "spans": [
+   [
+    1439,
+    4424
+   ]
+  ],
+  "profile": {
+   "519.A.X": {
+    "birth_year": 1961
+   },
+   "519.Y": {
+    "birth_year": 1970
+   },
+   "519.B.X": {
+    "birth_year": 1985
+   },
+   "519.C.X": {
+    "birth_year": 1986
+   },
+   "519.D.X": {
+    "birth_year": 1990
+   },
+   "519.E.X": {
+    "birth_year": 1992
+   }
+  }
+ },
+ "574": {
+  "id": "PJ_CH_2bbd5173205648c5",
+  "p": "A m26 suspect;D f victim;son m second_phone_owner;representative m restaurant_representative;police u responding_officers",
+  "note": "September attempted theft without loss, November two phones from unlocked residence. Restaurant complaint withdrawn, D filed. C removal.",
+  "spans": [
+   [
+    1110,
+    1844
+   ]
+  ],
+  "profile": {
+   "574.A": {
+    "birth_year": 1991,
+    "profession": "دون عمل"
+   }
+  }
+ },
+ "617": {
+  "id": "PJ_CH_449b8d511570dd46",
+  "p": "A m23 suspect;D u helper;E u intermediary;F u storage_intermediary;customers u identified_customers;L m pressured_cellmate;M u falsely_accused_person",
+  "note": "Period April 2016 to April 2018, age at arrest. Distinguish sold or intended quantities, seizure and pure mass. Restore false supplier claims. Speeding and J substitution separate from trafficking, no drug stop. C responsibility.",
+  "spans": [
+   [
+    1949,
+    3203
+   ],
+   [
+    4229,
+    4947
+   ]
+  ],
+  "profile": {
+   "617.A": {
+    "birth_year": 1994,
+    "profession": "متخصص في خدمات المطاعم"
+   }
+  }
+ },
+ "650": {
+  "id": "PJ_CH_5508ae8fbb34567d",
+  "p": "X m25 suspect;Y m co_suspect;A m injured_victim",
+  "note": "Y tied A, X taped then removed tape. CHF 900 counted once. Knives and cannabis taken away, not police seizures. C classification dispute.",
+  "spans": [
+   [
+    4485,
+    6822
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "650.X": {
+    "birth_year": 1989,
+    "marital_status_ar": "متزوج",
+    "children_count": 1
+   }
+  }
+ },
+ "756": {
+  "id": "PJ_CH_923804edb4e11818",
+  "p": "A.X f alleged_instigator;B.X f mother_funder;Y m intermediary;Z m shooter;F m deceased_husband;N u receipt_contact",
+  "note": "Restore marriage, separation, plan, CHF 25000 second half of 50000, post-event actions and admission. A.X presence disputed, omit as certainty. C appeal.",
+  "spans": [
+   [
+    1581,
+    5588
+   ],
+   [
+    5853,
+    7266
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "756.A.X": 33,
+   "756.B.X": 57,
+   "756.F": 40
+  }
+ },
+ "834": {
+  "id": "PJ_CH_b6b808bf684b028e",
+  "p": "W m husband_instigator;X m intermediary;Y m intermediary;Z m alleged_attacker;A f surviving_wife;children n two_children_inside;targets u two_unidentified_targets",
+  "note": "Restore 2010 request, contact chain and February attack. Separate May shot by Z, outcome unspecified. C multiple challenges, avoid definite intent.",
+  "spans": [
+   [
+    3135,
+    3989
+   ]
+  ]
+ },
+ "873": {
+  "id": "PJ_CH_c9b761fb80a6410e",
+  "p": "X m36 resident_suspect;police u search_officers",
+  "note": "Restore claimed personal use and changed estimates, distinguish 215 g seized and 15 plants destroyed immediately. No THC analysis or proven sales. C objections.",
+  "spans": [
+   [
+    17,
+    553
+   ],
+   [
+    3633,
+    4867
+   ]
+  ],
+  "profile": {
+   "873.X": {
+    "birth_year": 1965,
+    "profession": "دون عمل"
+   }
+  }
+ },
+ "920": {
+  "id": "PJ_CH_ec4e9c948331e9f7",
+  "p": "X m24 suspect;shop u confectionery_victim",
+  "note": "Night of Oct 29–30 2010 confectionery break-in. Separate family violence and Oct 29 2012 shooting not to be merged. C confirmation, D homicide dispute.",
+  "spans": [
+   [
+    6089,
+    6283
+   ]
+  ],
+  "profile": {
+   "920.X": {
+    "birth_year": 1985
+   }
+  }
+ }
+}

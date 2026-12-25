@@ -1,0 +1,225 @@
+{
+ "412": {
+  "id": "SR_CH_cfe7c19f6548df3b",
+  "p": "X m entering_driver;A f left_lane_driver;signal m signaling_driver;first u preceding_driver",
+  "note": "Restore A account once, 40–45 estimate and emergency braking. C confirms different lane signals possible, phase disputed. No injury stated.",
+  "spans": [
+   [
+    19,
+    2384
+   ]
+  ]
+ },
+ "462": {
+  "id": "SR_CH_ed01b2b2ca4a1e1b",
+  "p": "X m55 opel_driver;A m injured_rover_driver;B f witness_driver",
+  "note": "Restore possible duel, tailgating and reactive braking. Estimated 140 versus witness 110, limit 120. Second impact location uncertain. C procedural.",
+  "spans": [
+   [
+    890,
+    2561
+   ],
+   [
+    2690,
+    3319
+   ],
+   [
+    3564,
+    3632
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "suspected_road_duel",
+  "accident": true,
+  "profile": {
+   "462.X": {
+    "birth_year": 1944
+   }
+  }
+ },
+ "555": {
+  "id": "PJ_CH_1e8a504ff81eb00e",
+  "p": "X m20 suspect;E m co_suspect;resident m victim;third u tool_contact",
+  "note": "Restore order to lock himself in room, renewed struggle, demand and escape with goods. No confirmed cash amount. Separate April robbery with C excluded. C expulsion.",
+  "spans": [
+   [
+    4275,
+    5448
+   ]
+  ],
+  "profile": {
+   "555.X": {
+    "birth_year": 1996,
+    "profession": "دون عمل"
+   }
+  }
+ },
+ "602": {
+  "id": "PJ_CH_3ed653c29ccf2d46",
+  "p": "X m suspected_partner;A f injured_victim;friend f companion;B m intervening_passerby;bouncers u security;D f forensic_doctor",
+  "note": "Add Jan 4 assault and Jan 9 findings. Two blows then at least two kicks, forensic minimum six impacts. Potentially lethal, actual vital prognosis not compromised. C disputes intent.",
+  "spans": [
+   [
+    1581,
+    5108
+   ]
+  ],
+  "profile": {
+   "602.D": {
+    "profession": "طبيبة شرعية"
+   }
+  }
+ },
+ "738": {
+  "id": "PJ_CH_85e3411ea6acbc9d",
+  "p": "X.X u young_suspect;B u first_co_suspect;C u co_suspect;D u resident;guest m first_victim;other m intervening_victim;E u june_co_suspect;F m june_victim;G.X f mother;stepson m partner_son;police u officers;brother m brother;H m december_victim;A m february_victim",
+  "note": "Restore April villa and June lead-up. October partner’s son not necessarily December brother. February 2014 assault disputed C. No completed drug theft specified. Age uncertain juvenile history.",
+  "spans": [
+   [
+    820,
+    4035
+   ],
+   [
+    4955,
+    5586
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "738.X.X": {
+    "gender": "male",
+    "minor_protected": true
+   }
+  },
+  "ages": {
+   "738.G.X": 46
+  }
+ },
+ "764": {
+  "id": "PJ_CH_95e69b04ce869623",
+  "p": "A m32 suspect;B m injured_target;F m suspect_father;J m director;K u meeting_participant;M m present_man;partner f threatened_partner",
+  "note": "Management dispute, dismissal possible. Demand CHF 300000 distinct from 2014 sale, payment not stated. M present only. C dispute.",
+  "spans": [
+   [
+    1395,
+    5498
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "764.F": 62
+  },
+  "profile": {
+   "764.A": {
+    "birth_year": 1985,
+    "profession": "مدير مرآبين وصاحب مطعم بيتزا"
+   }
+  }
+ },
+ "785": {
+  "id": "PJ_CH_9e88561e5254650c",
+  "p": "X m23 suspect;A b injured_minor_co_suspect;P b15 first_victim;third m companion;Y m20 alleged_stabber;B m co_attacker;Z m18 deceased_victim;friend m weapon_retriever;friends u confidants;companion f meal_companion",
+  "note": "Restore same-day CD theft and fatal group attack. Z cut A, Y stabbed Z. June 6 death attributed to blunt head injury, stabbing possible contributor. C appeal. Linked May case gives Z almost 19 and Y born 1982. Add knife concealment and retrieval once. A declined Y’s offer.",
+  "spans": [
+   [
+    3015,
+    5328
+   ]
+  ],
+  "profile": {
+   "785.X": {
+    "birth_year": 1979,
+    "profession": "دون عمل"
+   },
+   "785.Y": {
+    "birth_year": 1982
+   },
+   "785.Z": {
+    "reported_birth_year": 1984,
+    "age_basis": "linked_source"
+   }
+  },
+  "ages": {
+   "785.B": 24
+  },
+  "related": {
+   "index": 707,
+   "source_id": "PJ_CH_724b5a66d7c8cc78",
+   "codes": [
+    "Y._",
+    "A._",
+    "B._",
+    "Z._"
+   ],
+   "spans": [
+    [
+     4963,
+     7024
+    ]
+   ]
+  },
+  "kind": "robbery_and_fatal_group_assault"
+ },
+ "841": {
+  "id": "PJ_CH_b9fe00eec419ddcc",
+  "p": "X m grower_seller;Z m company_operator;customer m equipment_renter;clients u buyers;police u seizure_officers",
+  "note": "Restore cultivation and 924 sales CHF 13066.10, finish seed price 40.50 once. Distinguish estimates from measurements and 15 seized packs. C disputes complicity.",
+  "spans": [
+   [
+    1765,
+    2320
+   ],
+   [
+    2628,
+    5325
+   ]
+  ],
+  "profile": {
+   "841.X": {
+    "profession": "صاحب محل"
+   }
+  }
+ },
+ "898": {
+  "id": "PJ_CH_dcb4fa9ce48942fc",
+  "p": "X m33 suspect;D m injured_complainant;others u interveners",
+  "note": "July 12 assault resumed in store, glasses damaged. Restore complaint. July 2 family episode separate. C sentence.",
+  "spans": [
+   [
+    4233,
+    5011
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "898.X": {
+    "birth_year": 1982,
+    "children_minimum": 1,
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "908": {
+  "id": "PJ_CH_e6d020b57ae3e678",
+  "p": "X m28 injured_guest_attacker;A m injured_host_attacker;B m guest_intervener",
+  "note": "Restore both examinations. Theft suspicion only. Jacket stopped first two thrusts, later separate knife and three hits outside. C appeal.",
+  "spans": [
+   [
+    1829,
+    4858
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "908.X": {
+    "birth_year": 1986,
+    "marital_status_ar": "متزوج",
+    "children_count": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,196 @@
+{
+  "packet_rows": 560,
+  "changes": [
+    {
+      "id": "SR_000005",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-3559EE69C5C7"
+      ],
+      "decision": "Liu struck the pedestrian first. A truck then ran over the pedestrian. Both drivers left. Keep the truck driver unnamed.",
+      "source_fact_sha256": "889fccbe94885f94c640f5e105e8bf7e3b265ab25bd7b872251299329665f1e7",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000020",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-4D9664986D80"
+      ],
+      "decision": "Hu drove the articulated vehicle. The pedestrian died at the crossing before a passing car ran over the body and left.",
+      "source_fact_sha256": "eb6453a84d0c88c6126c225843ae01014a7d097644d881e9eadf832ebdb7f4f1",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000042",
+      "original_flags": [
+        "respect age or birth date suppression"
+      ],
+      "decision": "Deceased unplated tricycle driver. Passenger Yu called police. Do not merge 宇某 with witness 余某.",
+      "source_fact_sha256": "ec82a32b3c838b99ade0d13d8090b838938ebe65cf5a05da7540ab06bb403e31",
+      "synthetic_ages": [
+        [
+          "暴某",
+          21,
+          "12/03/1995"
+        ],
+        [
+          "宇某",
+          32,
+          "18/02/1984"
+        ]
+      ]
+    },
+    {
+      "id": "SR_000058",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-A8CE96A9B5AA"
+      ],
+      "decision": "Cheng crossed the solid line on a bend. Dong was a passenger on the oncoming bus and died after rescue attempts.",
+      "source_fact_sha256": "dc29ad1466205270fbe32573cb52906d7ee087a63c1d0625e2c155abcb9731f6",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000068",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-9E7BAF1AF80B"
+      ],
+      "decision": "Bi followed in a witness car. Only the truck struck the pedestrian. The main account gives July 17 at about 06:00, the witness gives July 16. Keep accounts separate.",
+      "source_fact_sha256": "205490b83bbd91fb1090f9221d7c1c309668ebcf7951764e8bc56797efb51b8a",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000097",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-99F92DB4B478"
+      ],
+      "decision": "The defendant is identified later as Chang. Pedestrian 李某2 died after rescue attempts. 李某1 was seriously injured.",
+      "source_fact_sha256": "38613a6e86c17eb4d61aea87dc1e1a4f892b3aeca651420fa5d770ee8d32b2ef",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000151",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-45F0CD3C9317"
+      ],
+      "decision": "The car struck the bridge barrier then the oncoming tricycle driven by Zhao. Zhao and both passengers died after rescue attempts. 吉某 describes the car.",
+      "source_fact_sha256": "4777865ea717e6a807b92ae0f1a763eab677e29fb89399870816d733917edf5e",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000162",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-86A5D664B0A9"
+      ],
+      "decision": "21:00 roadside motorcycle, two injured, car driver left. At about 22:00 the same driver hit a distinct motorcycle travelling in the same direction. 邱某乙 died. Do not infer which first victim rode.",
+      "source_fact_sha256": "2a2ceacda6e719bd785fb0210ebafc13eba912cd67e3553918202fe2484c82c2",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000174",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-7AD34349A4B7"
+      ],
+      "decision": "Three vehicles, one truck overtaking Pang and an oncoming car driven by Li. Li died. Do not infer the exact second contact from masked plate numbers.",
+      "source_fact_sha256": "97a25064eacc3e040bf4aa644e9162191a547bcc149ac6f725cf933e7cf25b53",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000197",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-AD807358BD7B"
+      ],
+      "decision": "Separate electric two-wheeler and motorcycle. Han died and Ma was injured. Do not map victims to vehicles. Driver phoned police, abandoned car and fled.",
+      "source_fact_sha256": "d713151c2f1934a0f6956fa02a10e9ff4d867601766287819e3742c135832a77",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000253",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-FC77B1CDE2FA"
+      ],
+      "decision": "Dai was the car passenger. Zhu and Yin were both on the electric vehicle. Report their individual injuries without assigning the controls.",
+      "source_fact_sha256": "cd370dde0ef4eb6c87f25e12e3c22629a26827c913672ebc2f20eecb8b97697b",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000353",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-BA3707B4B322"
+      ],
+      "decision": "Four-wheel electric vehicle first grazed a tricycle, then struck pedestrian Wang and a parked motorcycle. Three vehicles damaged.",
+      "source_fact_sha256": "6fb61cc9b63b1da9b89e254f22043342cff2b1edc77427dce49ee13f7c762391",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000362",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-1E1E4693FD08"
+      ],
+      "decision": "Taxi was earlier travel. Only the two cars were involved in the later rear-end crash.",
+      "source_fact_sha256": "d4d2df4bfa920808f2cd3ad1d6bb5347901ba59e11ebe41e18eb9f62b211cb22",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000397",
+      "original_flags": [
+        "respect age or birth date suppression"
+      ],
+      "decision": "Passenger injured with rider. The suffix ,4 also appears on a second witness. It is not a confirmed age.",
+      "source_fact_sha256": "816ebccaa90591107388382297693097999a00b4a4f1211e98279c2370af0fc3",
+      "synthetic_ages": [
+        [
+          "胥某",
+          26,
+          "08/09/1991"
+        ]
+      ]
+    },
+    {
+      "id": "SR_000443",
+      "original_flags": [
+        "respect age or birth date suppression"
+      ],
+      "decision": "Witness only. Do not identify her as attendant. The 37 aboard include 35 children, one driver and one attendant.",
+      "source_fact_sha256": "f082446685dd0933eb0d76c189dbe78bc0cb2c36d6f145b1edaa91d85b95ca0b",
+      "synthetic_ages": [
+        [
+          "全某",
+          38,
+          "14/11/1978"
+        ]
+      ]
+    },
+    {
+      "id": "SR_000477",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-9359BCDBEF28"
+      ],
+      "decision": "Yi handed over to Chen. 38 transferred from disabled bus. Use checked total 63 including three crew, capacity 44. Do not assign Chen to disabled bus.",
+      "source_fact_sha256": "207ffcde6eda7968d3d591997129f5d79668bbb9bef45f676baa6ce3c3e390ce",
+      "synthetic_ages": []
+    },
+    {
+      "id": "SR_000550",
+      "original_flags": [
+        "same masked name for driver and director"
+      ],
+      "decision": "Two people share the source code 荣某. Director arranged transport. Hired driver drove 30 persons including driver in a nine-place vehicle. Do not infer the exact number of pupils.",
+      "source_fact_sha256": "e3833cb4c301f5bbdec3553dc165b012f01ae9aa3714235037fc0934831292c0",
+      "synthetic_ages": [
+        [
+          "荣某#driver",
+          39,
+          "17/06/1976"
+        ]
+      ]
+    },
+    {
+      "id": "SR_000578",
+      "original_flags": [
+        "no confirmed driver SYN-VEH-D0D8B9463F65"
+      ],
+      "decision": "Only Li carried the 23 pupils at the stop, 24 aboard for 8 seats. Additional van arranged afterwards to help take them home.",
+      "source_fact_sha256": "00c39d533da12cef85b0134f378aecfe07ade06cae7ca1c0a8994d25df1db247",
+      "synthetic_ages": []
+    }
+  ]
+}

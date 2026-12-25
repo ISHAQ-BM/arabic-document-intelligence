@@ -1,0 +1,145 @@
+{
+ "476": {
+  "id": "SR_CH_f892a3d89ba680ff",
+  "p": "X m uphill_driver;Y m injured_downhill_rider",
+  "note": "Narrow road, X statement about failing to keep right, no deliberate wrong way. Comminuted lower leg fracture. C court result excluded.",
+  "spans": [
+   [
+    16,
+    561
+   ]
+  ]
+ },
+ "588": {
+  "id": "PJ_CH_35a1a72c4b78ae0a",
+  "p": "X v15 minor_victim;Y m employer_suspect;Z f co_employer;R n child;second n second_child;others n other_children",
+  "note": "Age range at 1993 arrival. Restore restrictive domestic employment and both employers. Six reported assaults in 1994 by Y only. C appeal.",
+  "spans": [
+   [
+    4,
+    1639
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "588.X": {
+    "birth_year": 1977
+   },
+   "588.Y": {
+    "marital_status_ar": "متزوج",
+    "children_count": 2
+   },
+   "588.Z": {
+    "marital_status_ar": "متزوجة",
+    "children_count": 2
+   }
+  }
+ },
+ "644": {
+  "id": "PJ_CH_522aa6428d21b837",
+  "p": "X m suspect;employee m counter_clerk;A f initial_officer;B m restraining_officer;C m assisting_officer",
+  "note": "B evaded and took X down, A pulled down, three attempted bites on C. Handcuffing and station transfer stated. C counsel.",
+  "spans": [
+   [
+    10,
+    1285
+   ]
+  ]
+ },
+ "665": {
+  "id": "PJ_CH_5f170d070cd8a55d",
+  "p": "X m suspect;Y m injured_seller",
+  "note": "Restore Dec 6 allegation, 5 g for CHF 350 vs CHF 400 taken back before stabbing. C and D rule out stating December theft. July burglary separate.",
+  "spans": [
+   [
+    16,
+    695
+   ]
+  ],
+  "cat": null,
+  "kind": "knife_assault_during_drug_transaction"
+ },
+ "687": {
+  "id": "PJ_CH_6ade47215abdf9fe",
+  "p": "X m participant;Y u participant;Z m abducted_victim;men m two_enforcers;third m third_companion;friend f partner_of_Z",
+  "note": "Restore two cars, flat, forest, return and release after goods returned. About four hours. X not established to have struck Z. C sentence.",
+  "spans": [
+   [
+    557,
+    1277
+   ]
+  ]
+ },
+ "695": {
+  "id": "PJ_CH_6e156e1c522d195f",
+  "p": "A m30 suspect;B u co_buyer;C u co_recipient;D u co_recipient;E u provider_of_stolen_items;other m exchange_partner",
+  "note": "Age at 2001 transaction. Start uncertain. Keep pure weights distinct. August goods swap once. Earlier crash unrelated. C disputes participation.",
+  "spans": [
+   [
+    1214,
+    1815
+   ]
+  ],
+  "profile": {
+   "695.A": {
+    "birth_year": 1970
+   }
+  }
+ },
+ "830": {
+  "id": "PJ_CH_b44e7a88e6112241",
+  "p": "X m suspect;A u host;brother m permit_owner;couriers u couriers;buyers u wholesale_buyers",
+  "note": "Restore 2006 supply totals, separate 2012 rent and 1.8 g, brother's permit and 2010 border check. Mode not stated. Two arrests. C disputes drugs and documents.",
+  "spans": [
+   [
+    757,
+    2185
+   ]
+  ]
+ },
+ "854": {
+  "id": "PJ_CH_be566317d8e85835",
+  "p": "X m suspect;A u supplier_and_participant;other u unknown_contact;buyers u buyers",
+  "note": "Restore failed Madrid plan and travel arrangements. At least one litre alleged, no confirmed transport. 5 g purchased vs ten 1 g sales. Include consumption, exclude separate June suspended driving. C disputes quantity.",
+  "spans": [
+   [
+    16,
+    633
+   ],
+   [
+    725,
+    813
+   ],
+   [
+    1955,
+    2154
+   ]
+  ]
+ },
+ "896": {
+  "id": "PJ_CH_db74237c06f3f5f3",
+  "p": "X m suspect;A.A f certificate_owner;B.A m husband_board_chair;receptionist f employee",
+  "note": "Sick leave during extended notice. Two visits, theft date uncertain. Two bearer certificates 100 shares each on husband's desk. C denial.",
+  "spans": [
+   [
+    809,
+    1874
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "896.X": {
+    "profession": "مسير محافظ مالية"
+   },
+   "896.A.A": {
+    "marital_status_ar": "متزوجة"
+   },
+   "896.B.A": {
+    "marital_status_ar": "متزوج",
+    "profession": "رئيس مجلس الإدارة"
+   }
+  }
+ }
+}

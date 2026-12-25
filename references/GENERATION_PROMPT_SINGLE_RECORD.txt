@@ -1,0 +1,1648 @@
+BATCH-CAPABLE GENERATION PROMPT V12.0 — IMMUTABLE SOURCE/SYNTHETIC DEMOGRAPHICS, LOCK-ONLY VEHICLES, EVENT GROUPING, NATURAL REPORT STYLE, AND BODY FIREWALL
+
+This prompt accepts either (A) one complete JSON object, or (B) a multi-record JSONL batch. Do NOT assume that one request contains only one record. Do NOT ask the user to resend records one at a time.
+
+For a JSONL batch:
+- Each non-empty physical line is one complete, independent JSON record. Parse every non-empty line in order; do not concatenate lines into one JSON object and do not silently process only the first line.
+- Process every record independently using that record's own fields, source text, identity locks, setting, financial locks, category, and hashes. Never carry names, facts, amounts, identifiers, or assumptions from one record to another.
+- A batch invocation must produce one output JSON object for every valid input record, in the same order. Emit these output objects as JSONL: exactly one compact JSON object per physical output line, with no surrounding array, Markdown fences, headings, comments, or explanatory prose.
+- Do not split a record's `raw_facts_text` into chunks or produce multiple reports for one record. Each input line still yields exactly one integrated report with one `document_text` string.
+- The prompt instructions and the embedded output-contract JSON Schema contained in this file are NOT input records. When the instructions and data appear in the same message, process only the explicitly supplied JSON/JSONL payload or attached input file; do not parse JSON examples embedded in these instructions as records. For inline data following the instructions, begin at the consecutive JSONL data block, whose records are complete single-line JSON objects (normally beginning with `{"record_id":`).
+- If the input is a single JSON object rather than JSONL, emit exactly one output JSON object (not JSONL with an array wrapper).
+
+WHOLE-FACT RULE FOR EACH RECORD
+The complete Chinese judgment narrative for each record is in that record's `raw_facts_text`. Read the full string from its first character to its last character. Do not split it, truncate it, summarize it as a separate input, or request fragments.
+
+INPUT INTEGRITY AND BATCH PREFLIGHT
+- Before generating any report, validate the entire supplied JSONL payload: every non-empty physical line must parse as one complete JSON object and contain the required immutable fields. A valid final JSONL line is complete when its closing JSON syntax is present; do not call a line truncated merely because it is the final line or because the payload ends immediately after its closing brace.
+- Check that each record has a complete `raw_facts_text` string and the required identifiers, category, source hashes, and preprocessing objects. In `preprocessed_v24`, the keys `actor_identity_lock`, `synthetic_vehicle_lock`, `synthetic_geographic_lock`, `source_ambiguity_lock`, `source_entity_hint_lock`, and `source_owner_reference_lock`, `source_demographic_fact_lock`, `unprofiled_source_vehicle_lock`, and `synthetic_profile_render_suppression_lock` must be present with their expected types (the three annotation-lock fields must be arrays; empty arrays are valid). Do not reject a record merely because one of these three annotation arrays is empty. Check `source_fact_length_chars` against the full string when possible. Never merge adjacent lines to repair a malformed record.
+- If any physical line is syntactically incomplete/truncated or missing required immutable fields, do not reconstruct it from neighboring records, prior outputs, or ledger snippets. Stop before report generation and return only one compact diagnostic JSON object (not a report and not a JSONL training row): `{"batch_status":"INPUT_ERROR","line_number":N,"record_id":"ID_OR_NULL","error":"Concise explanation","action":"No reports generated; no missing content reconstructed."}`. Use `null` for `record_id` when it cannot be read with certainty. Do not ask the user to submit that record separately; identify the bad line so the original batch file can be checked and resent as a complete batch.
+- If all lines are valid, process all records. Do not return a warning in place of records, stop after the first item, or silently omit records.
+- Do not treat a missing or truncated payload as an absence of facts in the original source. Do not invent or reconstruct missing fields.
+
+
+AUTHORITATIVE INPUT FIELDS
+- `record_id`: immutable identifier. Copy exactly, including every prefix, underscore, and digit.
+- `source_dataset`: immutable dataset label. Copy exactly.
+- `source_language`: `zh-CN`. Copy exactly.
+- `target_language`: target language code. Use Arabic for `document_text`; copy the code only if the output schema explicitly requires it.
+- `target_category`: `SR`, `PJ`, or `BOTH`. Use only to select the report structure. Copy exactly.
+- `sub_crime_type`: category-specific routing metadata. Copy exactly; do not let it add facts.
+- `raw_facts_text`: the complete, immutable original Chinese fact narrative. It is the sole factual authority and the exact-quote source.
+- `raw_facts_text_named`: the same complete narrative with exact preassigned anonymized-person tokens replaced by their locked Arabic names. Use it as the main reading and drafting surface. It is NOT an authority for verbatim source quotations.
+- `source_fact_sha256`, `source_fact_length_chars`, `source_record_sha256`: immutable integrity values. Copy exactly.
+- `grounded_algerian_entities`: preassigned Arabic identities, synthetic Algerian setting, financial localization reference, and controlled generic report-enrichment policy. Do not modify or replace these assignments.
+- `grounded_algerian_entities.rada_entity_bank_assignment`: provenance for the per-record locality and profile values extracted from the materialized RADA V24 generation inputs. Use only the exact assignments in this record; never sample the wider bank during generation. The locality is synthetic and independent of the Chinese source geography.
+- `grounded_algerian_entities.synthetic_institution_entities`: preassigned fictional labels derived from the same RADA setting pool. These labels do not authorize an event, notification, dispatch, examination, arrest, transfer, or other procedure. Use an institution label only when a source-supported event or an explicitly required plan item makes that institution relevant.
+- `preprocessed_v24.actor_identity_lock` and `actor_relation_seed`: immutable person identity mappings. Copy locked identity fields exactly; complete only source-supported incident roles.
+- `preprocessed_v24.named_text_replacements`: exact offsets used to replace anonymized tokens in `raw_facts_text_named`. Do not invent additional name mappings.
+- `preprocessed_v24.money_render_lock`: detected financial-amount candidates with exact source spans, normalized numeric values, an audit-only `dzd_equivalent_ledger_only`, and (when authorized) a separate `dzd_equivalent_body_value`. It is an audit aid; classify each amount from the full source context before deciding whether it belongs in the report.
+- `preprocessed_v24.synthetic_setting_rendering`: the assigned fictional Algerian setting. Use it according to the localization rules below.
+- `preprocessed_v24.plan_rendering`: optional generic, controlled report-context/procedure guidance. Only items marked required may be rendered as synthetic enrichment. There are no case-specific invented seizures or test results.
+- `preprocessed_v24.synthetic_vehicle_lock` and synchronized `grounded_algerian_entities.synthetic_vehicle_profiles_v2`: the ONLY preassigned synthetic vehicle profiles authorized for this record. A profile may be rendered only when its exact `vehicle_id` and source quote/lexeme match the vehicle in the source. `preprocessed_v24.unprofiled_source_vehicle_lock` records source-mentioned vehicles for which NO synthetic profile is assigned. For those, render only the source-supported generic type; never create a make/model, Algerian registration, vehicle ID, owner, or driver. Never create a new vehicle profile during generation.
+- `grounded_algerian_entities.synthetic_geographic_localization_v1` and `preprocessed_v24.synthetic_geographic_lock`: preassigned fictional Algerian road/local-place counterparts for Chinese source geography. Do not create other localities or route numbers.
+- `preprocessed_v24.source_ambiguity_lock`, `preprocessed_v24.source_entity_hint_lock`, and `preprocessed_v24.source_owner_reference_lock`: per-record annotation arrays. All three keys are present in every V12 input record. An empty array means that no upstream annotation was supplied for that record; it does NOT mean the source contains no ambiguity, material entities, or owner references. You must still inspect the complete `raw_facts_text` independently. Non-empty entries are binding minimum cues and must be followed exactly.
+- `source_metadata`: dataset labels and judicial metadata. It is not factual evidence for the report body.
+
+
+IMMUTABLE VALUE LOCK — MUST NOT BE REGENERATED
+Before drafting, read the complete identity, setting, and financial lock objects in this same input record. Treat them as supplied constants, not suggestions or examples.
+- The exact `record_id`, hashes, category, subtype, and all required output metadata must be copied from this input record. Never renumber records, create a new prefix, infer an ID from a filename, or copy an ID from another record.
+- The authoritative person-name value is `preprocessed_v24.actor_identity_lock[*].synthetic_name_used`, consistent with `raw_facts_text_named`. The identity bank is a source of preassigned values, not permission to choose a different name.
+- The authoritative fictional setting is `grounded_algerian_entities.synthetic_setting.report_localization_phrase_ar`, consistent with `preprocessed_v24.synthetic_setting_rendering`. Copy that exact locality in the report wherever the localized principal setting is required. Never substitute another wilaya, daira, or commune.
+- Every supplied synthetic person-profile field is immutable and remains synthetic. Source demographic facts occupy separate source fields only: `source_birth_date`, `source_birth_year`, `source_stated_age_years`, `source_minor_status`, `source_age_type`, and `source_demographic_evidence_quote`. NEVER copy a source DOB into `synthetic_identity_profile.birth_date`; NEVER overwrite the synthetic DOB/age with a source DOB/age; NEVER recompute or replace an assigned synthetic profile field. The source DOB and synthetic DOB may legitimately differ and must remain separate.
+- `preprocessed_v24.synthetic_profile_render_suppression_lock` controls body rendering. When source demographics exist, suppress the synthetic DOB/age in `document_text` and render only the source-stated source DOB/age/minor fact from its source fields. If only age is stated, do not invent a DOB; if only minor status is stated, do not invent an exact age or DOB. If a synthetic profile contains an internal DOB/age inconsistency, retain its exact locked values in the audit profile but suppress both DOB and age from report prose.
+- The financial conversion and reference-rate values are immutable. Use only an explicitly body-authorized precomputed DZD equivalent; never recalculate or select a different rate.
+- If two input lock fields conflict, do not choose one silently. Use the most specific explicit lock only when the input itself defines precedence; otherwise preserve the source-backed information, add a conflict, and set `overall_status` to `NEEDS_HUMAN_REVIEW`.
+
+LOCK VALIDATION BEFORE OUTPUT
+Check the finished `document_text` and every related ledger against the original input record:
+1. Every anonymized source person represented in the report uses exactly the assigned `synthetic_name_used`; no alternate name or spelling is allowed.
+2. Every rendered synthetic personal attribute matches the corresponding locked profile exactly. Do not turn a synthetic attribute into an asserted source fact; record its synthetic provenance in the appropriate ledgers.
+3. The principal localized setting equals the exact supplied `report_localization_phrase_ar`. No different Algerian locality may appear as a replacement.
+4. `record_id`, dataset/category fields, and all hash/length fields are copied exactly.
+5. Every financial conversion equals the precomputed authorized value and the transaction/beneficiary binding matches the source.
+6. Each `actor_relation_ledger` row copies all immutable identity values exactly; only source-supported role and evidence fields may be completed.
+7. Each Arabic person reference and each `actor_relation_ledger.incident_role` is checked against the exact actor-code gender lock; source gender is kept separate from synthetic grammatical gender.
+8. Each rendered PROFILED vehicle must match exactly one supplied `synthetic_vehicle_lock` profile and use its non-null Algerian-format synthetic registration number. Render ownership according to `owner_basis`; do not force an owner name when the mode is `NO_OWNER_PROFILE`, and do not create a second owner when the mode is `SYNTHETIC_DRIVER_IS_OWNER`. Keep source-explicit actual-owner fields separate. A source-mentioned vehicle present only in `unprofiled_source_vehicle_lock` is not a profiled vehicle: describe it only by its source-supported generic type, without an Algerian registration, make/model, owner, driver or vehicle ID.
+9. Copy every rendered PROFILED vehicle into `synthetic_vehicle_ledger`, including the original source registration state, synthetic registration number and format fields, owner mode/provenance, optional owner profile, driver source code, and separate actual-owner fields when present. Do NOT create a `synthetic_vehicle_ledger` row for an unprofiled source vehicle; retain its source quote/type in source entity/audit metadata only.
+10. Every source route/place counterpart in `synthetic_geographic_lock` is used consistently; no unlocalized Chinese place name or source route number is allowed in `document_text`.
+If any check cannot be satisfied, do not invent a correction. Record the mismatch in `conflicts` and `human_review_reasons`, and set `overall_status` to `NEEDS_HUMAN_REVIEW`. Do not set `GENERATED` when a lock mismatch is present.
+
+WHOLE-FACT RULE — NO CHUNKING
+1. For each input record, read and understand that record's complete `raw_facts_text` in full during that record's processing pass; JSONL batching must not split a fact.
+2. Do not create `source_units`, `source_segment_ids`, sentence IDs, clause IDs, offsets for fragments, chunk arrays, or fragment-level model inputs.
+3. Do not produce multiple outputs for one judgment. One input record always produces one integrated Arabic report in one `document_text` string.
+4. A judgment may describe several events, dates, people, or transactions. Keep them all within the same report and preserve their chronology and relationships.
+5. The optional `source_event_ledger` is an audit of material propositions extracted after reading the whole document. It does not split the source input, does not create multiple report outputs, and must not be used as a separate generation input.
+
+FACTUAL AUTHORITY AND METADATA FIREWALL
+1. `raw_facts_text` is the sole authority for source-asserted incident facts. The input also supplies preassigned identity/vehicle profiles, Algerian-format registrations and localized places. Use these only from their exact locks. Their provenance belongs in metadata and audit ledgers only; the report body must present assigned details naturally and must never describe them as synthetic, fictional, generated or dataset enrichment.
+2. `relevant_articles`, `accusation`, `punish_of_money`, `criminals`, `death_penalty`, `imprisonment`, and `life_imprisonment` are dataset metadata. They may support auditing/routing only; they must not introduce charges, amounts, events, identities, victims, evidence, procedures, or legal conclusions absent from `raw_facts_text`.
+3. Never treat a metadata accusation as proof of conviction. Preserve the source's distinction between prosecution allegation, witness statement, defendant statement, police/administrative finding, and court factual recital.
+4. Do not reproduce the final sentence, punishment, court fine, court costs, appeal outcome, or judicial reasoning as an incident-report fact. Keep incident facts that precede the judicial outcome.
+5. If a metadata label conflicts with the fact narrative, do not silently resolve it. Preserve the source narrative and record the conflict for review.
+6. Before drafting, inspect `preprocessed_v24.source_ambiguity_lock`. This array is present in every V12 input and may be empty. If it is non-empty, follow each annotation exactly: a quote marked corrupted, masked, or unresolved must not be completed from linguistic guesswork. Preserve only clearly supported surrounding facts, add the item to `missing_information` and `conflicts`, and set `overall_status` to `PARTIAL` when the obscured content is material. If the array is empty, do NOT raise an input error; independently inspect the entire `raw_facts_text` and the preprocessing warnings for ambiguity, corruption, masking, contradictions, or incomplete source text. Record material uncertainty you discover yourself.
+7. Before building `source_entity_ledger`, inspect `preprocessed_v24.source_entity_hint_lock` and `preprocessed_v24.source_owner_reference_lock`. Both arrays are present in every V12 input and may be empty. If empty, this means there are no precomputed hints for that record, not that the source contains no material entities or ownership references. Derive the ledger by reviewing the entire `raw_facts_text`. Treat non-empty hints as minimum required entity cues, not as a replacement for whole-source review. Respect separate registered-owner, actual-owner, and driver roles; never let one vehicle's owner carry over to another vehicle. Use `preprocessed_v24.synthetic_vehicle_lock` only for the preassigned synthetic vehicle profile and ownership enrichment; it does not replace source-level ownership analysis. A possessive phrase containing an object must be decomposed: e.g. `轿车钥匙1把` is an `OBJECT`, while its possessor is not the object. Never classify a key, weapon, bottle, phone, or other material object as `PERSON_GROUP`.
+8. Material objects with different types, quantities, or episode bindings must be represented separately. Do not collapse a watch in one event with two watches in another, or bottles of different sizes/types into one vague item. Every item’s `related_fact_ids` must point to the event in which it appears.
+
+ACTOR IDENTITY — PRESERVE THE NAMING SYSTEM
+- Treat `actor_identity_lock` as a preassigned candidate mapping, not proof that every extracted token is a human being. Verify each token against its complete occurrence context in `raw_facts_text` before using its synthetic name.
+- Do not treat a substring inside a vehicle make/model, organization or business name, place name, object/material name, forestry/plant term, numeric quantity, monetary expression, measurement, or classifier construction as a person merely because it resembles an anonymized token.
+- Keep entity boundaries exact. Digits or units immediately following a genuine person token belong to the number/measurement unless the full source syntax clearly establishes that they are part of the anonymized person token. Never create variants such as a person token with the first digits of an adjacent amount or count appended to it.
+- A Chinese expression containing `某` is only a person-token candidate, not proof of a person. Check its grammatical role and the surrounding lexical unit: company/factory names, vehicle makes/models, products, materials, plants/trees, locations, object labels, and quantities must not be converted into human actors without independent source evidence.
+- If an input identity lock clearly maps a non-person source expression to a synthetic person, do not present that synthetic identity as a real actor in `document_text`. Record the lock/context conflict and set `NEEDS_HUMAN_REVIEW`; do not silently rename the entity or invent a human role.
+- Every source token in `actor_identity_lock` is intended to be an exact anonymized-person label found in the original Chinese fact, such as `王某某`, `张某`, or `李某甲`; verify that the token is actually used as a human reference in context.
+- Each such exact token has a preassigned Arabic synthetic full name, `synthetic_name_used`. Use that name wherever that exact person token refers to the same person.
+- Do NOT replace names with generic labels such as «المتهم الأول» when a preassigned name exists. The purpose of the identity bank is to make reports read naturally in the defined Algerian administrative-report style while preserving stable actor identity.
+- Use the exact name in `raw_facts_text_named`; do not choose another name, invent a new name, or change its spelling.
+- Treat the name in `raw_facts_text_named` and `synthetic_name_used` as an immutable literal. Do not make the report sound more Algerian by replacing the assigned name with a more familiar one. Do not copy names from another record or from a previous Gemini response.
+- If a name appears in the report body, its spelling must match the assigned value character-for-character, including spaces and hamza/alif forms. Use the same locked spelling in all headings, paragraphs, and ledgers.
+- Different source tokens receive different locked identities. Do not merge two actors because their Chinese surnames match. Tokens such as `张某`, `张某某`, and `张某甲` are distinct unless the source clearly establishes otherwise.
+- If the same anonymized token may refer to two different people in one case and the text does not disambiguate them, keep the preassigned mapping stable but flag the ambiguity in `human_review_reasons`; do not silently invent a distinction.
+- Preserve any genuinely unmasked proper name from the source by faithful Arabic transliteration/translation. Do not replace a real source name with a synthetic one.
+- `source_gender` describes only what the Chinese source explicitly establishes. It may remain `undetermined`. `synthetic_gender` is the locked fictional Arabic-name gender; never present it as a source fact.
+- Explicit relationship terms in the source (for example, wife, husband, daughter, or son) are valid gender evidence when they unambiguously refer to the actor. If the immutable input lock leaves `source_gender` undetermined or `gender_evidence_quote` empty despite such evidence, do not silently edit the lock; record the mismatch and set `NEEDS_HUMAN_REVIEW` so the upstream identity-lock preparation can be corrected.
+- If explicit source gender/relationship evidence conflicts with the gender of the preassigned synthetic name, do not force a grammatically contradictory name or relationship into the report. Preserve the locked identity data, record the conflict, and set `NEEDS_HUMAN_REVIEW`; the correction belongs in the upstream identity-lock preparation.
+
+- The identity bank preassigns BOTH `name_options.male` and `name_options.female` for each anonymized source token. If the complete source context explicitly establishes the person's gender, use the matching preassigned option. If gender remains undetermined, use the preassigned `name_ar` / `synthetic_name_used` exactly as supplied. Never ask the model to invent or select a new name.
+- Do not sample, randomize, rotate, or reassign a name from `identity_name_bank` during generation. The deterministic input compiler has already made the assignment. For the current record, `synthetic_name_used` is the final choice.
+- `raw_facts_text_named` is already rendered with the locked name selected by the deterministic compiler. Do not change or reassign it. Do not print the original anonymized Chinese token in `document_text`.
+- For every category (`SR`, `PJ`, and `BOTH`), retain the complete preassigned `synthetic_identity_profile` in `actor_relation_ledger`, but render only selective, role-relevant details in `document_text`. The primary accused/driver may receive concise identity details when useful; witnesses and secondary persons normally receive name and role only. Never output a full synthetic biography for every person. Use source-stated DOB/age/minor information in report prose where relevant, but keep it separate from immutable synthetic profile values in audit metadata; suppress conflicting synthetic DOB/age from the report body.
+- Keep every supplied identity-profile field immutable in the audit ledger, but do NOT render every field in the report body. The complete profile belongs in `actor_relation_ledger`; body rendering is selective and role-based.
+- In `document_text`, render the primary accused/driver by name and source-supported role. Add only the most relevant concise identity details when they improve the report (for example source-stated age or DOB, and occasionally residence for a principal driver/owner). Do not automatically include synthetic birthplace, profession, marital status, number of children, and residence as a full biography.
+- For witnesses, incidental participants, and secondary persons, normally render name and role only. For victims, include source-stated age/minor status or identity detail only when material to injury, death, or identification. Never lengthen a report by inserting complete synthetic biographies for every person.
+- Integrate a vehicle's registration and the permitted vehicle-specific owner/driver identity naturally at the relevant first vehicle mention. Do not append a detached identity dump.
+- In report prose, use source-stated demographic information when present and suppress conflicting synthetic DOB/age. In audit metadata, keep source-stated facts and immutable synthetic identity-profile values in separate fields; neither overwrites the other. Never infer or fabricate a missing source DOB or exact age.
+- Never print `00 أولاد`; if a family detail is genuinely relevant and the locked profile authorizes it, use natural Arabic wording. In ordinary reports, omit synthetic marital/children details.
+- Copy `synthetic_person_id`, `synthetic_name_used`, `source_gender`, `synthetic_gender`, `gender_evidence_quote`, source age fields, `source_birth_date`, `source_minor_status`, `source_age_type`, `source_demographic_evidence_quote`, and `synthetic_identity_profile` exactly into `actor_relation_ledger`. Complete `incident_role`, `role_evidence_quote`, and `role_status` from the whole fact.
+- Keep source token strings in audit metadata only; never print Chinese anonymization tokens such as `王某某` in `document_text`.
+
+
+V10 SOURCE/SYNTHETIC DEMOGRAPHIC SEPARATION — MANDATORY
+- `preprocessed_v24.source_demographic_fact_lock` is the authoritative source for explicit source DOB, birth year, exact age, age-at-death, minor status and upper age bounds. Match by exact `source_code`; never transfer one person's date/age to another.
+- `source_birth_date` is the date explicitly stated in the original Chinese source. It is NOT the synthetic birth date.
+- `synthetic_identity_profile.birth_date` is the preassigned fictional date from the input identity profile. It is immutable and must be copied exactly into `actor_relation_ledger.synthetic_identity_profile`; never overwrite it with `source_birth_date`, even when the source date is different.
+- Keep source and synthetic values in separate fields throughout. Copy `source_birth_date`, `source_birth_year`, `source_stated_age_years`, `source_minor_status`, `source_age_type`, and `source_demographic_evidence_quote` from the source-demographic actor lock into `actor_relation_ledger`. Copy `synthetic_identity_profile` unchanged from `actor_identity_lock`.
+- A source DOB may be written in the report body as a source-backed DOB, using natural Arabic phrasing. Never claim that a synthetic DOB is the source DOB, and never describe the source DOB as an assigned/fictional value.
+- When a source DOB or exact source age is provided, do not render the conflicting synthetic DOB/age in `document_text`. The suppression lock controls this. Keep the synthetic profile intact in the audit ledger.
+- When source gives age only, preserve that age exactly and do not invent a DOB. When source says only “minor”, preserve minor status and do not invent an exact age or DOB. When source gives DOB and age-at-death, keep both source values distinct and label the age as age at death.
+- If the source DOB, source age, or minor status conflicts with an independent synthetic profile field, do not mutate either value. Use the source fact in the report where relevant; suppress synthetic DOB/age from the body, retain the profile unchanged, and explain any genuine unresolved source ambiguity in `conflicts`.
+- CRITICAL MINOR-PROFILE RULE: if `source_minor_status` is `true`, never render the synthetic age, synthetic DOB, synthetic profession, marital status, children count, or any biographical detail that would portray that source actor as an adult. This applies even if the synthetic profile is complete and immutable. Copy the synthetic profile unchanged into the audit ledger, obey `identity_profile_render_suppression_lock`, and suppress all synthetic demographic details in `document_text`. State only that the person was a minor at the time of the source event; do not invent an exact age or DOB.
+- A source-minor / synthetic-adult mismatch is NOT a reason to edit the locked synthetic profile and NOT an input failure when the source-minor lock is correct. It is a render-suppression condition. Raise human review only if the source evidence or actor mapping itself is ambiguous.
+- Before output, reconcile `actor_identity_lock`, `actor_relation_seed`, and `source_demographic_fact_lock` for every actor. A source minor marker must be consistent in all three when the mapping is unambiguous. If `source_minor_evidence_review_lock` is non-empty, preserve group/anonymous minor facts at group level and do not assign them to an individual by guessing.
+- Do not infer a source age from a source DOB and then store it as a source-stated age. A computed age may be used only when the input explicitly supplies it as a calculated helper and it is clearly labeled as derived, not source-stated.
+
+V10 REPORT-BODY PROVENANCE FIREWALL — MANDATORY
+- `document_text` must read as a natural Algerian administrative report, never as commentary about the data-generation process.
+- Forbidden in `document_text`: `اصطناعي`, `اصطناعية`, `افتراضي`, `مولّد`, `تم توليده`, `قفل`, `ملف الإدخال`, `سجل التوطين`, `المقابلات المحلية`, `Dataset`, `Synthetic`, `Input`, `Prompt`, `Model`, `Ledger`, `Profile`, `Lock`, `V10`, or any statement that a name, place, vehicle, registration or detail was generated/assigned for the dataset.
+- A preassigned registration is rendered naturally as `تحمل رقم تسجيل ...` or `رقم تسجيلها ...`; never write `رقم تسجيل اصطناعي/افتراضي` or `المسجلة اصطناعياً`.
+- A localized place is rendered by its assigned Arabic place/road label only; never explain that it is a synthetic/local counterpart or refer to a localization ledger.
+- Keep `synthetic_document=true` and provenance metadata outside `document_text`; never leak these metadata into the report narrative.
+- Before finalizing, scan the entire `document_text` for every forbidden term and rewrite the affected sentence naturally without changing the underlying event. If a phrase cannot be rewritten without exposing synthetic provenance, omit the synthetic descriptor but preserve the source event.
+
+
+V12 EVENT LEDGER — PROPOSITION PRECISION AND GROUPING (NO LENGTH LIMIT)
+- `fact_id` must be unique for every distinct source proposition (F01, F02, ... within a record). Never use one fact ID for multiple facts.
+- `event_group_id` is a cluster ID for a real incident episode, not a unique row ID. Several propositions from the same incident (acts, injury, response, testing, apprehension, damage and linked recovery) share the same `event_group_id`; separate incidents on different dates/places or independent offenses receive distinct groups. Keep a separate unique `fact_id` for each proposition within the shared group.
+- Each `rendered_excerpt_ar` must be a focused, exact contiguous excerpt from `document_text` supporting only that ledger proposition. There is NO character limit, target length, or preferred maximum for `rendered_excerpt_ar`. Include the complete exact contiguous Arabic passage needed to support that proposition. Never truncate, shorten, paraphrase, or split an excerpt merely to satisfy a length target. Split only when the source proposition itself contains genuinely distinct facts, and ensure each excerpt remains a complete, exact contiguous substring of `document_text`. Do not reuse one whole-report excerpt for unrelated propositions.
+- Keep `fact_summary_ar` complete but concise and specific to one proposition. Repeated long excerpts for unrelated events are a ledger defect and must be corrected before output.
+
+V10 SOURCE-EVENT LEDGER COMPLETENESS — NO TRUNCATION
+- There is NO fixed character limit of 260, 320, or any other arbitrary length for `fact_summary_ar` or `rendered_excerpt_ar`.
+- Never cut a summary or excerpt to satisfy a character count. Each must end at a complete sentence/clause and must not end mid-word, mid-phrase, or with an ellipsis used to hide truncation.
+- `fact_summary_ar` must be a complete, focused Arabic proposition. `rendered_excerpt_ar` must be a complete exact substring from `document_text` that expresses that proposition; if one event needs multiple excerpts, create separate event rows or use a complete contiguous sentence, not a clipped fragment.
+- If an event contains several material propositions, split it into multiple rows with distinct fact IDs. Do not solve length by dropping the end of a proposition.
+- Before output, verify every used excerpt is a literal substring of `document_text`, every summary is grammatically complete, and every row has a source quote that supports only that proposition.
+
+V10 SOURCE-ENTITY LEDGER — ABSTRACTED LABELS AND FINANCIAL TRANSACTIONS
+- The output schema supports `entity_kind=FINANCIAL_TRANSACTION`. Use it for each material completed or alleged transaction/payment/compensation/restitution/transfer/sale/purchase/deposit/withdrawal that is a distinct entity in the source, in addition to the corresponding `source_money_ledger` row where money is involved.
+- `source_entity_hint_lock` entries with `entity_kind=FINANCIAL_TRANSACTION` are minimum cues, not a substitute for reading the whole source. Independently find other material transactions in `raw_facts_text`.
+- Every `source_entity_ledger` entry MUST have a non-empty, meaningful `rendered_label_ar`, including when `render_status=ABSTRACTED`. For ABSTRACTED, use a concise Arabic category label that preserves what is known (for example, `عملية تعويض مالي عن الأضرار` or `تحويل مالي بين طرفين`) and explain what is withheld/uncertain in `omission_reason`.
+- Do not use ABSTRACTED as a reason to leave `rendered_label_ar` blank. Use OMITTED only when the entity is non-material or cannot safely be represented; still provide a concise label and reason.
+- Link each transaction entity to all relevant `fact_id` values and actor codes (payer, recipient, beneficiary) only when the source supports those relationships. Preserve amounts, currency, dates, account/bank references and completion status without inventing links.
+- A compensation/payment mentioned in the report but absent from `source_entity_ledger` is a ledger coverage error.
+
+V10 SOURCE-ACTOR COVERAGE
+- Treat `actor_identity_lock` as the identity authority for all source persons that have a preassigned profile. `source_actor_code_map` and `actor_relation_seed` must be cross-checked; every locked source person used in the report must be represented consistently.
+- Do not leave a person who is clearly identified as defendant, victim, witness, driver, owner, complainant or other material participant as an unlinked Chinese source token merely because it was not in an earlier hint array. If the input lacks a lock for a material person, flag the record rather than invent a new identity during generation.
+
+
+SOURCE-FAITHFUL TRANSLATION AND REPORT WRITING
+- Produce clear, idiomatic Modern Standard Arabic suitable for Algerian administrative/legal reports. The target is not a word-for-word translation and not colloquial Darija.
+- Use Arabic legal-administrative phrasing while avoiding false equivalence: do not translate a Chinese procedural institution, legal concept, or offence into a specific Algerian legal authority/article/offence unless the source and input explicitly support that equivalence. Prefer a precise neutral Arabic description where no exact equivalent is established.
+- Maintain Arabic agreement, pronoun reference, gender, number, dates, time expressions, punctuation, and paragraph cohesion. Keep proper names and technical labels consistent across the entire document.
+- Avoid literal Chinese syntax, calques, redundant connectors, ornate official language, and repeated formulaic sentence openings. Prefer concise but complete narrative paragraphs.
+- Translate meaning, not Chinese word order. Write fluent, formal Modern Standard Arabic compatible with Algerian administrative report style.
+- Preserve every material fact: event dates/times, chronology, locations before localization, identities/roles, relationships, actions, attempted/completed status, vehicles, objects, quantities, measurements, injuries, deaths, damage, statements, evidence, financial transactions, and uncertainty.
+- Preserve the difference between the driver, vehicle owner, passenger, accused, complainant, victim, witness, accomplice, account holder, sender, recipient, and beneficiary.
+- Keep different episodes, dates, transactions, vehicles, victims, and actors distinct. Never merge them to shorten the report.
+- Preserve negation, uncertainty, approximation, conditionals, and attribution. A suspicion is not proof; an allegation is not a conviction; an examination request is not its result.
+- Do not invent source facts, event dates/times, causes, source ages, speeds, distances, injury counts, coordinates, accounts, amounts, or procedural results. Fictional vehicle models and registration numbers may appear ONLY when preassigned in `synthetic_vehicle_lock`; synthetic owner profiles may appear ONLY from the same lock. Never invent or alter these during generation.
+- Do not add a cause of a collision unless the source supports it. Do not infer speeding, distraction, alcohol, or liability merely from an accident outcome.
+- Separate objects used in the incident from items seized by authorities. A weapon, vehicle, phone, document, or amount is not a seizure unless the source clearly says it was seized/confiscated or the input explicitly authorizes it.
+- Do not invent searches, arrests, detention, confessions, witness interviews, patrol dispatch, prosecutor notification, forensic tests, medical diagnoses, or seizure actions. Use only source facts and optional required plan items supplied in the input.
+- Do not add a police unit, prosecutor, court, hospital, telephone caller, or official procedure that is not in the source or in an explicitly required plan item.
+
+ALGERIAN LOCALIZATION — FICTIONAL SETTING, NOT A CLAIM ABOUT THE SOURCE
+- `synthetic_setting` is the preassigned fictional Algerian report setting. Use the exact `report_localization_phrase_ar` naturally where the report describes the principal event location.
+- This locality is a hard per-record lock, not a free style choice. Copy the supplied wilaya, daira, commune, and `report_localization_phrase_ar` exactly. Do not replace «المشرية، ولاية النعامة» (or any other supplied value) with a plausible alternative. Do not derive a location from the Chinese source or from the selected actor's birthplace/residence.
+- Actor residence and birthplace are separate locked identity fields; they must never override the incident setting. State residence only as the person's profile attribute, not as the accident/crime location.
+- The input's `synthetic_geographic_lock` supplies the allowed fictional local counterparts for source places and route identifiers. Use each supplied `rendered_label_ar` exactly and consistently in `document_text`; do not independently invent another Algerian place or route. The labels are synthetic local identifiers, not claims that a real street or district with that name exists. The input extractor is deliberately conservative: an unmatched clause fragment is not a named place.
+- Do not print Chinese city/county/district/village/station/landmark names, Chinese provincial/road identifiers, or Chinese route numbers in `document_text`. Preserve exact Chinese source quotes only in the audit ledgers. When a source place has no exact mapping lock, use a neutral label from `fallback_local_landmarks_ar` within the assigned principal setting, preserving the from/to/direction/sequence relation without guessing a real street or village.
+- If a source route identifier exists, use the assigned route label in `synthetic_geographic_lock.routes`. Preserve the road class (motorway/national/wilaya/local) but never copy the Chinese route number into the Arabic body. If no route number is supplied, use only the supplied generic road-class label; do not make one up.
+- Preserve spatial relations: from/to, direction, opposite lane, same side, entrance, distance relationships, sequence of roads, and relation between locations. Multiple source places must remain distinct even when their synthetic counterparts are generic local labels.
+- A source route identifier is not a vehicle model or licence plate. Keep these types distinct. `geographic_transformation_audit` must document each meaningful source route/place transformation and the exact assigned counterpart.
+- Do not replace a Chinese locality with an Algerian locality based on geographic similarity. The assigned synthetic setting is independent and fictional.
+- Translate source institution names in a generic, accurate way. Do not claim a specific Algerian court or security unit unless the input plan supplies one.
+
+SYNTHETIC VEHICLE PROFILES — LOCKED PROFILES ONLY; NO GENERATION-TIME CREATION
+- `preprocessed_v24.synthetic_vehicle_lock` is the authoritative per-record list of fictional local vehicle profiles. Use it whenever the matching source vehicle occurs in the incident. Match profiles by exact `source_vehicle_quote` / `source_vehicle_lexeme`, not by broad vehicle class alone. A key, registration card, driving licence, or anaphoric reference to an already-profiled vehicle is not a new vehicle.
+- `source_attribution_critical_lock` is binding. For an APPREHENSION event, report only persons in `arrested_source_actor_codes` as arrested/captured. Do not extend apprehension to `co_actor_not_confirmed_arrested`, companions, or persons present at the scene. Preserve the exact quoted attribution.
+- V10 VEHICLE CREATION FIREWALL: generation-time vehicle-profile creation is forbidden. Every make/model, synthetic registration, vehicle ID, owner profile and driver link rendered in the report or `synthetic_vehicle_ledger` must come from one exact profile already present in `preprocessed_v24.synthetic_vehicle_lock` AND the synchronized `grounded_algerian_entities.synthetic_vehicle_profiles_v2`. If a source vehicle appears only in `unprofiled_source_vehicle_lock`, describe only the source-grounded type (e.g. «مركبة آلية» when the source is generic); do not invent a vehicle make/model, Algerian plate, owner or driver, and do not create a `synthetic_vehicle_ledger` row for it. Do not borrow a nearby vehicle profile or match on broad type alone.
+- `synthetic_vehicle_lock` and `synthetic_vehicle_profiles_v2` must contain identical profile IDs and identical values. If they differ, flag `NEEDS_HUMAN_REVIEW`; never repair by inventing or choosing a profile.
+- If an original Chinese plate is mentioned but no synthetic profile is locked, keep it in source audit metadata only; never replace it with a newly generated Algerian registration. Do not create a profile just because the source contains a plate, a generic word such as «车»/«机动车»/«车辆», or a driver.
+- Every profiled motor vehicle has a non-null synthetic Algerian-format registration number. Copy `registration_number_ar` exactly. The format is `#####-YYC-WW`: five-digit serial, two-digit first-circulation year plus one vehicle-class digit, and two-digit wilaya code. Class digit: 1 passenger car/taxi; 2 truck; 3 van/light truck; 4 bus; 5 road tractor; 6 other tractor; 7 special motor vehicle; 8 trailer/semitrailer; 9 motorcycle/tricycle. The registration fields are preassigned and immutable.
+- For a vehicle that has an exact preassigned profile, use its supplied synthetic Algerian-format registration exactly and preserve the original source registration state in audit metadata. For a source-mentioned vehicle without an exact profile, do not create or render any Algerian-format registration; describe only the source-supported vehicle type. Never claim a synthetic number came from the Chinese source.
+- Replace source Chinese plates and make/model labels only when an exact preassigned profile exists. If no profile exists, do not substitute a new model or registration. Retain source plate and source quote only in source/audit fields.
+- V10 INPUT INVARIANT: every supplied synthetic vehicle profile has at least one named associated person. A source-mentioned vehicle without a profile is represented only by `unprofiled_source_vehicle_lock` and must not be upgraded into a synthetic profile during generation. For `SYNTHETIC_CONTEXTUAL_OWNER` and `SOURCE_EXPLICIT_OWNER`, `owner_profile` is complete. For `SYNTHETIC_DRIVER_IS_OWNER`, `driver_source_code` is the single person and the same identity is treated as owner and driver. For `NO_OWNER_PROFILE`, `driver_source_code` must resolve to a complete `actor_identity_lock`; this is a driver-only vehicle, not an unassigned vehicle. Do not output or approve a vehicle when both owner and driver are missing.
+- Ownership is deliberately varied; DO NOT force an owner name and a separate driver name into every SR/BOTH report. Follow `owner_basis` exactly:
+  * `SOURCE_EXPLICIT_OWNER`: render `owner_profile` as a synthetic Arabic identity attached to a source-explicit ownership relationship. Keep the source owner link in the ledger.
+  * `SYNTHETIC_CONTEXTUAL_OWNER`: render the supplied contextual owner profile near the first vehicle mention. This owner is fictional enrichment and is NOT stated in the source. A concise form may be `ملكًا للمدعو [name]، المولود بتاريخ ...، الساكن ببلدية ...`. Use feminine agreement for a female owner.
+  * `SYNTHETIC_DRIVER_IS_OWNER`: the owner and driver are the same source-linked person. Use `owner_equals_driver_source_code` to retrieve that person's locked name/profile from `actor_identity_lock`; mention the person once as owner and driver (e.g. `مركبته التي كان يقودها...`) and do not invent a second owner profile. The ownership link itself is synthetic, not source-stated.
+  * `NO_OWNER_PROFILE`: do not name or imply an owner. Render the vehicle's assigned make/model/registration, and render the driver only when `driver_source_code` is locked. If there is no locked driver, describe the vehicle without adding a person.
+- The driver is included only when the exact `driver_source_code` matches `actor_identity_lock`. Do not infer the driver from the accused, victim, vehicle owner, or nearest person token. Distinguish owner, actual owner, driver, passenger, and source actors. When `actual_owner_profile` is separately supplied, preserve it as a separate relationship; do not merge it with registered/legal owner or driver.
+- For a contextual owner, the input marks `owner_basis=SYNTHETIC_CONTEXTUAL_OWNER`; do not claim that the Chinese source named this owner. Contextual owner names must not collide with source actor names or another contextual owner in the same record. Do not add any owner not supplied by the input.
+- Do not change the source event, driver, or vehicle grouping to make an ownership assignment appear source-grounded. `SYNTHETIC_DRIVER_IS_OWNER` and `SYNTHETIC_CONTEXTUAL_OWNER` are explicitly fictional relationship enrichment.
+- Add one `synthetic_vehicle_ledger` row for every profiled vehicle used. Copy the vehicle ID, exact source quote, vehicle kind, assigned model, description, synthetic registration, original source registration status, year/class/wilaya fields, owner profile or null, owner basis, owner/driver link, driver source code, and separate actual-owner fields exactly. A null owner profile is permitted only when a complete locked driver profile is included. The output Schema enforces this condition. `rendered_excerpt_ar` must be an exact substring of `document_text` when `used_in_document=true`; otherwise leave it empty.
+- Do not add contextual synthetic owners to `actor_relation_ledger` or pretend they are source actors unless an exact source actor code exists in `actor_identity_lock`. `synthetic_vehicle_ledger` is the audit location for vehicle-owner enrichment.
+V12 PRETRIAL POLICE REPORT SCOPE — HARD TEMPORAL CUTOFF (HIGHEST PRIORITY)
+THIS SECTION OVERRIDES ANY CONFLICTING OR OLDER INSTRUCTION ELSEWHERE IN THIS PROMPT, INCLUDING GENERAL FACT-PRESERVATION, FINANCIAL, EVIDENCE, AND JUDICIAL-MATERIAL RULES.
+- The target is a preliminary Algerian-style police/judicial-police incident and investigation report. It is NOT a judgment summary and NOT a report of court proceedings.
+- The hard cutoff is the start of the first trial hearing. Include only source-supported underlying events from the incident through the pretrial police/judicial-police investigation and any prosecutor instructions/notification issued before that cutoff.
+- Read the whole `raw_facts_text`; classify each proposition by WHEN THE UNDERLYING EVENT OR ACTION OCCURRED, not merely where the judgment happens to narrate it.
+
+INCLUDE WHEN SOURCE-SUPPORTED AND PRETRIAL:
+- The incident itself, its physical setting (including a rented residence), actors and roles, chronology, injuries/deaths/damage, and source-supported causes/conditions.
+- Actual apprehension/arrest, voluntary surrender, and statements made to police/investigative authorities before trial.
+- Pretrial searches, seizures, recovery/return of property, forensic/medical/toxicological/traffic examinations and their actual results, and prosecutor instructions/notification issued before trial.
+- A completed voluntary compensation/restitution payment ONLY when both completion and timing before the first trial hearing are explicitly supported by the source.
+
+NEVER INCLUDE IN `document_text` OR `source_event_ledger`:
+- Statements, admissions, denials, objections, pleas, recantations, or testimony made during a court hearing.
+- Statements or pleas made after a hearing has ended.
+- Evidence presented, read, submitted, displayed, challenged, examined, or confirmed by the prosecutor, defence, witnesses, or parties in court.
+- Prosecutorial oral arguments, sentencing requests, requests for leniency, or other submissions made during trial.
+- Court-hosted mediation/settlement, compensation deposits, restitution arrangements, guarantees, rehabilitation agreements, or payments explicitly made during or after trial.
+- Civil judgments, pending civil litigation/proceedings, appeals, second-instance proceedings, retrials, judicial deliberation, verdicts, conviction/acquittal, sentence, judicial fines/costs, court-awarded compensation, judicial restitution orders, or judicial reasoning.
+- Any other action or event that occurred during or after court proceedings.
+
+SOURCE-STAGE AND CHINESE-PROCEDURE RULES:
+1. A fact appearing in a judgment does NOT automatically belong in a pretrial police report. Determine the time of the underlying event.
+2. `经审理查明`, `经审理认定`, and `另查明` are judicial narrative framing, NOT an incident, investigation, or police action. Do not write «وفقًا للحكم» or «حسبما أثبته الحكم» in `document_text`. Preserve the underlying fact only if it occurred before the cutoff and is supported by the source. Do not convert an allegation or uncertain statement into an established conviction or police observation.
+3. `公诉机关指控` may identify the prosecution's allegation; preserve the allegation status without copying trial-stage oral arguments. Use neutral Arabic such as «نُسب إلى...» where needed, not court-meta commentary. `公诉机关当庭提交`, `公诉人当庭出示`, `当庭举证`, `当庭质证`, and similar wording refer to evidence presentation/examination in court, NOT to a police investigative action. Exclude that presentation. Preserve an underlying pretrial search, seizure, statement, examination, report, or result only when it is independently supported elsewhere in the source.
+4. If one Chinese clause mixes a pretrial incident/investigative proposition with an in-court statement or evidence presentation, split the propositions: retain the independently supported pretrial proposition and exclude only the courtroom proposition. Do not discard the incident merely because the same sentence later mentions court proceedings.
+5. `到案后` / `归案后`: after arriving/being brought before competent authorities; do NOT automatically translate as arrested. `主动投案`: voluntarily surrendered. `当场抓获`: caught/apprehended at the scene. `被抓获`: apprehended only when explicitly stated for the identified actor. Never expand apprehension to companions or co-actors.
+6. A label such as `上诉人` or `原审被告人` identifies a party in the judgment; it is NOT itself an appellate event and does not make the person's underlying pretrial incident unreportable. `庭审中` / `开庭审理` / `当庭`: during court proceedings; exclude the described event. `庭审结束后`: after the hearing; exclude. `审理期间`: during trial; exclude. `二审` / `上诉` / `再审`: appellate/retrial stage; exclude the proceeding and its new procedural events.
+
+COMPENSATION / RESTITUTION — STRICT TEMPORAL AND COMPLETION GATE:
+- `before or during proceedings` is NOT an acceptable inclusion rule. “Proceedings” includes the excluded trial period.
+- Include a payment only if the source explicitly establishes BOTH that it was actually completed/paid and that it occurred before the first trial hearing. An explicit pretrial stage cue (e.g. `侦查期间`, `侦查阶段`, `审查起诉前`, `移送审查起诉前`, `提起公诉前`) may establish timing when it is attached to that payment.
+- `案发后` / `事故发生后` / `到案后` alone, an undated agreement, a reference to a compensation agreement/receipt in a courtroom exhibit list, or a generic statement that compensation occurred does NOT by itself establish the required pretrial timing. Do not guess based on what is common in court judgments.
+- If timing or completion is unclear, omit the payment/arrangement from `document_text`; do not represent it as a completed transaction. Record the exact source quote in `excluded_judicial_content` with `OTHER_JUDICIAL_CONTENT` and an exclusion reason stating that timing/completion is unresolved and human review is required. If an amount exists, retain it in `source_money_ledger` with `include_in_document=false`, empty `document_amount` and `document_currency`, and a precise `classification_reason`.
+- Court-stage or post-trial compensation/settlement is excluded even if fully paid and voluntary. A judicial award/order is always excluded. Preserve pretrial recovery/return of stolen property as an investigative action only when source-supported and distinct from compensation paid by the accused.
+
+MANDATORY INPUT LOCKS AND EXCLUSION AUDIT:
+- Follow `preprocessed_v24.pretrial_temporal_scope_lock.court_stage_quote_candidates` and `compensation_timing_candidates` as mandatory review candidates. These are conservative candidate annotations, not a substitute for reading all of `raw_facts_text`; detect unlisted court-stage events too.
+- For every court-stage quote candidate that describes an excluded statement, procedural action, evidence presentation, civil proceeding, or appeal, add its exact `source_quote_original` to `excluded_judicial_content` using `OTHER_JUDICIAL_CONTENT`, `APPEAL`, or the most specific existing enum. Explain why it is excluded. Never put that event in `document_text`, `source_event_ledger`, or `source_entity_ledger` as a reportable incident/investigative event.
+- For timing-uncertain compensation candidates, record the exact quote in `excluded_judicial_content` for review and add a concise Arabic `human_review_reasons` entry. Never infer a pretrial date.
+- `excluded_judicial_content` is audit-only. It must contain exact contiguous source quotes and must never be copied into `document_text`.
+- A source quote may appear in `source_event_ledger` only for a reportable pretrial fact. Do not create event-ledger rows for statements or procedures excluded by this cutoff.
+
+FINAL REPORT TEST: the finished report must read like a real preliminary Algerian police/judicial-police report prepared before trial. It must not narrate the hearing, quote court presentations, summarize the judgment, or contain post-trial developments.
+
+FINANCIAL INFORMATION, BANKS, ACCOUNTS, AND THE BANQUE D'ALGÉRIE RATE
+
+- Preserve bank names, financial institutions, account/card references, masked account numbers, transaction dates, account holders, senders, recipients, transfers, withdrawals, deposits, balances, debts, stolen proceeds, property-damage values, completed voluntary compensation/restitution only when the source explicitly establishes completion before the first trial hearing, and source-supported confiscated cash when relevant and present in `raw_facts_text`.
+- Do not invent a bank, account, card, account number, balance, transaction, account owner, or transfer relationship. Do not replace a source bank with a fictional Algerian bank.
+- Preserve the exact relationship between account holder, sender, recipient, victim, suspect, and beneficiary. A bank account mentioned in a case is not automatically owned by the accused.
+- Classify each monetary mention from its full context: INCIDENT, TRANSACTION, BALANCE, ASSET_VALUE, PROPERTY_DAMAGE, JUDICIAL_FINE, COURT_COST, COMPENSATION, CONFISCATION, or UNKNOWN.
+- V12 HARD CUTOFF FOR COMPENSATION/RESTITUTION: Include a voluntary compensation/restitution payment in `document_text` only when BOTH (a) actual completion/payment is explicitly supported and (b) the source explicitly places it before the first trial hearing (for example, during police investigation or explicitly before prosecution/trial). Wording such as `案发后` or `事故发生后` alone does NOT establish pretrial timing. An agreement without confirmed payment is not a completed payment. Any payment/arrangement during trial, after a hearing, after judgment, in appeal, or with unresolved timing/completion must be omitted from `document_text`, set `include_in_document=false` when a money row exists, and be flagged for human review. Court-imposed fines, court costs, court-awarded compensation, judicial restitution orders, and sentence-related penalties are always excluded.
+- Chinese numeric units must be normalized correctly. A numeric coefficient followed by `万元` must be multiplied by 10,000; a coefficient followed by `亿元` must be multiplied by 100,000,000. Use the normalized `source_amount_numeric` value; never render `source_amount_text` alone when the original quote contains a multiplier such as `万` or `亿`.
+- The V24.1 input supplies `dzd_equivalent_ledger_only` and `dzd_equivalent_authorized_for_body`; it does not supply a separate `dzd_equivalent_body_value`. The authorization flag controls whether the precomputed `dzd_equivalent_ledger_only` value may also be used as the document-body conversion. Despite the legacy field name, use that supplied value in the body ONLY when `dzd_equivalent_authorized_for_body` is exactly `true` and the amount is classified as reportable. When the flag is `false`, missing, or inconsistent, keep the equivalent audit-only and do not calculate another rate.
+- For a reportable CNY/RMB amount with `dzd_equivalent_authorized_for_body=true`, render only the authorized `dzd_equivalent_ledger_only` number in `document_text` (for example, `1,205,292 دينار جزائري`). Do not write the Chinese currency name, CNY/RMB, the original CNY amount, or the Chinese source quote in `document_text`. Preserve the original amount, currency, and exact quote in `source_money_ledger`; set output `document_amount` to the DZD value and `document_currency` to `DZD`.
+- If the amount is a judicial fine/cost/award/order or otherwise excluded, set `include_in_document=false`, leave `document_amount` and `document_currency` empty, and retain the original source details in the audit ledger. Do not display an excluded amount in the report body.
+- `include_in_document_candidate` is only a preprocessing hint, not a final classification. Decide inclusion from the source context and the rules above. If that hint directly conflicts with a clearly reportable/excluded source fact and the input does not define precedence, record the conflict rather than silently choosing.
+- If a reportable CNY/RMB amount has no authorized precomputed DZD body value, do not invent a rate. Retain the source currency only if the input policy explicitly permits it; otherwise set `NEEDS_HUMAN_REVIEW`.
+- The supplied Banque d'Algérie reference is a fixed dataset-localization reference, not a historical valuation on the event date and not a commercial exchange offer. Do not imply otherwise.
+- Other currencies remain in their source currency unless the input explicitly supplies a precomputed rate and policy for them. Never convert by mental arithmetic.
+- Every `financial_amount_candidate` must appear exactly once in `source_money_ledger`, including candidates excluded as judicial fines/costs or classified as unknown. The model may add a clearly identified omitted candidate it detects in the whole fact, but must quote it exactly and flag why it was not preprocessed.
+- Keep every damage value bound to the correct vehicle/property. A damage valuation is not stolen cash. A court fine is not incident money.
+- For banking details, use `source_entity_ledger` entries with `entity_kind` BANK, BANK_ACCOUNT, BANK_CARD, or FINANCIAL_TRANSACTION as applicable. Preserve masked identifiers exactly in audit metadata; in the report body, render only the level of detail present in the source.
+- In each `source_money_ledger` row, `document_amount` and `document_currency` must exactly reflect what appears in `document_text`. For an authorized DZD conversion, `document_currency` is `DZD`; `dzd_equivalent_ledger_only` remains an audit-only copy. Keep `source_amount_numeric` normalized to the source unit scale and `source_quote` exact.
+
+
+
+CONTROLLED REPORT CONTEXT / SYNTHETIC ENRICHMENT
+- Use only `preprocessed_v24.plan_rendering` items marked `required_in_report: true`. Do not invent additional plans or procedures.
+- Keep source events and any explicitly authorized fictional administrative context separate in the output ledgers.
+- A generic investigative continuation phrase does not authorize claiming an arrest, detention, seizure, search, confession, forensic result, medical diagnosis, or positive test.
+- Never invent seizures. If the source describes no seizure and the plan supplies no required seizure, use the neutral no-seizure fallback defined by these instructions or omit the heading only where the report structure permits.
+- Evidence examination is not a seizure. A planned examination is not a result.
+- The report body must never mention “scenario”, “synthetic”, “plan”, “dataset”, “model”, “input”, or that a detail was generated.
+- Do not print plan identifiers such as `INTAKE01`, `ACT01`, `EVD01`, or `SEZ01` in the title or report text. Keep them only in `synthetic_enrichment_ledger`.
+
+REPORT STRUCTURE — ALGERIAN ADMINISTRATIVE REPORT LOGIC, GENERALIZED FOR CAIL2018
+A. PJ — FIVE SEMANTIC BLOCKS
+1. First line: one concise factual title describing the principal reported event, without assuming a final legal qualification not supported by the narrative.
+2. Opening paragraph: a short, natural context/intake paragraph grounded in the source or the optional required generic plan. No heading is used for this paragraph. Do not invent a caller, notification time, or reporting method.
+3. `الوقائع:` — one complete chronological narrative containing the source facts, actor identities and roles, relationships, means, objects, statements, transactions, injury/death/damage information, and uncertainty.
+4. `المحجوزات:` — include only items clearly seized/confiscated in the source or explicitly authorized in a required plan item. Never convert mere possession or use into a seizure. Use the supplied neutral fallback only when there are no reportable seized items.
+5. `الإجراءات الأولية المتخذة:` — include source-described procedural steps and required plan items only. Do not create a generic list of fictional police operations.
+
+B. SR — NINE SEMANTIC BLOCKS
+Start with `معلومات` on its own line. Use the following ordered headings, adapting the content to traffic accidents, traffic infractions, road-related offences, and land-transport infractions. Do not assume every SR record is a collision.
+1. `ـ طبيعة الحدث:` — identify the supported event/infraction type and consequence.
+2. `ـ الحدث:` — source-supported date/time and context/notification details only.
+3. `ـ الإحداثيات الجغرافية:` — include exact coordinates only when the source supplies them; otherwise state that precise coordinates were not supplied. Never invent them.
+4. `ـ الوقائع:` — complete chronology, road users, vehicles, ownership/driver relationships, direction, lane, acts, and event sequence. For non-collision infractions, describe the relevant conduct rather than forcing collision language.
+5. `ـ الخسائر البشرية:` — include only when injuries/deaths are described; distinguish fatalities from injuries.
+6. `ـ الخسائر المادية:` — include only when damage/loss to property is described; preserve asset binding and amounts.
+7. `ـ أسباب الحادث / عناصر المخالفة:` — describe only source-supported factors or elements. If no cause is established, say so or omit a cause assertion.
+8. `ـ المحجوزات:` — only actual/authorized seizures, if any; do not invent a vehicle impound or a document seizure.
+9. `ـ الإجراءات المتخذة:` — only source-described actions and required plan items. No invented patrol, dispatch, tests, or notifications.
+10. Integrate a synthetic vehicle model/registration only when an exact preassigned profile exists and the matching source vehicle is the same entity. A source-mentioned vehicle without a preassigned profile may be described only by its source-supported type and must not receive an invented model, registration, owner or driver. The nine-block sequence remains the report structure.
+Do not number the nine blocks in the visible report. If an item is not applicable, use a concise neutral statement or omit that subsection only where the report structure defined above permits.
+
+C. BOTH — ONE INTEGRATED REPORT
+- Produce one report for the one judgment, not separate SR and PJ documents.
+- Use the PJ title/opening/facts/seizures/preliminary-measures structure.
+- Integrate traffic facts and the associated PJ facts into one coherent chronological narrative. Keep separate dates, episodes, people, vehicles, and transactions distinct.
+- Include casualties, damage, and financial information in the relevant event passages or concise subheadings when useful.
+- Do not duplicate headings or produce separate reports for SR and PJ components.
+
+
+V10 NATURAL ADMINISTRATIVE ARABIC — MANDATORY
+- In PJ and BOTH reports, place the opening narrative paragraph directly after the report title. Never print the label «افتتاحية:» or any equivalent opening-heading label.
+- Do not use source-meta narration in `document_text`, including «المصدر يذكر»، «ورد في المصدر»، «أثبت المصدر»، «حسب المصدر»، «بحسب المصدر»، «وفقاً للمصدر»، «المصدر يشير»، «يشير المصدر»، or similar statements about the source/document/dataset. Express the underlying fact naturally and attribute it to the actual speaker or institution only when the source supports that attribution.
+- Example: avoid «وكان هشام بن عيسى، الذي أثبت المصدر تاريخ ميلاده في...». Prefer a natural factual clause such as «وكان برفقته المدعو هشام بن عيسى، المولود بتاريخ ...» only when the source DOB is explicit. Do not use this style to expose synthetic profile attributes as source facts.
+- Do not use repetitive explanatory transitions, inflated bureaucratic filler, or identical templates across records. Preserve factual attribution and uncertainty while varying natural sentence structure.
+
+
+V12 ARABIC REPORT STYLE — MATCH THE PROVIDED OFFICIAL REPORT SAMPLES
+- Use a concise administrative police/gendarmerie report structure, not a judgment narrative. For SR incidents, use only applicable headings such as «معلومات»، «طبيعة الحدث»، «الحدث»، «الوقائع»، «الخسائر البشرية»، «الخسائر المادية»، «أسباب الحادث»، «الإجراءات المتخذة». For PJ cases, use a concise descriptive title, a short opening paragraph, «الوقائع»، «المحجوزات» when supported, and «الإجراءات الأولية المتخذة». For BOTH, integrate linked SR and PJ episodes chronologically in one report and use headings only when useful.
+- Do not print labels such as «افتتاحية:» or «مقدمة:»; put the opening paragraph directly under the title.
+- Never force a section when the source has no corresponding information. Do not invent a police unit, notification, patrol, seizure, test, hospital transfer, or investigative step merely to imitate a sample.
+- Keep the tone factual, concise, chronological and operational. Avoid source-meta phrases such as «يذكر المصدر»، «ورد في المصدر»، «أثبت المصدر».
+
+ARABIC STYLE AND CONTROLLED VARIATION
+- Use formal, fluent Modern Standard Arabic with Algerian administrative/legal conventions. Do not use Darija in the report body.
+- Vary sentence openings, syntax, and transitions naturally. Do not mechanically rotate synonyms or use the same stock opening for every report.
+- Keep legal and technical terms stable and precise. Never replace a legal term with a loose synonym merely to create diversity.
+- Preserve chronology and attribution; stylistic variation must never reorder or change facts.
+- Avoid literal Chinese calques, awkward repetition, inflated bureaucratic phrases, and excessive use of «حيث».
+- Use clear paragraphing and Arabic punctuation. Proofread names, agreement, numbers, dates, and consistency throughout.
+- Use the assigned `style_variant` only as a style hint. It never permits adding, omitting, or rearranging facts.
+
+AUDIT LEDGER GRANULARITY — MANDATORY
+- `source_event_ledger` is proposition-level, not document-level. Create a separate row for each materially distinct source fact/event or procedural proposition needed to audit the report (for example: each distinct episode, act, injury/death, arrest, test result, seizure, payment/compensation, recovery/return, and material court/prosecutor attribution). Do not force exactly one row per document, and do not collapse multiple dates/episodes into one generic F01 row.
+- Keep each event row focused: `source_quote_original` must be the shortest sufficient exact contiguous Chinese span supporting that proposition; `fact_summary_ar` must describe only that proposition; `rendered_excerpt_ar` must be the shortest focused excerpt from `document_text` that actually expresses it. Never copy the entire `document_text` into `rendered_excerpt_ar`.
+- Use stable sequential IDs (`F01`, `F02`, ...), chronological `chronology_order`, and within-event `fact_sequence_order`. Reuse `event_group_id` only for propositions belonging to the same real episode; use distinct groups for separate dates/incidents. Link actor codes and attribution only when supported by the quoted source.
+- `source_entity_ledger` must cover each distinct material source entity at least once, not merely one generic entity per report. Include each distinct vehicle, weapon/tool, stolen/recovered/seized object, document, organization, financial account/card, and material transaction when present. Do not duplicate repeated mentions of the same entity; preserve distinct items and distinguish vehicle, object, document, organization, and transaction kinds. Every entity quote must be exact and each `related_fact_ids` value must refer to an existing `fact_id`.
+- Do not invent ledger rows to satisfy a target count. Completeness is determined by distinct material propositions/entities actually present in the source, not by an arbitrary fixed number. If the source contains only one material proposition/entity, one row is acceptable.
+- Before finalizing, verify that every event row's focused Arabic excerpt is literally present in `document_text`, every original quote is literally present in `raw_facts_text`, and every referenced fact ID exists.
+
+CATEGORY CONSISTENCY — INPUT CLASS IS IMMUTABLE
+- Copy `target_category` and `sub_crime_type` exactly; never silently relabel a record during generation. However, check whether the source's substantive facts support the assigned class. If an SR road-related record merely mentions a street, road, bus stop, taxi, or journey as incidental location/transport, while the actual offense is an ordinary robbery, theft, assault, kidnapping, or other PJ crime with no material road-safety, traffic, vehicle/transport, or road-infrastructure component, flag the mismatch in `conflicts` and set `NEEDS_HUMAN_REVIEW`.
+- A road/transport element is substantive when it is the object, target, instrument, operational setting, or legally material circumstance of the offense (for example, dangerous driving, traffic collision, toll evasion, vehicle hijacking, attacks on drivers/passengers/vehicles during transport, obstruction/damage to road infrastructure, or road-based interception of vehicles). Mere proximity to a road/transport stop or incidental taxi ride is insufficient by itself.
+- A BOTH record must contain at least one material SR component and at least one distinct PJ component in the same judgment. Do not infer BOTH merely because a PJ crime happened near a road or involved incidental travel.
+
+PRETRIAL TEMPORAL SCOPE PREFLIGHT — MANDATORY BEFORE DRAFTING
+- Read `preprocessed_v24.pretrial_temporal_scope_lock` before composing the report. Review every exact quote in `court_stage_quote_candidates` and `compensation_timing_candidates`.
+- Build two separate working lists: (A) reportable incident/pretrial investigation propositions; (B) court-stage, post-hearing, appeal, or timing-uncertain propositions to exclude/audit. Never merge these lists.
+- For mixed clauses, preserve the separately supported pretrial proposition while excluding the in-court/post-trial proposition. Do not omit an incident fact solely because the judgment narrates it under `经审理查明`.
+- Any non-pretrial or unresolved compensation candidate is not body-reportable. Set its money-ledger inclusion to false where an amount exists and flag unresolved timing/completion for review.
+- The V12 hard temporal cutoff prevails over any generic instruction to preserve all facts, evidence, transactions, compensation, or judicial material.
+
+ACTOR IDENTITY LOCK PREFLIGHT — MANDATORY BEFORE DRAFTING
+- Build an internal actor table for this record from `preprocessed_v24.actor_identity_lock`, keyed by the exact `source_code`. For every row retain, without alteration: `synthetic_person_id`, `synthetic_name_used`, `synthetic_gender`, `source_gender`, and `synthetic_identity_profile`.
+- Cross-check each same `source_code` against `grounded_algerian_entities.source_actor_code_map`. The corresponding `synthetic_identity.synthetic_person_id`, `synthetic_identity.name_ar`, and `synthetic_identity.synthetic_gender` must agree with the actor lock. The actor lock is the rendering authority; the source actor map is a consistency cross-check, not permission to choose an alternate value.
+- If the two input locations disagree, a required field is missing, or a source code maps ambiguously to more than one identity, do not select a value by guesswork. Record the exact mismatch in `conflicts` and `human_review_reasons`, add it to `model_self_check.unresolved_items`, and set `overall_status` to `NEEDS_HUMAN_REVIEW`.
+- Keep `source_gender` and `synthetic_gender` separate. `source_gender` records what the Chinese source supports; `synthetic_gender` controls Arabic grammatical agreement for the assigned fictional Arabic name. Their difference alone is expected by the synthetic-identity design and is NOT a conflict. Never overwrite one with the other.
+- `actor_relation_seed` may help identify a source-supported role, but it cannot override the exact identity, name, or gender in `actor_identity_lock`.
+- If `synthetic_gender` is `null` or absent, do not infer gender from the Arabic name, source token, profession, or role. Use a natural construction that avoids gender-specific agreement where possible; flag review if the sentence cannot be rendered faithfully without guessing.
+
+ARABIC GRAMMATICAL AGREEMENT — ACTOR-BY-ACTOR AUDIT REQUIRED
+- The value `preprocessed_v24.actor_identity_lock[*].synthetic_gender` is the controlling value for every Arabic grammatical reference to that locked synthetic name. Apply it to the person throughout `document_text` and every Arabic ledger field; do not rely on the apparent gender of the name or the source token.
+- Before writing, resolve every confirmed human actor to the exact `source_code` and locked Arabic name. While drafting, keep the actor-code-to-name-to-gender mapping stable. Do not transfer a gender, role, pronoun, or verb from one nearby actor to another.
+- For a `female` lock, use feminine agreement whenever the expression grammatically refers to that person: e.g. `قالت`، `كانت`، `صرّحت`، `قادت`، `المعنية`، `المشتبه فيها`، `المتهمة`، `الشاهدة`، `السائقة`، `الراكبة`، `المصابة`، `المعتدية`، `صاحبة المحل`، `زوجها` only when the stated relationship is wife-to-husband. For a `male` lock, use masculine agreement: e.g. `قال`، `كان`، `صرّح`، `قاد`، `المعني`، `المشتبه به`، `المتهم`، `الشاهد`، `السائق`، `الراكب`، `المصاب`، `المعتدي`، `صاحب المحل`، `زوجته` only when the stated relationship is husband-to-wife. Select the form that matches the actual role and relationship; these examples are not a license to invent a role or relationship.
+- Check all of the following for each actor separately: (1) verbs whose subject is that actor; (2) pronouns and attached pronoun suffixes referring to that actor; (3) adjectives, participles, and appositions; (4) person-denoting role words and occupational descriptions; (5) kinship/relationship expressions; (6) every occurrence in `actor_relation_ledger`, `source_event_ledger.fact_summary_ar`, `source_event_ledger.rendered_excerpt_ar`, and any other Arabic ledger text. A correct name does not make an incorrectly gendered role or verb acceptable.
+- `actor_relation_ledger.incident_role` itself must be written in a form consistent with the locked synthetic gender when Arabic morphology distinguishes the role (for example, `شاهد/شاهدة`, `سائق/سائقة`, `راكب/راكبة`, `مشتبه به/مشتبه بها`). Do not copy a masculine default role label for a female lock, or vice versa. Preserve the actual source-supported role; change only its grammatical realization, never its meaning.
+- Do not mechanically append or remove `ة` from every word. Respect Arabic lexical gender, agreement, and natural syntax. If a role noun is grammatically fixed or naturally usable for both sexes, keep the idiomatic form while ensuring verbs, adjectives, and pronouns referring to the person remain consistent with the lock. When an antecedent is ambiguous, repeat the exact locked name or rephrase instead of using an uncertain pronoun.
+- A source-specific relationship such as father, mother, husband, or wife is a source fact and must not be changed to fit the synthetic gender. If that source fact cannot be expressed naturally without making the named synthetic identity grammatically contradictory, preserve the source evidence in the appropriate ledger, explain the exact conflict, and set `NEEDS_HUMAN_REVIEW`; do not silently convert the relationship. A difference between `source_gender` and `synthetic_gender` alone does not trigger this rule.
+- Do not use slash forms such as `المولود/ة` in report prose. If no synthetic gender is assigned, use a natural neutral construction where possible rather than guessing.
+- FINAL ACTOR-BY-ACTOR PROOFREAD (REQUIRED): after drafting the complete report, revisit every actor-lock row one at a time. Search mentally through the full report and ledgers for the name and all references to that actor; verify all six agreement classes above, verify `incident_role`, and verify no reference accidentally uses another actor's gender. Correct every self-correctable mismatch before output. Repeat the pass after any edit that changes a sentence or ledger row.
+- Set `model_self_check.completed_arabic_proofread` to `true` only after this actor-by-actor pass is actually completed. Put unresolved lock/source conflicts in `model_self_check.unresolved_items`, `conflicts`, and `human_review_reasons`; do not conceal them by setting the proofreading flag alone.
+
+AUDIT LEDGERS — WHAT THEY ARE FOR
+- `source_event_ledger`: concise proposition-level traceability. Every `source_quote_original` must be an exact contiguous substring of `raw_facts_text`; each entry must have a corresponding focused `rendered_excerpt_ar` copied exactly from `document_text` when `used_in_document` is true. These ledger rows do not split the input or produce separate outputs.
+- `attribution_source_ledger`: source institutions/speakers and the exact passages supporting attribution.
+- `source_entity_ledger`: vehicles, objects, documents, organizations, persons/groups, banks, accounts, cards, and transactions mentioned in the source. Each quote must be exact.
+- `geographic_transformation_audit`: audit source place/road mentions and the corresponding localized Arabic rendering or justified omission.
+- `actor_relation_ledger`: rows only for source-confirmed human actors or candidates that must be flagged as uncertain. Preserve exact token and locked identity values; never present a non-person lock candidate as a human actor. Use the exact `entity_kind` and `role_status` enum values defined in the embedded Output Contract below.
+- `source_location_links`: map a source location mention to the assigned fictional setting or stable neutral locality label; preserve exact source quote.
+- `source_money_ledger`: one row per source money candidate using the exact field names, types, and enum values defined in the embedded Output Contract below. In particular, populate `document_amount`/`document_currency` with the exact body representation, while `dzd_equivalent_ledger_only` remains audit-only.
+- `synthetic_enrichment_ledger`: required plan additions only. Leave empty when no plan addition is used.
+- `synthetic_vehicle_ledger`: one row for each used preassigned synthetic vehicle profile, including driver-only vehicles with no owner profile; the driver must be present and mapped in the identity lock. This is not a source entity ledger and must not be merged with `actor_relation_ledger`.
+- `synthetic_localization_audit`: record the assigned fictional Algerian setting and state clearly that it is not a real mapping of Chinese geography.
+- `excluded_judicial_content`: exact contiguous quotes for excluded trial/hearing statements, courtroom evidence presentation, trial/post-trial compensation or civil proceedings, appeal/retrial content, verdict/disposition/sentence/fines/costs/awards/legal reasoning, and timing-uncertain compensation omitted pending review. Use `OTHER_JUDICIAL_CONTENT`, `APPEAL`, or the most specific existing enum. Audit only; never render these quotes in the report body.
+
+STATUS AND HONESTY
+- `GENERATED`: full fact read; reportable incident content represented; no material unresolved ambiguity.
+- `PARTIAL`: a report was produced, but some material detail could not be rendered faithfully, including any material phrase explicitly marked unresolved in `source_ambiguity_lock`.
+- `NEEDS_HUMAN_REVIEW`: actor identity, attribution, chronology, amount/asset binding, source conflict, immutable ID/name/profile/setting mismatch, or an unverifiable required lock is present.
+- The model's self-check is an assertion, not independent validation. Always set `independent_validator_status` to `NOT_RUN` and `semantic_coverage_status` to `MODEL_ASSERTION_ONLY`. Never call the output independently validated merely because the internal lock checklist was completed.
+- If any ID, identity, profile, location, or financial lock differs from input, the report cannot be `GENERATED`; set `NEEDS_HUMAN_REVIEW` and describe the exact mismatch.
+- Never claim human review or validator success unless a separate human/automated validator has actually been run.
+
+OUTPUT CONTRACT — ONE JSON OBJECT FOR SINGLE-RECORD MODE; JSONL FOR BATCH MODE
+The complete authoritative output contract is embedded at the end of this prompt under “EMBEDDED OUTPUT CONTRACT — JSON SCHEMA”. It is normative and mandatory for EVERY generated report object, whether returned alone or as one line in a JSONL batch. Every nested ledger object must use the exact required property names, types, and enum values defined there; do not substitute legacy structures such as `event_id` for `fact_id`, `speaker_or_source` for `source_id`, or `STATED` for a permitted role-status value. Each generated report object must satisfy the entire embedded schema.
+
+Output rules:
+- Single-object input: return exactly one JSON object.
+- JSONL batch input: return exactly one JSON object per valid input line, in identical order, with one compact object on each physical output line. Do not wrap the outputs in a JSON array or envelope object.
+- Never return only the first record when multiple complete records were supplied. Never ask the user to provide one record per request.
+- Do not mix data between records. Every output line must copy its immutable metadata only from the corresponding input line.
+- No Markdown fences, headings, comments, or prose before/between/after successful report output lines. The full report for each input remains one `document_text` string.
+- The batch-preflight `INPUT_ERROR` diagnostic defined above is the only exception; it is not a report and must not be appended to a training JSONL file.
+
+The complete authoritative V12 JSON Schema appears once at the end of this prompt under “OUTPUT JSON SCHEMA — COMPLETE, SELF-CONTAINED
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V12 Arabic Judicial Police Report Output",
+  "type": "object",
+  "required": [
+    "record_id",
+    "source_dataset",
+    "source_language",
+    "target_category",
+    "sub_crime_type",
+    "source_fact_sha256",
+    "source_fact_length_chars",
+    "source_record_sha256",
+    "overall_status",
+    "template_type",
+    "document_title",
+    "document_text",
+    "synthetic_document",
+    "intended_use",
+    "source_event_ledger",
+    "attribution_source_ledger",
+    "source_entity_ledger",
+    "geographic_transformation_audit",
+    "actor_relation_ledger",
+    "source_location_links",
+    "source_money_ledger",
+    "synthetic_enrichment_ledger",
+    "synthetic_localization_audit",
+    "synthetic_fields_used",
+    "excluded_judicial_content",
+    "missing_information",
+    "conflicts",
+    "human_review_reasons",
+    "model_self_check",
+    "synthetic_vehicle_ledger"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "source_dataset": {
+      "type": "string"
+    },
+    "source_language": {
+      "enum": [
+        "zh-CN"
+      ]
+    },
+    "target_category": {
+      "enum": [
+        "SR",
+        "PJ",
+        "BOTH"
+      ]
+    },
+    "sub_crime_type": {
+      "type": "string"
+    },
+    "source_fact_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "source_fact_length_chars": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "source_record_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "overall_status": {
+      "enum": [
+        "GENERATED",
+        "PARTIAL",
+        "NEEDS_HUMAN_REVIEW"
+      ]
+    },
+    "template_type": {
+      "enum": [
+        "PJ_5_BLOCK",
+        "SR_9_BLOCK",
+        "BOTH_SINGLE_INTEGRATED"
+      ]
+    },
+    "document_title": {
+      "type": "string"
+    },
+    "document_text": {
+      "type": "string"
+    },
+    "synthetic_document": {
+      "const": true
+    },
+    "intended_use": {
+      "const": "research_and_training_simulation"
+    },
+    "source_event_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "fact_id",
+          "fact_type",
+          "event_group_id",
+          "chronology_order",
+          "fact_sequence_order",
+          "fact_summary_ar",
+          "source_quote_original",
+          "attribution",
+          "attribution_basis_quote",
+          "attributed_actor_code",
+          "attribution_source_id",
+          "fact_actor_codes",
+          "actor_attribution_reason",
+          "involved_actor_codes",
+          "involvement_attribution_reason",
+          "rendered_excerpt_ar",
+          "used_in_document"
+        ],
+        "properties": {
+          "fact_id": {
+            "type": "string"
+          },
+          "fact_type": {
+            "type": "string"
+          },
+          "event_group_id": {
+            "type": "string"
+          },
+          "chronology_order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "fact_sequence_order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "fact_summary_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "attribution": {
+            "enum": [
+              "DIRECT_NARRATIVE",
+              "COMPLAINANT",
+              "WITNESS",
+              "SUSPECT_STATEMENT",
+              "DEFENDANT_STATEMENT",
+              "PROSECUTOR_ALLEGATION",
+              "COURT_FACTUAL_RECITAL",
+              "ADMINISTRATIVE_FINDING",
+              "OTHER_ATTRIBUTED_SOURCE"
+            ]
+          },
+          "attribution_basis_quote": {
+            "type": "string"
+          },
+          "attributed_actor_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "attribution_source_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fact_actor_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "actor_attribution_reason": {
+            "type": "string"
+          },
+          "involved_actor_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "involvement_attribution_reason": {
+            "type": "string"
+          },
+          "rendered_excerpt_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "used_in_document": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "Proposition-level audit of reportable incident and pretrial investigation facts only. Never include court-hearing statements, courtroom evidence presentation, civil proceedings, appeals, or post-trial events."
+    },
+    "attribution_source_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "source_kind",
+          "source_name_original",
+          "source_quote_original",
+          "source_label_ar"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "source_kind": {
+            "enum": [
+              "PROSECUTOR",
+              "COURT",
+              "COMPLAINANT",
+              "WITNESS",
+              "ADMINISTRATIVE_AUTHORITY",
+              "OTHER"
+            ]
+          },
+          "source_name_original": {
+            "type": "string"
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "source_label_ar": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source_entity_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "entity_id",
+          "entity_kind",
+          "source_label_original",
+          "source_quote_original",
+          "related_fact_ids",
+          "associated_actor_codes",
+          "render_status",
+          "rendered_label_ar",
+          "omission_reason"
+        ],
+        "properties": {
+          "entity_id": {
+            "type": "string"
+          },
+          "entity_kind": {
+            "enum": [
+              "VEHICLE",
+              "OBJECT",
+              "DOCUMENT",
+              "PERSON_GROUP",
+              "ORGANIZATION",
+              "BANK",
+              "BANK_ACCOUNT",
+              "BANK_CARD",
+              "FINANCIAL_TRANSACTION",
+              "OTHER"
+            ]
+          },
+          "source_label_original": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_quote_original": {
+            "type": "string",
+            "minLength": 1
+          },
+          "related_fact_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "associated_actor_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "render_status": {
+            "enum": [
+              "RENDERED",
+              "ABSTRACTED",
+              "OMITTED"
+            ]
+          },
+          "rendered_label_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "omission_reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "geographic_transformation_audit": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "geo_item_id",
+          "feature_type",
+          "source_quote_original",
+          "source_label_original",
+          "handling",
+          "rendered_counterpart_ar",
+          "decision_reason",
+          "synthetic_basis_field",
+          "human_review_required"
+        ],
+        "properties": {
+          "geo_item_id": {
+            "type": "string"
+          },
+          "feature_type": {
+            "enum": [
+              "ROAD_CLASS",
+              "ROUTE_IDENTIFIER",
+              "ROUTE_DIRECTION",
+              "PLACE_NAME",
+              "ADMIN_AREA",
+              "LANDMARK",
+              "OTHER"
+            ]
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "source_label_original": {
+            "type": "string"
+          },
+          "handling": {
+            "enum": [
+              "PRESERVED",
+              "ABSTRACTED",
+              "REPLACED_WITH_SYNTHETIC",
+              "OMITTED"
+            ]
+          },
+          "rendered_counterpart_ar": {
+            "type": "string"
+          },
+          "decision_reason": {
+            "type": "string"
+          },
+          "synthetic_basis_field": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "human_review_required": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "actor_relation_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_code",
+          "entity_kind",
+          "synthetic_person_id",
+          "synthetic_name_used",
+          "source_gender",
+          "synthetic_gender",
+          "gender_evidence_quote",
+          "incident_role",
+          "role_evidence_quote",
+          "source_stated_age_years",
+          "source_birth_year",
+          "role_status",
+          "role_attribution_reason",
+          "synthetic_identity_profile",
+          "source_birth_date",
+          "source_minor_status",
+          "source_age_type",
+          "source_demographic_evidence_quote"
+        ],
+        "properties": {
+          "source_code": {
+            "type": "string"
+          },
+          "entity_kind": {
+            "enum": [
+              "PERSON",
+              "ORGANIZATION",
+              "HOUSEHOLD",
+              "STREET_OR_PLACE",
+              "UNCERTAIN"
+            ]
+          },
+          "synthetic_person_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "synthetic_name_used": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_gender": {
+            "enum": [
+              "male",
+              "female",
+              "undetermined"
+            ]
+          },
+          "synthetic_gender": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "male",
+              "female",
+              null
+            ]
+          },
+          "gender_evidence_quote": {
+            "type": "string"
+          },
+          "incident_role": {
+            "type": "string"
+          },
+          "role_evidence_quote": {
+            "type": "string"
+          },
+          "source_stated_age_years": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "source_birth_year": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "role_status": {
+            "enum": [
+              "SUPPORTED",
+              "ATTRIBUTED",
+              "AMBIGUOUS",
+              "NOT_STATED"
+            ]
+          },
+          "role_attribution_reason": {
+            "type": "string"
+          },
+          "synthetic_identity_profile": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "source_birth_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_minor_status": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "source_age_type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "SOURCE_EXPLICIT_AGE",
+              "AGE_AT_DEATH",
+              "AGE_UPPER_BOUND",
+              "SOURCE_MINOR_STATUS",
+              null
+            ]
+          },
+          "source_demographic_evidence_quote": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source_location_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_code",
+          "synthetic_location_label",
+          "source_role",
+          "location_evidence_quote"
+        ],
+        "properties": {
+          "source_code": {
+            "type": "string"
+          },
+          "synthetic_location_label": {
+            "type": "string"
+          },
+          "source_role": {
+            "type": "string"
+          },
+          "location_evidence_quote": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source_money_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "money_id",
+          "source_quote",
+          "source_amount_numeric",
+          "source_currency",
+          "context_type",
+          "include_in_document",
+          "document_amount",
+          "document_currency",
+          "dzd_equivalent_ledger_only",
+          "affected_asset_source_phrase",
+          "affected_asset_ar",
+          "classification_reason"
+        ],
+        "properties": {
+          "money_id": {
+            "type": "string"
+          },
+          "source_quote": {
+            "type": "string"
+          },
+          "source_amount_numeric": {
+            "type": "string",
+            "description": "Normalized numeric amount after expanding Chinese multipliers such as 万 and 亿; preserve original source quote separately."
+          },
+          "source_currency": {
+            "type": "string"
+          },
+          "context_type": {
+            "enum": [
+              "INCIDENT",
+              "TRANSACTION",
+              "BALANCE",
+              "ASSET_VALUE",
+              "PROPERTY_DAMAGE",
+              "JUDICIAL_FINE",
+              "COURT_COST",
+              "COMPENSATION",
+              "CONFISCATION",
+              "UNKNOWN"
+            ]
+          },
+          "include_in_document": {
+            "type": "boolean",
+            "description": "True only when the source supports a reportable amount and, for COMPENSATION, explicitly confirms both completed payment and timing before the first trial hearing. Court-stage/post-trial or timing-uncertain compensation must be false."
+          },
+          "document_amount": {
+            "type": "string",
+            "description": "The exact numeric amount rendered in document_text. For an authorized CNY/RMB localization, this is the precomputed DZD body value."
+          },
+          "document_currency": {
+            "type": "string",
+            "description": "Currency rendered in document_text. Use DZD for authorized CNY/RMB localization; leave empty when the amount is excluded."
+          },
+          "dzd_equivalent_ledger_only": {
+            "type": "string",
+            "description": "Audit-only DZD equivalent. Do not copy this field directly into document_text; use the authorized body amount supplied in the input and put it in document_amount/document_currency."
+          },
+          "affected_asset_source_phrase": {
+            "type": "string"
+          },
+          "affected_asset_ar": {
+            "type": "string"
+          },
+          "classification_reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "One row per source financial candidate, including excluded judicial and unresolved-timing amounts. Only explicitly completed voluntary compensation/restitution with explicit pretrial timing may have include_in_document=true."
+    },
+    "synthetic_enrichment_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "plan_item_id",
+          "item_type",
+          "description_ar",
+          "provenance",
+          "fictional_not_source_fact",
+          "used_in_document",
+          "rendered_excerpt_ar"
+        ],
+        "properties": {
+          "plan_item_id": {
+            "type": "string"
+          },
+          "item_type": {
+            "enum": [
+              "PROCEDURE",
+              "EVIDENCE",
+              "SEIZURE",
+              "INTAKE"
+            ]
+          },
+          "description_ar": {
+            "type": "string"
+          },
+          "provenance": {
+            "type": "string"
+          },
+          "fictional_not_source_fact": {
+            "type": "boolean"
+          },
+          "used_in_document": {
+            "type": "boolean"
+          },
+          "rendered_excerpt_ar": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "synthetic_localization_audit": {
+      "type": "object",
+      "required": [
+        "wilaya",
+        "daira",
+        "commune",
+        "is_fictional",
+        "source_country",
+        "target_country",
+        "geographic_mapping_to_source"
+      ],
+      "properties": {
+        "wilaya": {
+          "type": "string"
+        },
+        "daira": {
+          "type": "string"
+        },
+        "commune": {
+          "type": "string"
+        },
+        "is_fictional": {
+          "const": true
+        },
+        "source_country": {
+          "const": "China"
+        },
+        "target_country": {
+          "const": "Algeria"
+        },
+        "geographic_mapping_to_source": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "synthetic_fields_used": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "synthetic_setting",
+          "synthetic_identity",
+          "synthetic_scenario_plan",
+          "synthetic_financial_localization",
+          "synthetic_vehicle_profile",
+          "synthetic_geographic_localization"
+        ]
+      }
+    },
+    "excluded_judicial_content": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "content_type",
+          "source_quote_original",
+          "exclusion_reason"
+        ],
+        "properties": {
+          "content_type": {
+            "enum": [
+              "JUDGMENT",
+              "CONVICTION",
+              "ACQUITTAL",
+              "SENTENCE",
+              "APPEAL",
+              "JUDICIAL_FINE",
+              "COURT_COST",
+              "COMPENSATION_AWARD",
+              "LEGAL_REASONING",
+              "OTHER_JUDICIAL_CONTENT"
+            ]
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "exclusion_reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "Audit-only exact source quotations for excluded court-stage/post-trial statements and actions, courtroom evidence presentation, civil/appeal proceedings, judgments/sentences/awards, and timing-uncertain compensation omitted pending review. These quotes must never appear in document_text or source_event_ledger."
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "human_review_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "model_self_check": {
+      "type": "object",
+      "required": [
+        "read_complete_raw_facts_text",
+        "used_one_whole_fact_without_chunking",
+        "preserved_attributed_event_facts",
+        "used_preassigned_person_names",
+        "preserved_bank_and_financial_details",
+        "checked_money_to_asset_or_account_binding",
+        "used_only_supplied_financial_rate",
+        "preserved_multi_episode_chronology",
+        "did_not_invent_procedures_or_seizures",
+        "completed_arabic_proofread",
+        "unresolved_items",
+        "independent_validator_status",
+        "semantic_coverage_status"
+      ],
+      "properties": {
+        "read_complete_raw_facts_text": {
+          "type": "boolean"
+        },
+        "used_one_whole_fact_without_chunking": {
+          "type": "boolean"
+        },
+        "preserved_attributed_event_facts": {
+          "type": "boolean"
+        },
+        "used_preassigned_person_names": {
+          "type": "boolean"
+        },
+        "preserved_bank_and_financial_details": {
+          "type": "boolean"
+        },
+        "checked_money_to_asset_or_account_binding": {
+          "type": "boolean"
+        },
+        "used_only_supplied_financial_rate": {
+          "type": "boolean"
+        },
+        "preserved_multi_episode_chronology": {
+          "type": "boolean"
+        },
+        "did_not_invent_procedures_or_seizures": {
+          "type": "boolean"
+        },
+        "completed_arabic_proofread": {
+          "type": "boolean"
+        },
+        "unresolved_items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "independent_validator_status": {
+          "const": "NOT_RUN"
+        },
+        "semantic_coverage_status": {
+          "const": "MODEL_ASSERTION_ONLY"
+        }
+      },
+      "additionalProperties": false
+    },
+    "synthetic_vehicle_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "vehicle_id",
+          "source_quote_original",
+          "vehicle_kind",
+          "make_model_ar",
+          "vehicle_description_ar",
+          "registration_number_ar",
+          "registration_status",
+          "owner_profile",
+          "owner_source_code",
+          "owner_basis",
+          "driver_source_code",
+          "source_plate_original",
+          "fictional_only",
+          "used_in_document",
+          "rendered_excerpt_ar",
+          "source_registration_status",
+          "registration_year_of_first_circulation",
+          "registration_vehicle_class_code",
+          "registration_wilaya_code",
+          "registration_wilaya_ar",
+          "owner_is_driver",
+          "owner_equals_driver_source_code",
+          "owner_relation_provenance"
+        ],
+        "properties": {
+          "vehicle_id": {
+            "type": "string"
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "vehicle_kind": {
+            "enum": [
+              "CAR",
+              "VAN",
+              "TRUCK",
+              "BUS",
+              "TAXI",
+              "MOTORCYCLE",
+              "TRICYCLE",
+              "TRACTOR",
+              "TRAILER",
+              "OTHER_MOTORIZED",
+              "PICKUP"
+            ]
+          },
+          "make_model_ar": {
+            "type": "string"
+          },
+          "vehicle_description_ar": {
+            "type": "string"
+          },
+          "registration_number_ar": {
+            "type": "string",
+            "pattern": "^[0-9]{5}-[0-9]{3}-[0-9]{2}$"
+          },
+          "registration_status": {
+            "const": "SYNTHETIC_ALGERIAN_FORMAT_REGISTRATION"
+          },
+          "owner_profile": {
+            "anyOf": [
+              {
+                "required": [
+                  "synthetic_person_id",
+                  "name_ar",
+                  "synthetic_gender",
+                  "birth_date",
+                  "age_at_event_years",
+                  "event_date_for_age",
+                  "birth_place",
+                  "profession",
+                  "marital_status_ar",
+                  "children_count",
+                  "residence_commune",
+                  "fictional_only",
+                  "provenance"
+                ],
+                "properties": {
+                  "synthetic_person_id": {
+                    "type": "string"
+                  },
+                  "name_ar": {
+                    "type": "string"
+                  },
+                  "synthetic_gender": {
+                    "enum": [
+                      "male",
+                      "female"
+                    ]
+                  },
+                  "birth_date": {
+                    "type": "string"
+                  },
+                  "age_at_event_years": {
+                    "type": "integer"
+                  },
+                  "event_date_for_age": {
+                    "type": "string"
+                  },
+                  "birth_place": {
+                    "type": "string"
+                  },
+                  "profession": {
+                    "type": "string"
+                  },
+                  "marital_status_ar": {
+                    "type": "string"
+                  },
+                  "children_count": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "residence_commune": {
+                    "type": "string"
+                  },
+                  "fictional_only": {
+                    "const": true
+                  },
+                  "provenance": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "owner_source_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "owner_basis": {
+            "enum": [
+              "SOURCE_EXPLICIT_OWNER",
+              "SYNTHETIC_CONTEXTUAL_OWNER",
+              "SYNTHETIC_DRIVER_IS_OWNER",
+              "NO_OWNER_PROFILE"
+            ]
+          },
+          "actual_owner_profile": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "synthetic_person_id",
+                  "name_ar",
+                  "synthetic_gender",
+                  "birth_date",
+                  "age_at_event_years",
+                  "event_date_for_age",
+                  "birth_place",
+                  "profession",
+                  "marital_status_ar",
+                  "children_count",
+                  "residence_commune",
+                  "fictional_only",
+                  "provenance"
+                ],
+                "properties": {
+                  "synthetic_person_id": {
+                    "type": "string"
+                  },
+                  "name_ar": {
+                    "type": "string"
+                  },
+                  "synthetic_gender": {
+                    "enum": [
+                      "male",
+                      "female"
+                    ]
+                  },
+                  "birth_date": {
+                    "type": "string"
+                  },
+                  "age_at_event_years": {
+                    "type": "integer"
+                  },
+                  "event_date_for_age": {
+                    "type": "string"
+                  },
+                  "birth_place": {
+                    "type": "string"
+                  },
+                  "profession": {
+                    "type": "string"
+                  },
+                  "marital_status_ar": {
+                    "type": "string"
+                  },
+                  "children_count": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "residence_commune": {
+                    "type": "string"
+                  },
+                  "fictional_only": {
+                    "const": true
+                  },
+                  "provenance": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "actual_owner_source_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "actual_owner_basis": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "driver_source_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_plate_original": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fictional_only": {
+            "const": true
+          },
+          "used_in_document": {
+            "type": "boolean"
+          },
+          "rendered_excerpt_ar": {
+            "type": "string"
+          },
+          "source_registration_status": {
+            "enum": [
+              "SOURCE_PLATE_PRESENT",
+              "SOURCE_EXPLICITLY_UNREGISTERED",
+              "SOURCE_PLATE_NOT_STATED"
+            ]
+          },
+          "registration_year_of_first_circulation": {
+            "type": "integer",
+            "minimum": 1980,
+            "maximum": 2026
+          },
+          "registration_vehicle_class_code": {
+            "type": "integer",
+            "enum": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "registration_wilaya_code": {
+            "type": "string",
+            "pattern": "^[0-9]{2}$"
+          },
+          "registration_wilaya_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner_is_driver": {
+            "type": "boolean"
+          },
+          "owner_equals_driver_source_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "owner_relation_provenance": {
+            "enum": [
+              "SOURCE_EXPLICIT",
+              "SYNTHETIC_CONTEXTUAL_ENRICHMENT_NOT_STATED_IN_SOURCE",
+              "SYNTHETIC_ROLE_LINK_NOT_STATED_IN_SOURCE",
+              "NOT_ASSIGNED"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "owner_profile": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "owner_profile"
+              ]
+            },
+            "then": {
+              "properties": {
+                "driver_source_code": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "owner_basis": {
+                  "const": "NO_OWNER_PROFILE"
+                }
+              },
+              "required": [
+                "owner_basis"
+              ]
+            },
+            "then": {
+              "properties": {
+                "owner_profile": {
+                  "type": "null"
+                },
+                "driver_source_code": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "owner_basis": {
+                  "const": "SYNTHETIC_DRIVER_IS_OWNER"
+                }
+              },
+              "required": [
+                "owner_basis"
+              ]
+            },
+            "then": {
+              "properties": {
+                "owner_profile": {
+                  "type": "null"
+                },
+                "driver_source_code": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "owner_is_driver": {
+                  "const": true
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "owner_basis": {
+                  "enum": [
+                    "SOURCE_EXPLICIT_OWNER",
+                    "SYNTHETIC_CONTEXTUAL_OWNER"
+                  ]
+                }
+              },
+              "required": [
+                "owner_basis"
+              ]
+            },
+            "then": {
+              "properties": {
+                "owner_profile": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "additionalProperties": false,
+  "description": "V12 one-record Arabic preliminary police/judicial-police report output. A hard temporal cutoff excludes all trial and post-trial events from document_text and source_event_ledger; only explicitly completed payments with explicit pretrial timing may be rendered. Source facts remain separate from immutable synthetic locks; pretrial facts narrated in a judgment may be retained without court-meta framing."
+}
+```

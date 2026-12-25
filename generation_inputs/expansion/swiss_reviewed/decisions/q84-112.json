@@ -1,0 +1,408 @@
+{
+ "250": {
+  "id": "SR_CH_70aa8e162a26defe",
+  "p": "A f injured_cyclist;X m van_driver",
+  "note": "Cyclist started crossing after waiting, van from right. Severe brain trauma and later permanent disability. C and D liability contested.",
+  "spans": [
+   [
+    16,
+    565
+   ]
+  ]
+ },
+ "265": {
+  "id": "SR_CH_79021f693d5095b8",
+  "p": "M m39 injured_driver;other u following_driver",
+  "note": "Stationary before pedestrian crossing. Strong neck pain, ambulance transport, cervical sprain. C benefits.",
+  "spans": [
+   [
+    244,
+    600
+   ]
+  ],
+  "profile": {
+   "265.M": {
+    "birth_year": 1959
+   }
+  }
+ },
+ "288": {
+  "id": "SR_CH_8716a5307fcc49bf",
+  "p": "X m overtaking_driver;Y m oncoming_driver;operator u combine_operator",
+  "note": "Y hit combine, X braked back behind it. Restricted visibility allegation disputed in C.",
+  "spans": [
+   [
+    16,
+    551
+   ]
+  ]
+ },
+ "292": {
+  "id": "SR_CH_895c31dcfbb430ca",
+  "p": "A m injured_driver;rear u following_driver",
+  "note": "A hit stationary car before rear impact. Restore cervical whiplash. C pension.",
+  "spans": [
+   [
+    170,
+    441
+   ]
+  ],
+  "profile": {
+   "292.A": {
+    "profession": "نادل وعامل حانة بدوام جزئي"
+   }
+  }
+ },
+ "313": {
+  "id": "SR_CH_8fd6838ba8c0a2a3",
+  "p": "X f driver;A u other_driver;first v pedestrian;second v pedestrian",
+  "note": "Two pedestrians already on crossing, no explicit impact with them. B indicates serious injury without identifying victim or number. C liability contested. Hold until casualty details known.",
+  "spans": [
+   [
+    16,
+    522
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true
+ },
+ "321": {
+  "id": "SR_CH_9687e64f33569b79",
+  "p": "X m driver;A f injured_motorcyclist",
+  "note": "Restore alleged excessive speed and left lane encroachment on blind bend. Multiple leg fractures including open. B contests evidence. No C.",
+  "spans": [
+   [
+    68,
+    452
+   ],
+   [
+    808,
+    895
+   ]
+  ]
+ },
+ "332": {
+  "id": "SR_CH_9e9bbbca21119e93",
+  "p": "A m car_driver;B u truck_driver",
+  "note": "Truck about 85 km/h. Car second to third to second lane then slowed for first lane, minor rear impact despite truck braking. C contests.",
+  "spans": [
+   [
+    16,
+    1030
+   ]
+  ]
+ },
+ "336": {
+  "id": "SR_CH_a0da95185a3b71e9",
+  "p": "X m taxi_driver;police m police_vehicle_driver",
+  "note": "Red for several seconds. Police car stopped and avoided impact at about 03:30. C disputes seriousness.",
+  "spans": [
+   [
+    16,
+    357
+   ]
+  ],
+  "cat": null,
+  "kind": "red_light_near_miss",
+  "accident": false,
+  "profile": {
+   "336.X": {
+    "profession": "سائق سيارة أجرة"
+   }
+  }
+ },
+ "363": {
+  "id": "SR_CH_b3793501b2727f8a",
+  "p": "S m turning_driver;R u priority_driver;H m police_officer;expert u expert",
+  "note": "Reported 90 in 60 zone, visible at least 80 m. Conflicting views on avoidability. C procedural.",
+  "spans": [
+   [
+    246,
+    435
+   ],
+   [
+    468,
+    561
+   ],
+   [
+    623,
+    711
+   ],
+   [
+    1048,
+    1220
+   ]
+  ]
+ },
+ "405": {
+  "id": "SR_CH_ccb7ab2b6a5057af",
+  "p": "C m driver;wife f passenger;F m deceased_cyclist",
+  "note": "Cyclist from left dragged, run over by right front and rear wheels, died at scene. C applicants are not occupants.",
+  "spans": [
+   [
+    16,
+    521
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "405.C": 48,
+   "405.wife": 45
+  },
+  "profile": {
+   "405.C": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "417": {
+  "id": "SR_CH_d195a134a6c93de0",
+  "p": "A m driver_with_scissors;other m injured_driver;passenger m injured_passenger",
+  "note": "Motorway manoeuvres led to roadside fight. Two cut injuries, all three provisionally arrested. C detention only. No collision.",
+  "spans": [
+   [
+    10,
+    482
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "motorway_dispute_assault",
+  "accident": false
+ },
+ "432": {
+  "id": "SR_CH_dd232a202bc02b86",
+  "p": "A m motorcyclist;B v motorcycle_passenger;car u oncoming_driver",
+  "note": "Both fell before sliding bike struck right front of descending car. Injuries unstated. C licence.",
+  "spans": [
+   [
+    16,
+    442
+   ]
+  ]
+ },
+ "526": {
+  "id": "PJ_CH_11688f19e3456607",
+  "p": "X m alleged_seller;A u buyer_spouse;B f buyer_spouse;C u buyer;D u buyer;E u buyer",
+  "note": "Restore at least 300 g to couple combined. Preserve other ranges. C confirms sexual coercion allegation rejected, never assert it as fact. D contests sales.",
+  "spans": [
+   [
+    16,
+    520
+   ]
+  ],
+  "cat": null,
+  "kind": "alleged_heroin_sales"
+ },
+ "556": {
+  "id": "PJ_CH_1ef7c74f254a3a2c",
+  "p": "X m second_shooter;Y m brother_first_shooter;Z m injured_person",
+  "note": "Y fired first near left eye (source typo), X then right cheek with same air pistol. Intended marijuana purchase only. C remand.",
+  "spans": [
+   [
+    511,
+    1092
+   ]
+  ],
+  "cat": null,
+  "kind": "air_pistol_assault"
+ },
+ "585": {
+  "id": "PJ_CH_3318328d0c82faca",
+  "p": "C m supplier_husband;A f alleged_delivery_participant;D m recipient_coworker",
+  "note": "Approx 180 g overall, roughly 15 deliveries including at least two by A. 0.7 g found separately. B is location. C disputes A involvement.",
+  "spans": [
+   [
+    594,
+    1255
+   ]
+  ],
+  "cat": null,
+  "kind": "cocaine_distribution",
+  "ages": {
+   "585.C": 35,
+   "585.A": 34
+  },
+  "profile": {
+   "585.C": {
+    "marital_status_ar": "متزوج"
+   },
+   "585.A": {
+    "marital_status_ar": "متزوجة",
+    "profession": "عاملة بمطعم"
+   },
+   "585.D": {
+    "profession": "عامل بمطعم"
+   }
+  }
+ },
+ "589": {
+  "id": "PJ_CH_35fdae32ed17e0b0",
+  "p": "X m alleged_assailant;A m injured_person",
+  "note": "Explicitly disputed punch at cemetery. Include upper jaw, nose, lip and dental injuries. C contest.",
+  "spans": [
+   [
+    16,
+    518
+   ]
+  ]
+ },
+ "594": {
+  "id": "PJ_CH_387aacac092f9926",
+  "p": "X m suspect;A f victim",
+  "note": "Home threats then confinement in boot, forest assault. A feigned death. Car only used for transport. C contests.",
+  "spans": [
+   [
+    625,
+    1156
+   ]
+  ],
+  "cat": null,
+  "kind": "abduction_and_assault"
+ },
+ "600": {
+  "id": "PJ_CH_3eacc76176884899",
+  "p": "X m suspect;partner f injured_partner",
+  "note": "July 19 multiple swellings. August 1 two punches, splenic injury and left rib fractures. Earlier partner unrelated. C sentence.",
+  "spans": [
+   [
+    416,
+    753
+   ]
+  ],
+  "cat": null,
+  "kind": "domestic_assault"
+ },
+ "623": {
+  "id": "PJ_CH_47cdf7b9e720f491",
+  "p": "X f complainant;Y m alleged_assailant;A m off_duty_officer",
+  "note": "Complaint Feb 2015 for Nov 2014. Y claims defensive restraint. Injuries uncertified. A arrived after grasp. C asks to hear A, no completed interview inferred.",
+  "spans": [
+   [
+    11,
+    720
+   ]
+  ]
+ },
+ "626": {
+  "id": "PJ_CH_49db137fdf97393e",
+  "p": "X m seller_and_user",
+  "note": "Separate pure heroin and cocaine ranges, cannabis and MDMA amounts. Repeated personal use sentence removed. C sanction.",
+  "spans": [
+   [
+    629,
+    944
+   ]
+  ]
+ },
+ "675": {
+  "id": "PJ_CH_6343a7b757dd0171",
+  "p": "X m suspect;Y m exchange_counterparty;third u pistol_supplier",
+  "note": "Four weapons, more than 600 g mixture, 75 g and 25 g exchanges. Do not resolve circular chronology. Search 507.74 g incl 197.74 g pure, 11 counterfeit notes and false licence. C disputes currency offence. No driving.",
+  "spans": [
+   [
+    16,
+    693
+   ]
+  ],
+  "cat": null,
+  "kind": "weapons_drugs_and_false_documents"
+ },
+ "714": {
+  "id": "PJ_CH_792e2995f55d9db9",
+  "p": "I m courier;first m commissioning_acquaintance;second m potential_buyer;friend m potential_supplier",
+  "note": "500 g transported by bicycle. 10 kg proposal declined, duplicate paragraph removed. Acquaintances may coincide. No road incident. C duplicated.",
+  "spans": [
+   [
+    29,
+    411
+   ]
+  ]
+ },
+ "737": {
+  "id": "PJ_CH_858bc89d735ee5ff",
+  "p": "X m suspect;first m first_accomplice;C u second_accomplice;employee1 f threatened_employee;employee2 f threatened_employee",
+  "note": "April no proceeds. June loaded but not cocked pistol, CHF 519910 fully recovered. No identity link between accomplices established. C appeal.",
+  "spans": [
+   [
+    11,
+    348
+   ]
+  ],
+  "cat": null,
+  "kind": "two_bank_robberies"
+ },
+ "755": {
+  "id": "PJ_CH_918e90846fee3a79",
+  "p": "X m suspect;A m injured_person",
+  "note": "Back near left kidney, 10 cm deep and 3 cm wide, no permanent harm. C contests intent.",
+  "spans": [
+   [
+    16,
+    333
+   ]
+  ]
+ },
+ "770": {
+  "id": "PJ_CH_982e5424912c1812",
+  "p": "A m alleged_possessor",
+  "note": "Alleged possession of three files. One alleged upload on April 1. Depicted violence is not a local shooting by A. Hold for sensitive content involving a minor. C disputes.",
+  "spans": [
+   [
+    16,
+    227
+   ],
+   [
+    314,
+    414
+   ]
+  ],
+  "cat": null,
+  "kind": "prohibited_media_possession",
+  "hold": true
+ },
+ "853": {
+  "id": "PJ_CH_bdb67ba31757e1a8",
+  "p": "X m company_owner",
+  "note": "Staged break-in at three compartments. CHF 128500 reported missing, CHF 170000 claimed, nothing paid or taken. C disputes attempted fraud.",
+  "spans": [
+   [
+    16,
+    460
+   ]
+  ],
+  "cat": null,
+  "kind": "staged_burglary",
+  "profile": {
+   "853.X": {
+    "profession": "صاحب شركة"
+   }
+  }
+ },
+ "886": {
+  "id": "PJ_CH_d49b1ea291fcdda6",
+  "p": "X m transferor;Y m driver",
+  "note": "Restore X handing Audi to Y. Stolen plates and vehicle, Y filled registration and drove abroad. X disputes personal involvement in theft in C.",
+  "spans": [
+   [
+    750,
+    1217
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "stolen_vehicle_registration_and_plates",
+  "accident": false
+ },
+ "929": {
+  "id": "PJ_CH_f03861bd09cc7007",
+  "p": "X m suspect;B m injured_brother;A f injured_resident",
+  "note": "Three phases. A initial symptoms then left eye haemorrhage, avoided knife. Brother sustained back wound 2–3 cm deep from 25 cm knife. C sentence.",
+  "spans": [
+   [
+    16,
+    851
+   ]
+  ]
+ }
+}

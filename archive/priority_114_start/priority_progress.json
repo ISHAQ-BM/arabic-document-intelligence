@@ -1,0 +1,924 @@
+{
+  "log": [
+    {
+      "id": "SR_000009",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000014",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000016",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000019",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000023",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000033",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000035",
+      "note": "Injury cue in statutory wording."
+    },
+    {
+      "id": "SR_000037",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000045",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000058",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000066",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000068",
+      "note": "Negative screen."
+    },
+    {
+      "id": "SR_000071",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000077",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000082",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000092",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000093",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000098",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000106",
+      "note": "Injury cue in statutory wording."
+    },
+    {
+      "id": "SR_000110",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000111",
+      "note": "Two fatalities. Earlier fall does not add another casualty."
+    },
+    {
+      "id": "SR_000113",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000117",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000126",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000154",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000155",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000163",
+      "note": "Earlier injury evidence superseded by death in hospital."
+    },
+    {
+      "id": "SR_000171",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000186",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000196",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000199",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000219",
+      "note": "Later tip concerning another person, not drug use by driver."
+    },
+    {
+      "id": "SR_000229",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "SR_000237",
+      "note": "Second rider travelling against traffic; first rider blood result. Reconsider category."
+    },
+    {
+      "id": "SR_000285",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "SR_000325",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "SR_000327",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "SR_000396",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "BOTH_000208",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000247",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000815",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000266",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000823",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000508",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000525",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000542",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000551",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000976",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000998",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000652",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000308",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000331",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000349",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000418",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000489",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000515",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000618",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000871",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000888",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000889",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000896",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000941",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000955",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000211",
+      "note": "حادث مرور أعقبته مقاومة أعوان الأمن"
+    },
+    {
+      "id": "BOTH_000218",
+      "note": "حادث على الطريق السيار أعقبه اعتراض مركبات"
+    },
+    {
+      "id": "BOTH_000808",
+      "note": "اصطدام دراجة نارية كهربائية بدراجة هوائية"
+    },
+    {
+      "id": "BOTH_000292",
+      "note": "اصطدام دراجة نارية بسيارة أعقبه اعتداء على سائقها وعونين"
+    },
+    {
+      "id": "BOTH_000302",
+      "note": "حادث مرور أعقبه اعتداء على عونين أثناء محاولة رفع السيارة"
+    },
+    {
+      "id": "BOTH_000305",
+      "note": "احتكاك بسيارة متوقفة عند إشارة حمراء متبوع بالفرار"
+    },
+    {
+      "id": "BOTH_000339",
+      "note": "الاعتداء على عونين أثناء أخذ عينة دم"
+    },
+    {
+      "id": "BOTH_000358",
+      "note": "الاعتداء على أعوان أثناء التحقق من بلاغ عن سرقة"
+    },
+    {
+      "id": "BOTH_000067",
+      "note": "حادث مرور مميت أعقبه ادعاء شخص آخر قيادة المركبة (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000190",
+      "note": "دهس راجلين على ممر المشاة والفرار (01 متوفى + 01 جريح)"
+    },
+    {
+      "id": "BOTH_000605",
+      "note": "بناء غير مرخص يهدد سلامة جسر بالطريق السيار"
+    },
+    {
+      "id": "BOTH_000608",
+      "note": "تخريب تجهيزات الطريق السيار لتسهيل تهريب سلع مجمدة"
+    },
+    {
+      "id": "BOTH_000636",
+      "note": "حفر الطريق العام دون ترخيص وتعريض حركة المرور للخطر"
+    },
+    {
+      "id": "BOTH_000637",
+      "note": "سرقة كابلات اللوحات الإلكترونية بالطريق السيار"
+    },
+    {
+      "id": "BOTH_000645",
+      "note": "تعطيل إشارات المرور بمفترق طرق في أربع مناسبات"
+    },
+    {
+      "id": "BOTH_000638",
+      "note": "التخريب المتكرر لسيارة إثر خلاف مروري"
+    },
+    {
+      "id": "BOTH_000646",
+      "note": "التهديد بإحراق حافلة داخل محطة نقل المسافرين"
+    },
+    {
+      "id": "BOTH_000649",
+      "note": "إتلاف إطارات ثلاث شاحنات لنقل الحجارة"
+    },
+    {
+      "id": "BOTH_000656",
+      "note": "تخريب سيارة أدى إلى توقف محركها أثناء السير"
+    },
+    {
+      "id": "BOTH_000657",
+      "note": "ابتزاز ناقلي الأخشاب وإتلاف إطارات الشاحنات"
+    },
+    {
+      "id": "BOTH_000633",
+      "note": "الاعتداء على سائقة حافلة أثناء السير على الطريق السيار"
+    },
+    {
+      "id": "BOTH_000640",
+      "note": "اعتداء راكب على سائق حافلة بسبب ثمن التذكرة"
+    },
+    {
+      "id": "BOTH_000641",
+      "note": "اصطدام حافلة بالحاجز الفاصل للطريق"
+    },
+    {
+      "id": "BOTH_000650",
+      "note": "منازعة سائق حافلة على المقود بالطريق السيار"
+    },
+    {
+      "id": "BOTH_000653",
+      "note": "اعتداء على سائق حافلة عقب اعتراض مستعملي الطريق"
+    },
+    {
+      "id": "BOTH_000655",
+      "note": "انحراف حافلة نحو الرصيف (02 جريحان)"
+    },
+    {
+      "id": "BOTH_000663",
+      "note": "اصطدام حافلة بحافة الرصيف وإصابة عدد من الركاب"
+    },
+    {
+      "id": "BOTH_000665",
+      "note": "انحراف حافلة واصطدامها بشجرتين (04 جرحى)"
+    },
+    {
+      "id": "BOTH_000699",
+      "note": "انحراف مركبة ووفاة عامل نظافة (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000702",
+      "note": "توقف مفاجئ لحافلة ليلية وإصابة راكب (01 جريح)"
+    },
+    {
+      "id": "BOTH_000710",
+      "note": "تعريض ركاب حافلة للخطر أثناء السير على الطريق السيار"
+    },
+    {
+      "id": "BOTH_000711",
+      "note": "انحراف سيارة أجرة وصعودها على الرصيف (03 جرحى)"
+    },
+    {
+      "id": "BOTH_001235",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000033",
+      "note": "قيادة دراجة بلوحة تخص مركبة أخرى تحت تأثير الكحول"
+    },
+    {
+      "id": "BOTH_000043",
+      "note": "صدم راجل أمام حي سكني (01 جريح)"
+    },
+    {
+      "id": "BOTH_000102",
+      "note": "قيادة مركبة تحت تأثير الكحول واعتداء سابق"
+    },
+    {
+      "id": "BOTH_000404",
+      "note": "سرقتان من مسكنين والاعتداء على زوجين"
+    },
+    {
+      "id": "BOTH_000432",
+      "note": "حادث مرور مميت أثناء الفرار عقب سرقة بالعنف (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000451",
+      "note": "سقوط سائق دراجة نارية (01 جريح)"
+    },
+    {
+      "id": "BOTH_000510",
+      "note": "حادث مرور مميت بدراجة مسروقة متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000555",
+      "note": "خروج دراجة نارية عن الطريق (01 جريح)"
+    },
+    {
+      "id": "BOTH_000561",
+      "note": "اصطدام أمامي بين شاحنتين (02 وفيات)"
+    },
+    {
+      "id": "BOTH_000034",
+      "note": "اصطدامات متتالية إثر رفض الامتثال (01 وفاة + 03 جرحى)"
+    },
+    {
+      "id": "BOTH_000391",
+      "note": "اصطدام سيارة أجرة بتجهيزات عمومية بعد الاستيلاء عليها"
+    },
+    {
+      "id": "BOTH_000238",
+      "note": "انتحال هوية الأخ بعد ضبط سائقة دون رخصة"
+    },
+    {
+      "id": "BOTH_000275",
+      "note": "اصطدام سيارة بشجرة ومأخذ مياه الإطفاء (01 جريح)"
+    },
+    {
+      "id": "BOTH_000301",
+      "note": "اصطدام دراجة تحمل لوحة تخص مركبة أخرى بدراجة ثلاثية العجلات"
+    },
+    {
+      "id": "BOTH_000347",
+      "note": "تناوب شخصين على سياقة دراجة تحت تأثير الكحول ودخول مسكن دون إذن"
+    },
+    {
+      "id": "BOTH_000603",
+      "note": "ثلاثة اعتداءات على متن حافلات نقل المسافرين"
+    },
+    {
+      "id": "BOTH_000617",
+      "note": "الاعتداء على سائق شاحنة وسرقة أمواله عقب تسوية حادث"
+    },
+    {
+      "id": "BOTH_000666",
+      "note": "اعتراض دراجتين ناريتين وسرقة ركابهما تحت التهديد"
+    },
+    {
+      "id": "BOTH_000667",
+      "note": "محاولة سرقة سائق سيارة أجرة تحت التهديد"
+    },
+    {
+      "id": "BOTH_000673",
+      "note": "محاولة سرقة سائق أجرة وإصابته بجروح"
+    },
+    {
+      "id": "BOTH_000610",
+      "note": "حادث مرور عقب الاستيلاء على سيارة أجرة (وفاتان)"
+    },
+    {
+      "id": "BOTH_000612",
+      "note": "الاعتداء على أربعة سائقين والاستيلاء على مركبتين في وقائع متفرقة"
+    },
+    {
+      "id": "BOTH_000613",
+      "note": "سرقة سائق أجرة بالعنف وواقعتا سرقة واحتيال بمحلي خردة"
+    },
+    {
+      "id": "BOTH_000615",
+      "note": "الاعتداء على سائق أجرة وانتحال صفة طبيب"
+    },
+    {
+      "id": "BOTH_000616",
+      "note": "اعتداء على سائقة أجرة وسرقة شاحنة في واقعة لاحقة"
+    },
+    {
+      "id": "BOTH_000619",
+      "note": "محاولة سرقة سائق أجرة وثلاث سرقات سابقة"
+    },
+    {
+      "id": "BOTH_000626",
+      "note": "استدراج سائقة أجرة وسرقة هاتفها وأموالها"
+    },
+    {
+      "id": "BOTH_000639",
+      "note": "أربع سرقات بالعنف وابتزاز عائلات الضحايا"
+    },
+    {
+      "id": "BOTH_000678",
+      "note": "استهداف ثلاثة سائقي أجرة واعتداء لاحق داخل مكان الاحتجاز"
+    },
+    {
+      "id": "BOTH_000679",
+      "note": "استدراج سائقي أجرة واحتجاز سائقة ومحاولة اغتصابها"
+    },
+    {
+      "id": "BOTH_000680",
+      "note": "اعتداء بموقف سيارات وسرقتان تحت التهديد"
+    },
+    {
+      "id": "BOTH_000681",
+      "note": "سرقة سائقة أجرة واحتجازها والاعتداء الجنسي عليها"
+    },
+    {
+      "id": "BOTH_000682",
+      "note": "استدراج سائقتي أجرة وسرقتهما والاعتداء عليهما"
+    },
+    {
+      "id": "BOTH_000604",
+      "note": "اصطدام سيارتين أثناء التجاوز (02 جريحان)"
+    },
+    {
+      "id": "BOTH_000852",
+      "note": "اصطدام دراجة بالحاجز الفاصل (01 جريح)"
+    },
+    {
+      "id": "BOTH_000895",
+      "note": "اصطدام سيارة بدراجة كهربائية (01 جريح)"
+    },
+    {
+      "id": "BOTH_000906",
+      "note": "اصطدام بسيارة متوقفة متبوع بالفرار وانتحال صفة السائق"
+    },
+    {
+      "id": "BOTH_000918",
+      "note": "اصطدام متتابع بين ثلاث مركبات"
+    },
+    {
+      "id": "BOTH_000928",
+      "note": "اصطدام بسيارة المصلحة وحجز مخدرات"
+    },
+    {
+      "id": "BOTH_000931",
+      "note": "اصطدام بمؤخرة مركبة متوقفة على مسار السير"
+    },
+    {
+      "id": "BOTH_000853",
+      "note": "صدم دراجتين والفرار (01 وفاة + 03 جرحى)"
+    },
+    {
+      "id": "BOTH_000860",
+      "note": "حادث مرور مميت متبوع بالفرار (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000892",
+      "note": "وفاة قاصر في اصطدام سيارة بدراجة هوائية (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000894",
+      "note": "حادث مرور مميت متبوع بالفرار (01 وفاة + 03 جرحى)"
+    },
+    {
+      "id": "BOTH_000658",
+      "note": "وفاة عامل نظافة بعد صدمه والفرار (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000929",
+      "note": "اصطدام بمؤخرة نصف مقطورة متبوع بالفرار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000936",
+      "note": "وفاة راجل إثر صدمه وفرار السائقة (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000937",
+      "note": "اصطدام دراجة نارية بأشجار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000938",
+      "note": "اصطدام شاحنة بسيارة والفرار (01 وفاة + 02 جريحان)"
+    },
+    {
+      "id": "BOTH_000939",
+      "note": "سقوط دراجة نارية غير مرقمة (01 جريح)"
+    },
+    {
+      "id": "BOTH_000942",
+      "note": "اصطدامات متكررة أثناء مطاردة بين سيارتين"
+    },
+    {
+      "id": "BOTH_000943",
+      "note": "اصطدام سيارة بحافلة أثناء الاستدارة"
+    },
+    {
+      "id": "BOTH_000944",
+      "note": "حادث مرور مادي بمفترق طرق"
+    },
+    {
+      "id": "BOTH_000947",
+      "note": "اصطدام دراجة ثلاثية بسيارة عند مفترق طرق"
+    },
+    {
+      "id": "BOTH_000948",
+      "note": "اصطدام دراجة نارية بدراجة هوائية (01 جريح)"
+    },
+    {
+      "id": "BOTH_000949",
+      "note": "حادث جسماني متبوع بالفرار ومحاولة تضليل التحقيق (01 جريح)"
+    },
+    {
+      "id": "BOTH_000950",
+      "note": "اصطدام خلفي بدراجة نارية (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000951",
+      "note": "وفاة راجلة إثر صدمها وفرار السائق (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000952",
+      "note": "صدم راكب دراجة كهربائية والفرار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000583",
+      "note": "السياقة تحت تأثير الكحول وانتحال صفة موظف عمومي"
+    },
+    {
+      "id": "BOTH_000601",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000851",
+      "note": "حادث مرور جسماني (02 جريحان)"
+    },
+    {
+      "id": "BOTH_000865",
+      "note": "حادث مرور جسماني (01 جريح)"
+    },
+    {
+      "id": "BOTH_000620",
+      "note": "حادث مرور جسماني (01 جريحة)"
+    },
+    {
+      "id": "BOTH_000629",
+      "note": "حادث مرور مميت (01 متوفى و01 جريح)"
+    },
+    {
+      "id": "BOTH_000878",
+      "note": "حادثا مرور مميتان (02 وفيات و02 جرحى) مع فرار السائق في الحادث الثاني"
+    },
+    {
+      "id": "BOTH_000880",
+      "note": "حادث مرور مميت (01 متوفى و01 جريح)"
+    },
+    {
+      "id": "BOTH_000881",
+      "note": "اصطدامان متتاليان مع الفرار من مكان الحادث الأول"
+    },
+    {
+      "id": "BOTH_000882",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفاة)"
+    },
+    {
+      "id": "BOTH_000643",
+      "note": "حادث مرور جسماني (01 جريح) مع ثبوت تناول السائقين للكحول"
+    },
+    {
+      "id": "BOTH_000884",
+      "note": "حادث مرور مميت (01 متوفى و02 جرحى)"
+    },
+    {
+      "id": "BOTH_000886",
+      "note": "حادث مرور مميت (01 متوفاة و01 جريح) مع حجز مواد مخدرة"
+    },
+    {
+      "id": "BOTH_000899",
+      "note": "صدم سيارة مركونة عمدا والسياقة تحت تأثير الكحول"
+    },
+    {
+      "id": "BOTH_000903",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000907",
+      "note": "حادث مرور جسماني متبوع بالفرار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000908",
+      "note": "ضبط سائق تحت تأثير الكحول بحاجز مروري"
+    },
+    {
+      "id": "BOTH_000916",
+      "note": "شجار بسبب التجاوز والسياقة تحت تأثير الكحول"
+    },
+    {
+      "id": "BOTH_000924",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000706",
+      "note": "حادث مرور جسماني (01 جريح)"
+    },
+    {
+      "id": "BOTH_000953",
+      "note": "حادث مرور جسماني متبوع بالفرار (02 جرحى)"
+    },
+    {
+      "id": "BOTH_000954",
+      "note": "حادث مرور جسماني متبوع بالفرار (01 جريح)"
+    },
+    {
+      "id": "BOTH_000956",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000959",
+      "note": "حادث مرور جسماني (04 جرحى)"
+    },
+    {
+      "id": "BOTH_000962",
+      "note": "حادث مرور مميت (01 متوفاة)"
+    },
+    {
+      "id": "BOTH_000963",
+      "note": "حادث مرور مميت (01 متوفى و10 جرحى)"
+    },
+    {
+      "id": "BOTH_000964",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000966",
+      "note": "حادث مرور جسماني (02 جرحى)"
+    },
+    {
+      "id": "BOTH_000969",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى) بمركبة مسروقة"
+    },
+    {
+      "id": "BOTH_001010",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_001014",
+      "note": "حادث مرور مميت (01 متوفى)"
+    },
+    {
+      "id": "BOTH_001019",
+      "note": "حادث مرور مادي مع السياقة تحت تأثير الكحول"
+    },
+    {
+      "id": "BOTH_000793",
+      "note": "حادث مرور مادي بين مركبتين"
+    },
+    {
+      "id": "BOTH_000991",
+      "note": "حادث مرور مميت متبوع بالفرار (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000794",
+      "note": "حادث مرور مميت بمركبة مسروقة (01 متوفى)"
+    },
+    {
+      "id": "BOTH_001022",
+      "note": "السياقة تحت تأثير الكحول واحتجاز شخص داخل مسكن"
+    },
+    {
+      "id": "BOTH_000252",
+      "note": "اصطدام دراجتين ناريتين مع ثبوت تناول الكحول"
+    },
+    {
+      "id": "BOTH_000407",
+      "note": "انفجار أثناء تفريغ صهريج غاز مسال (04 جرحى)"
+    },
+    {
+      "id": "BOTH_000607",
+      "note": "تهديد سائق وإرغامه على تغيير وجهته"
+    },
+    {
+      "id": "BOTH_000614",
+      "note": "اعتداءات وسرقات بمساكن وعلى متن حافلة"
+    },
+    {
+      "id": "BOTH_000623",
+      "note": "الاستيلاء على سيارة أجرة بعد استدراج سائقها"
+    },
+    {
+      "id": "BOTH_000625",
+      "note": "سرقات بالعنف استهدفت مركبات متوقفة وحافلة مسافرين"
+    },
+    {
+      "id": "BOTH_000628",
+      "note": "انتزاع حقيبتين من مستعملي الطريق باستعمال دراجة نارية"
+    },
+    {
+      "id": "BOTH_000632",
+      "note": "سرقة سيارة أجرة بالعنف ومحاولتان سابقتان"
+    },
+    {
+      "id": "BOTH_000634",
+      "note": "مطاردة وصدم دراجة نارية (01 متوفى و01 جريح)"
+    },
+    {
+      "id": "BOTH_000635",
+      "note": "التهرب من دفع رسوم الطريق السيار ببطاقات محرفة"
+    }
+  ],
+  "remaining_high": [
+    "BOTH_000642",
+    "BOTH_000644",
+    "BOTH_000648",
+    "BOTH_000651",
+    "BOTH_000654",
+    "BOTH_000660",
+    "BOTH_000661",
+    "BOTH_000662",
+    "BOTH_000664",
+    "BOTH_000668",
+    "BOTH_000669",
+    "BOTH_000670",
+    "BOTH_000671",
+    "BOTH_000672",
+    "BOTH_000674",
+    "BOTH_000675",
+    "BOTH_000676",
+    "BOTH_000677",
+    "BOTH_000683",
+    "BOTH_000686",
+    "BOTH_000687",
+    "BOTH_000688",
+    "BOTH_000689",
+    "BOTH_000690",
+    "BOTH_000691",
+    "BOTH_000692",
+    "BOTH_000693",
+    "BOTH_000694",
+    "BOTH_000695",
+    "BOTH_000698",
+    "BOTH_000700",
+    "BOTH_000701",
+    "BOTH_000703",
+    "BOTH_000704",
+    "BOTH_000705",
+    "BOTH_000707",
+    "BOTH_000708",
+    "BOTH_000709",
+    "BOTH_000712",
+    "BOTH_000713",
+    "BOTH_000714",
+    "BOTH_000716",
+    "BOTH_000717",
+    "BOTH_000718",
+    "BOTH_000719",
+    "BOTH_000720",
+    "BOTH_000721",
+    "BOTH_000722",
+    "BOTH_000723",
+    "BOTH_000724",
+    "BOTH_000725",
+    "BOTH_000726",
+    "BOTH_000727",
+    "BOTH_000729",
+    "BOTH_000730",
+    "BOTH_000731",
+    "BOTH_000732",
+    "BOTH_000735",
+    "BOTH_000736",
+    "BOTH_000737",
+    "BOTH_000738",
+    "BOTH_000739",
+    "BOTH_000740",
+    "BOTH_000741",
+    "BOTH_000743",
+    "BOTH_000744",
+    "BOTH_000745",
+    "BOTH_000746",
+    "BOTH_000747",
+    "BOTH_000748",
+    "BOTH_000749",
+    "BOTH_000750",
+    "BOTH_000751",
+    "BOTH_000752",
+    "BOTH_000753",
+    "BOTH_000754",
+    "BOTH_000755",
+    "BOTH_000756",
+    "BOTH_000757",
+    "BOTH_000758",
+    "BOTH_000760",
+    "BOTH_000761",
+    "BOTH_000762",
+    "BOTH_000764",
+    "BOTH_000765",
+    "BOTH_000766",
+    "BOTH_000767",
+    "BOTH_000768",
+    "BOTH_000769",
+    "BOTH_000770",
+    "BOTH_000772",
+    "BOTH_000773",
+    "BOTH_000774",
+    "BOTH_000775",
+    "BOTH_000776",
+    "BOTH_000778",
+    "BOTH_000779",
+    "BOTH_000781",
+    "BOTH_000782",
+    "BOTH_000783",
+    "BOTH_000784",
+    "BOTH_000785",
+    "BOTH_000787",
+    "BOTH_000788",
+    "BOTH_000789",
+    "BOTH_000790",
+    "BOTH_000791",
+    "BOTH_000795",
+    "BOTH_000796",
+    "BOTH_000797",
+    "BOTH_000798",
+    "BOTH_000799",
+    "BOTH_000800",
+    "BOTH_000763"
+  ]
+}

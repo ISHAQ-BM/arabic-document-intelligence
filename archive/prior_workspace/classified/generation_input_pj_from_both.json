@@ -1,0 +1,479 @@
+{
+  "count": 2,
+  "records": [
+    {
+      "record_id": "PJ_000659",
+      "sr": 0,
+      "pj": 1,
+      "target_category": "PJ",
+      "sub_crime_type": "SR_ROAD_RELATED_OFFENCES",
+      "source_dataset": "CAIL2018",
+      "source_language": "zh-CN",
+      "target_language": "ar",
+      "source_fact_sha256": "938eb547ffa169bab97db51105df435d7c3c89e284465a5916b0ce72c211faca",
+      "raw_facts_text": "公诉机关指控，2017年2月16日22时许。被告人王1某驾驶改装后的黑色别某（晋A×××××）从太原万柏林区东社站高速口上了高速，行驶至离石西高速口下高速后沿340省道进入金罗镇，××停放在中阳县金罗镇小学对面的空地上、金某路路边的六辆大货车的柴油，后沿209国道往北行驶到中阳县金罗镇益家村，又对停放在路边的一辆大货车的柴油进行了××。2017年2月17日2时16分许，从离石西高速口上了高速，3时48分许，从清徐某下了高速到晋机机械厂，将部分柴油卖给货车司机，部分柴油换了块煤。由于被告人王1某所供述××柴油数量与被害人陈述不一致，根据山西省高速公路管理局的卡口车辆信息总质量比对得知，王1某于2017年2月16日所××柴油为650Kg，折合为773.5升柴油，根据中国石化销售有限公司山西吕梁中阳县石油分公司提供柴油单价证明，按最低价0#柴油单价5.93元／升计算，被告人王1某××柴油总价值为人民币4586元。2017年2月24日22时许，办案民警在山西省太原市东社高速入口处发现该车辆，欲对其进行盘查时，王1某强行冲卡行驶一段路程后，为了毁灭犯罪证据，明知别某上仍有10L左右的柴油，故意用打火机点燃手套后扔到车后座上将别某点燃，随后将车停靠在山西省太原环城高速西北环柴村路段应急车道上，后逃离了××现场。办案民警及时拨打110,119电话报警，山西高速一支队四大队的民警对该路段进行了道路管控，太原市消防支队万柏林区中队的消防员出动了消防车将着火的别某扑灭。为证实上述事实，公诉机关向本院提供有山西省公安厅交通警察总队情况说明、高速卡口记录显示、中阳县公安局刑警大队提供的车辆信息、户籍证明、王1某到案经过说明、证人文某、刘某的证言、被害人王某甲、王某乙等人的陈述、被告人王1某的供述与辩解、勘验、检查、辨认、侦查实验笔录、指认现场笔录及现场照片及有关视听资料光盘等证据。公诉机关认为，被告人王1某的行为分别构成××罪、××罪。被告人王1某在××考验期内犯新罪，应当撤销××，把前罪和后罪合并执行刑罚，提请本院请依法判处。",
+      "style_variant": "STYLE_03_CONTEXT_FIRST",
+      "both_checks": {
+        "packet": "SRPJ_000659",
+        "original_category": "SR",
+        "source_verified": true,
+        "flags": [],
+        "status": "context_reviewed",
+        "original_flags": [
+          "confirm_material_road_component"
+        ]
+      },
+      "pj_generation": {
+        "instructions": [
+          "Diesel taken from stationary trucks. Highway weights evidence only"
+        ],
+        "setting": "بلدية المدية، ولاية المدية",
+        "people": [
+          {
+            "code": "王1某",
+            "name": "سفيان مزيان",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 32,
+            "birth_date": "13/01/1985",
+            "birth_place": "المدية",
+            "profession": "تقني",
+            "marital_status_ar": "متزوج ولديه طفل واحد",
+            "children_count": 1,
+            "residence_commune": "عين مليلة",
+            "age_basis": "synthetic",
+            "age_reference": "2017-02-16",
+            "role": "suspect"
+          },
+          {
+            "code": "别某",
+            "name": "إيمان بن حمودة",
+            "gender": "female",
+            "kinship_quotes": [],
+            "age": 59,
+            "birth_date": "24/12/1957",
+            "birth_place": "باتنة",
+            "profession": "عاملة خدمات",
+            "marital_status_ar": "متزوجة ولديها طفلان",
+            "children_count": 2,
+            "residence_commune": "عين مليلة",
+            "age_basis": "synthetic",
+            "age_reference": "2017-02-16",
+            "role": "context_only"
+          },
+          {
+            "code": "金某",
+            "name": "هاجر بن خليل",
+            "gender": "female",
+            "kinship_quotes": [],
+            "age": 50,
+            "birth_date": "17/05/1966",
+            "birth_place": "المسيلة",
+            "profession": "عاملة",
+            "marital_status_ar": "متزوجة ولديها طفلان",
+            "children_count": 2,
+            "residence_commune": "عين مليلة",
+            "age_basis": "synthetic",
+            "age_reference": "2017-02-16",
+            "role": "context_only"
+          },
+          {
+            "code": "徐某",
+            "name": "مراد بن ناصر",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 20,
+            "birth_date": "14/07/1996",
+            "birth_place": "برج بوعريريج",
+            "profession": "عامل صيانة",
+            "marital_status_ar": null,
+            "children_count": null,
+            "residence_commune": "عين مليلة",
+            "age_basis": "synthetic",
+            "age_reference": "2017-02-16",
+            "role": "context_only"
+          },
+          {
+            "code": "文某",
+            "name": "سفيان بن خليل",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 29,
+            "birth_date": "10/02/1988",
+            "birth_place": "تيزي وزو",
+            "profession": "سائق",
+            "marital_status_ar": "متزوج ولديه طفلان",
+            "children_count": 2,
+            "residence_commune": "عين مليلة",
+            "age_basis": "synthetic",
+            "age_reference": "2017-02-16",
+            "role": "context_only"
+          },
+          {
+            "code": "刘某",
+            "name": "رامي حداد",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 47,
+            "birth_date": "11/06/1969",
+            "birth_place": "الأغواط",
+            "profession": "فلاح",
+            "marital_status_ar": "متزوج وليس لديه أبناء",
+            "children_count": 0,
+            "residence_commune": "عين مليلة",
+            "age_basis": "synthetic",
+            "age_reference": "2017-02-16",
+            "role": "context_only"
+          },
+          {
+            "code": "王某甲",
+            "name": "منير موساوي",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 32,
+            "birth_date": "23/10/1984",
+            "birth_place": "باتنة",
+            "profession": "عامل نقل",
+            "marital_status_ar": "أعزب",
+            "children_count": 0,
+            "residence_commune": "عين مليلة",
+            "age_basis": "synthetic",
+            "age_reference": "2017-02-16",
+            "role": "context_only"
+          },
+          {
+            "code": "王某乙",
+            "name": "نور الدين بن صالح",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 26,
+            "birth_date": "23/08/1990",
+            "birth_place": "سطيف",
+            "profession": "فلاح",
+            "marital_status_ar": "متزوج ولديه طفل واحد",
+            "children_count": 1,
+            "residence_commune": "عين مليلة",
+            "age_basis": "synthetic",
+            "age_reference": "2017-02-16",
+            "role": "context_only"
+          }
+        ],
+        "vehicles": [
+          {
+            "id": "SYN-VEH-484AEFB3ACF4",
+            "quote": "××停放在中阳县金罗镇小学对面的空地上、金某路路边的六辆大货车的柴油",
+            "lexeme": "货车",
+            "kind": "TRUCK",
+            "model": "Renault Midlum",
+            "plate": "01920-162-26",
+            "driver_candidate": null,
+            "owner_candidate": null
+          }
+        ],
+        "geography": {
+          "version": "1.3-RADA-ENTITY-BANK-V8",
+          "principal_setting_ar": "بلدية المدية، ولاية المدية",
+          "principal_setting_is_fictional": true,
+          "source_country": "China",
+          "target_country": "Algeria",
+          "routes": [],
+          "source_place_map": [
+            {
+              "source_quote_original": "太原万柏林区",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 76 ضمن بلدية المدية، ولاية المدية",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "中阳县",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 49 ضمن بلدية المدية، ولاية المدية",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "金罗镇",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 41 ضمن بلدية المدية، ولاية المدية",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "益家村",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 28 ضمن بلدية المدية، ولاية المدية",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "山西省太原市",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 22 ضمن بلدية المدية، ولاية المدية",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "山西省太原环城高速西北环柴村",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 57 ضمن بلدية المدية، ولاية المدية",
+              "fictional_only": true
+            }
+          ],
+          "fallback_local_landmarks_ar": [
+            "موقع محلي غير مسمى داخل البلدية المخصصة",
+            "طريق محلي غير مسمى داخل البلدية المخصصة",
+            "مفترق طرق محلي",
+            "محطة نقل محلية",
+            "منطقة سكنية محلية"
+          ],
+          "fallback_policy": "For any source toponym not explicitly mapped, replace it with a neutral unnamed local place/road within the assigned synthetic commune. Preserve spatial relations and distinguish multiple locations by order; never copy Chinese characters or route numbers into document_text.",
+          "do_not_render_chinese_geographic_names": true,
+          "do_not_render_chinese_route_identifiers_or_numbers": true,
+          "do_not_claim_this_is_a_real_geographic_conversion": true,
+          "fictional_only": true
+        },
+        "source_demographics": [],
+        "source_only_vehicles": [],
+        "source_owners": [],
+        "money": [
+          {
+            "quote": "5.93元",
+            "span": {
+              "start_char": 376,
+              "end_char": 381
+            },
+            "currency": "CNY",
+            "value": "5.93",
+            "dzd_reference": "123",
+            "requires_context": true
+          },
+          {
+            "quote": "人民币4586元",
+            "span": {
+              "start_char": 400,
+              "end_char": 408
+            },
+            "currency": "CNY",
+            "value": "4586",
+            "dzd_reference": "95301",
+            "requires_context": true
+          }
+        ],
+        "date_candidates": [
+          {
+            "offset": 7,
+            "date": "2017年2月16日",
+            "context": "公诉机关指控，2017年2月16日22时许。被告人王1某驾驶改装后的黑色别某（晋A××××"
+          },
+          {
+            "offset": 169,
+            "date": "2017年2月17日",
+            "context": "的柴油进行了××。2017年2月17日2时16分许，从离石西高速口上了高速，3时48分许，从清"
+          },
+          {
+            "offset": 299,
+            "date": "2017年2月16日",
+            "context": "比对得知，王1某于2017年2月16日所××柴油为650Kg，折合为773.5升柴油，根据中国"
+          },
+          {
+            "offset": 409,
+            "date": "2017年2月24日",
+            "context": "人民币4586元。2017年2月24日22时许，办案民警在山西省太原市东社高速入口处发现该车辆"
+          }
+        ],
+        "category_basis": "vehicle or vehicle equipment targeted",
+        "report_style": "PJ_LED"
+      }
+    },
+    {
+      "record_id": "PJ_000715",
+      "sr": 0,
+      "pj": 1,
+      "target_category": "PJ",
+      "sub_crime_type": "SR_ROAD_RELATED_OFFENCES",
+      "source_dataset": "CAIL2018",
+      "source_language": "zh-CN",
+      "target_language": "ar",
+      "source_fact_sha256": "c38592237b90fd60ab98eec8aec43c83fa5d6332569da3191df903749e3c5f18",
+      "raw_facts_text": "经审理查明：2013年9月5日23时许，被告人王2某家在莆田市涵江区白塘镇公园附近公路上跑摩的时，被害人杨某某、闫某欲乘坐被告人王2某家驾驶的摩托车，双方因车费发生口角，被告人王2某家因此怀恨在心。次日凌晨1时许，被告人王2某家纠集被告人孔某、同案人孔某（另案处理）在莆田市涵江区白塘镇茶叶批发城对面公路上寻找到正在路上行走的被害人杨某某、闫某。尔后，被告人便持木棍、用拳头将二被害人殴打致伤。期间，被告人王2某家当场将被害人闫某的一个钱包（内有现金人民币2580元）及脖子上的一条项链（未作价格鉴定）抢走，逃离现场。后被告人王2某家一伙均分抢劫的现金，将上述项链丢弃。案发后，经法医学鉴定，被害人闫某的损伤程度属轻伤，被害人杨某某的损伤程度属轻微伤。\r\n案发后，被告人孔某、王2某家分别于2013年9月12日、12月31日被公安机关抓获归案。\r\n上述事实，被告人王2某家、孔某在开庭审理过程中亦?无异议，且有被害人闫某、杨某某的陈述、辨认笔录、指认现场照片、莆田市涵江区价格认证中心不予受理通知书、法医学人体损伤程度鉴定书、户籍证明、宁波市北仑区人民法院（2002）甬仑刑初字第23号刑事判决书、抓获经过证明等证据证实，足以认定。\r\n",
+      "style_variant": "STYLE_03_CONTEXT_FIRST",
+      "both_checks": {
+        "packet": "SRPJ_000715",
+        "original_category": "SR",
+        "source_verified": true,
+        "flags": [],
+        "status": "context_reviewed",
+        "original_flags": [
+          "confirm_material_road_component"
+        ]
+      },
+      "pj_generation": {
+        "instructions": [
+          "Fare disagreement before boarding and later retaliation. No active journey established"
+        ],
+        "setting": "بلدية الرايس حميدو، ولاية الجزائر",
+        "people": [
+          {
+            "code": "王2某家",
+            "name": "سهام مخلوفي",
+            "gender": "female",
+            "kinship_quotes": [],
+            "age": 41,
+            "birth_date": "10/03/1972",
+            "birth_place": "المدية",
+            "profession": "عاملة حرة",
+            "marital_status_ar": "متزوجة ولديها طفل واحد",
+            "children_count": 1,
+            "residence_commune": "سوق أهراس",
+            "age_basis": "synthetic",
+            "age_reference": "2013-09-05",
+            "role": "suspect"
+          },
+          {
+            "code": "杨某某",
+            "name": "حمزة حمادي",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 52,
+            "birth_date": "12/12/1960",
+            "birth_place": "مستغانم",
+            "profession": "فلاح",
+            "marital_status_ar": "متزوج ولديه 4 أطفال",
+            "children_count": 4,
+            "residence_commune": "سوق أهراس",
+            "age_basis": "synthetic",
+            "age_reference": "2013-09-05",
+            "role": "context_only"
+          },
+          {
+            "code": "闫某",
+            "name": "سفيان بوزيد",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 36,
+            "birth_date": "09/03/1977",
+            "birth_place": "سوق أهراس",
+            "profession": "موظف",
+            "marital_status_ar": "متزوج ولديه طفل واحد",
+            "children_count": 1,
+            "residence_commune": "سوق أهراس",
+            "age_basis": "synthetic",
+            "age_reference": "2013-09-05",
+            "role": "context_only"
+          },
+          {
+            "code": "孔某",
+            "name": "مروان بن حمو",
+            "gender": "male",
+            "kinship_quotes": [],
+            "age": 61,
+            "birth_date": "21/09/1951",
+            "birth_place": "بسكرة",
+            "profession": "فلاح",
+            "marital_status_ar": "متزوج ولديه 4 أطفال",
+            "children_count": 4,
+            "residence_commune": "سوق أهراس",
+            "age_basis": "synthetic",
+            "age_reference": "2013-09-05",
+            "role": "context_only"
+          }
+        ],
+        "vehicles": [
+          {
+            "id": "SYN-VEH-89DC4E3E9D0C",
+            "quote": "被害人杨某某、闫某欲乘坐被告人王2某家驾驶的摩托车",
+            "lexeme": "摩托车",
+            "kind": "MOTORCYCLE",
+            "model": "VMS 125",
+            "plate": "00783-069-16",
+            "driver_candidate": null,
+            "owner_candidate": null
+          }
+        ],
+        "geography": {
+          "version": "1.3-RADA-ENTITY-BANK-V8",
+          "principal_setting_ar": "بلدية الرايس حميدو، ولاية الجزائر",
+          "principal_setting_is_fictional": true,
+          "source_country": "China",
+          "target_country": "Algeria",
+          "routes": [],
+          "source_place_map": [
+            {
+              "source_quote_original": "莆田市",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 37 ضمن بلدية الرايس حميدو، ولاية الجزائر",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "涵江区",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 30 ضمن بلدية الرايس حميدو، ولاية الجزائر",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "白塘镇",
+              "feature_type": "ADMIN_OR_SETTLEMENT",
+              "rendered_label_ar": "منطقة محلية رقم 45 ضمن بلدية الرايس حميدو، ولاية الجزائر",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "公园附近公路",
+              "feature_type": "ROAD_OR_STREET",
+              "rendered_label_ar": "طريق محلي رقم 99 داخل بلدية الرايس حميدو، ولاية الجزائر",
+              "fictional_only": true
+            },
+            {
+              "source_quote_original": "茶叶批发城对面公路",
+              "feature_type": "ROAD_OR_STREET",
+              "rendered_label_ar": "طريق محلي رقم 79 داخل بلدية الرايس حميدو، ولاية الجزائر",
+              "fictional_only": true
+            }
+          ],
+          "fallback_local_landmarks_ar": [
+            "موقع محلي غير مسمى داخل البلدية المخصصة",
+            "طريق محلي غير مسمى داخل البلدية المخصصة",
+            "مفترق طرق محلي",
+            "محطة نقل محلية",
+            "منطقة سكنية محلية"
+          ],
+          "fallback_policy": "For any source toponym not explicitly mapped, replace it with a neutral unnamed local place/road within the assigned synthetic commune. Preserve spatial relations and distinguish multiple locations by order; never copy Chinese characters or route numbers into document_text.",
+          "do_not_render_chinese_geographic_names": true,
+          "do_not_render_chinese_route_identifiers_or_numbers": true,
+          "do_not_claim_this_is_a_real_geographic_conversion": true,
+          "fictional_only": true
+        },
+        "source_demographics": [],
+        "source_only_vehicles": [],
+        "source_owners": [],
+        "money": [
+          {
+            "quote": "人民币2580元",
+            "span": {
+              "start_char": 225,
+              "end_char": 233
+            },
+            "currency": "CNY",
+            "value": "2580",
+            "dzd_reference": "53615",
+            "requires_context": true
+          }
+        ],
+        "date_candidates": [
+          {
+            "offset": 6,
+            "date": "2013年9月5日",
+            "context": "经审理查明：2013年9月5日23时许，被告人王2某家在莆田市涵江区白塘镇公园附近公路上"
+          },
+          {
+            "offset": 345,
+            "date": "2013年9月12日",
+            "context": "某、王2某家分别于2013年9月12日、12月31日被公安机关抓获归案。\r\n上述事实，被告人王"
+          },
+          {
+            "offset": 356,
+            "date": "12月31日",
+            "context": "13年9月12日、12月31日被公安机关抓获归案。\r\n上述事实，被告人王2某家、孔某在开庭审理"
+          }
+        ],
+        "category_basis": "taxi or hired transport directly targeted",
+        "report_style": "PJ_LED"
+      }
+    }
+  ]
+}

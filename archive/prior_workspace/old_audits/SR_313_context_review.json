@@ -1,0 +1,2902 @@
+{
+  "source": "generation_input_sr_clean.json",
+  "source_sha256": "CC6A308FC99A303FF8F2DD5ED66276CFCEED5029C2ACD6A3A27B125146D8FDBF",
+  "output": "generation_input_sr_reviewed.json",
+  "output_sha256": "F9EEC35FCEE4A6065143F146C21E6DD9A85317B037938FC8059A8F7309DB8C08",
+  "scope": "Contextual reading of flagged Chinese passages only. Not exhaustive retranslation. Original flags retained. No change to original category.",
+  "status": {
+    "unflagged_by_rules": 476,
+    "reviewed_for_flagged_issue": 296,
+    "hold_classification": 17
+  },
+  "hold_ids": [
+    "SRPJ_000604",
+    "SRPJ_000643",
+    "SRPJ_000651",
+    "SRPJ_000652",
+    "SRPJ_000658",
+    "SRPJ_000674",
+    "SRPJ_000684",
+    "SRPJ_000685",
+    "SRPJ_000695",
+    "SRPJ_000696",
+    "SRPJ_000706",
+    "SRPJ_000733",
+    "SRPJ_000734",
+    "SRPJ_000742",
+    "SRPJ_000759",
+    "SRPJ_000777",
+    "SRPJ_000793"
+  ],
+  "records": [
+    {
+      "id": "SRPJ_000002",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Reversing vehicle strikes pedestrian. No assigned model.",
+      "decisions": [
+        "unprofiled_source_vehicle_lock Reversing vehicle strikes pedestrian. No assigned model."
+      ]
+    },
+    {
+      "id": "SRPJ_000006",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-118DE73EF8CE"
+      ]
+    },
+    {
+      "id": "SRPJ_000009",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Plate not displayed despite an identifier. Do not assert unregistered.",
+      "decisions": [
+        "no displayed plate SYN-VEH-C61C4BE2983F"
+      ]
+    },
+    {
+      "id": "SRPJ_000018",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-B22EACED7258"
+      ]
+    },
+    {
+      "id": "SRPJ_000021",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-6960B297EDF1"
+      ]
+    },
+    {
+      "id": "SRPJ_000025",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-70E613B6768D"
+      ]
+    },
+    {
+      "id": "SRPJ_000026",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-F3C26C4016D7"
+      ]
+    },
+    {
+      "id": "SRPJ_000027",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-188E0542DB4E 赖某"
+      ]
+    },
+    {
+      "id": "SRPJ_000036",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-6F0DAD84E0AB"
+      ]
+    },
+    {
+      "id": "SRPJ_000037",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-06F4ED11F1F7 王某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000040",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-9A4F69BC9477"
+      ]
+    },
+    {
+      "id": "SRPJ_000041",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-F9941C7D69CE"
+      ]
+    },
+    {
+      "id": "SRPJ_000042",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "omit inconsistent birth date 暴某; no inferred source age",
+        "no displayed plate SYN-VEH-A4AA5E463852"
+      ]
+    },
+    {
+      "id": "SRPJ_000044",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-80C7EBC804A8 蒋某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000046",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-95E9C1A8EA7F"
+      ]
+    },
+    {
+      "id": "SRPJ_000051",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Truck is identified. Only the motorcycle lacks plates.",
+      "decisions": [
+        "truck plate restored SYN-VEH-07AFB6A5A64C",
+        "no displayed plate SYN-VEH-161202487CE6"
+      ]
+    },
+    {
+      "id": "SRPJ_000064",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-58C34FB52F1C 张2某"
+      ]
+    },
+    {
+      "id": "SRPJ_000065",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-01072D084BB4",
+        "no displayed plate SYN-VEH-F695FF8742C5"
+      ]
+    },
+    {
+      "id": "SRPJ_000066",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-E5E465C28B0C"
+      ]
+    },
+    {
+      "id": "SRPJ_000067",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-9FE776DF0052"
+      ]
+    },
+    {
+      "id": "SRPJ_000069",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-1788DF6D2274"
+      ]
+    },
+    {
+      "id": "SRPJ_000080",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-8DDEF5EAC7C1"
+      ]
+    },
+    {
+      "id": "SRPJ_000086",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-B47311C9FFD9 阳某"
+      ]
+    },
+    {
+      "id": "SRPJ_000090",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-EAB3F2E1082A"
+      ]
+    },
+    {
+      "id": "SRPJ_000092",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-49E014D7538D 宋某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000093",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-B4A1A54C43FA 陈某"
+      ]
+    },
+    {
+      "id": "SRPJ_000095",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-6B5EF99B966E 苏某甲",
+        "no displayed plate SYN-VEH-6B5EF99B966E"
+      ]
+    },
+    {
+      "id": "SRPJ_000114",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-A8EBC14ED7BF"
+      ]
+    },
+    {
+      "id": "SRPJ_000121",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-AF7D8A3FF89D"
+      ]
+    },
+    {
+      "id": "SRPJ_000122",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-14B759BD546A 范某"
+      ]
+    },
+    {
+      "id": "SRPJ_000128",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-711E22A5A53C"
+      ]
+    },
+    {
+      "id": "SRPJ_000140",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-A5860DACA723"
+      ]
+    },
+    {
+      "id": "SRPJ_000143",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-8DEC588C5606"
+      ]
+    },
+    {
+      "id": "SRPJ_000150",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-B3146E17695A 张某甲"
+      ]
+    },
+    {
+      "id": "SRPJ_000151",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-666D03E2297E 张某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000152",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-56B5018712BD"
+      ]
+    },
+    {
+      "id": "SRPJ_000159",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-5540F41869ED"
+      ]
+    },
+    {
+      "id": "SRPJ_000160",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-02DADE764C4A"
+      ]
+    },
+    {
+      "id": "SRPJ_000162",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Roadside motorcycle, two injured. No confirmed rider.",
+      "decisions": [
+        "role_only SYN-VEH-86A5D664B0A9"
+      ]
+    },
+    {
+      "id": "SRPJ_000164",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Age at death 60, suppress conflicting fictional DOB.",
+      "decisions": [
+        "source_age Age at death 60, suppress conflicting fictional DOB."
+      ]
+    },
+    {
+      "id": "SRPJ_000170",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-D05815613D54 全某"
+      ]
+    },
+    {
+      "id": "SRPJ_000173",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "17 April 1946 birth, age 67 at death.",
+      "decisions": [
+        "source_age 17 April 1946 birth, age 67 at death."
+      ]
+    },
+    {
+      "id": "SRPJ_000175",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-890E0A95B8BE"
+      ]
+    },
+    {
+      "id": "SRPJ_000177",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-C97F80CB1546"
+      ]
+    },
+    {
+      "id": "SRPJ_000191",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-A914DF68816A 曾某某",
+        "no displayed plate SYN-VEH-1EACF6EE9F1B"
+      ]
+    },
+    {
+      "id": "SRPJ_000195",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-B183D20EED9E"
+      ]
+    },
+    {
+      "id": "SRPJ_000199",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-B1BF17474DDF"
+      ]
+    },
+    {
+      "id": "SRPJ_000207",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-838C167A66C8"
+      ]
+    },
+    {
+      "id": "SRPJ_000208",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-84BF407C157A 陈某",
+        "no displayed plate SYN-VEH-84BF407C157A"
+      ]
+    },
+    {
+      "id": "SRPJ_000209",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-4EB144D4BE38 闻某某",
+        "no displayed plate SYN-VEH-4EB144D4BE38"
+      ]
+    },
+    {
+      "id": "SRPJ_000217",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-FC054C774A60 洪某"
+      ]
+    },
+    {
+      "id": "SRPJ_000220",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-AE38BE4C9A2A 段某"
+      ]
+    },
+    {
+      "id": "SRPJ_000221",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-14EE22F5B8D5"
+      ]
+    },
+    {
+      "id": "SRPJ_000223",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-D65A07589B7C 陈某"
+      ]
+    },
+    {
+      "id": "SRPJ_000224",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-0026E37BC793 陈某"
+      ]
+    },
+    {
+      "id": "SRPJ_000227",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-518B5C25E63F 唐1某"
+      ]
+    },
+    {
+      "id": "SRPJ_000228",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-04A5EC919FF8"
+      ]
+    },
+    {
+      "id": "SRPJ_000229",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-D2BE41867F1E"
+      ]
+    },
+    {
+      "id": "SRPJ_000230",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-D33B765DEEA0 周某某",
+        "no displayed plate SYN-VEH-D33B765DEEA0"
+      ]
+    },
+    {
+      "id": "SRPJ_000232",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-V9-DD8C1EC16FE6 童某",
+        "no displayed plate SYN-VEH-V9-DD8C1EC16FE6"
+      ]
+    },
+    {
+      "id": "SRPJ_000233",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-C40370F4E1F5 赵某甲"
+      ]
+    },
+    {
+      "id": "SRPJ_000238",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-2E3F95D5DFEC 蔡1某"
+      ]
+    },
+    {
+      "id": "SRPJ_000243",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-1575EF777506"
+      ]
+    },
+    {
+      "id": "SRPJ_000244",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-58879C9137E4"
+      ]
+    },
+    {
+      "id": "SRPJ_000246",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-2666BFF51D37"
+      ]
+    },
+    {
+      "id": "SRPJ_000247",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-622366A01F1C 张某"
+      ]
+    },
+    {
+      "id": "SRPJ_000252",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-C7B2632009F0 杨某某",
+        "no displayed plate SYN-VEH-C7B2632009F0"
+      ]
+    },
+    {
+      "id": "SRPJ_000253",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-58393BDEB9A4 李某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000255",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-FA639154342C"
+      ]
+    },
+    {
+      "id": "SRPJ_000256",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-F68857D417D5 徐2某"
+      ]
+    },
+    {
+      "id": "SRPJ_000260",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-E14FA2760C21"
+      ]
+    },
+    {
+      "id": "SRPJ_000261",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Brother owns the motorcycle, not the driver.",
+      "decisions": [
+        "driver SYN-VEH-72E6DA09A86B 初1某",
+        "no displayed plate SYN-VEH-72E6DA09A86B"
+      ]
+    },
+    {
+      "id": "SRPJ_000262",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-855BE6542222"
+      ]
+    },
+    {
+      "id": "SRPJ_000263",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-06EE08AC2B42"
+      ]
+    },
+    {
+      "id": "SRPJ_000268",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-C27330DCB892 张某"
+      ]
+    },
+    {
+      "id": "SRPJ_000271",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-2D801C3B07A7 崔某"
+      ]
+    },
+    {
+      "id": "SRPJ_000272",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-C4B18551C993"
+      ]
+    },
+    {
+      "id": "SRPJ_000276",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Rider label 张某见 mapped by prefix 张某. Pan drove the car.",
+      "decisions": [
+        "driver SYN-VEH-BC67BEC34949 张某"
+      ]
+    },
+    {
+      "id": "SRPJ_000284",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-F04FFA69E03C"
+      ]
+    },
+    {
+      "id": "SRPJ_000294",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-69F5B6DDAD71 张某"
+      ]
+    },
+    {
+      "id": "SRPJ_000296",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-FA2BBB478122"
+      ]
+    },
+    {
+      "id": "SRPJ_000306",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-4DDE58C99C46"
+      ]
+    },
+    {
+      "id": "SRPJ_000307",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-B5023EE31CBF"
+      ]
+    },
+    {
+      "id": "SRPJ_000313",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-8D3DFF6C03B8 熊某"
+      ]
+    },
+    {
+      "id": "SRPJ_000319",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Small vehicle, no assigned model or registration.",
+      "decisions": [
+        "unprofiled_source_vehicle_lock Small vehicle, no assigned model or registration."
+      ]
+    },
+    {
+      "id": "SRPJ_000321",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Same car switches drivers after impact. Parked car separate.",
+      "decisions": [
+        "driver SYN-VEH-AE88D498C348 陈某",
+        "driver SYN-VEH-A446403CCB79 张某"
+      ]
+    },
+    {
+      "id": "SRPJ_000323",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-66C3901978A0"
+      ]
+    },
+    {
+      "id": "SRPJ_000328",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-7D856BF0794C"
+      ]
+    },
+    {
+      "id": "SRPJ_000342",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-29AF79537051 孟2某"
+      ]
+    },
+    {
+      "id": "SRPJ_000349",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-65C86DECF901"
+      ]
+    },
+    {
+      "id": "SRPJ_000350",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-851D2EB09C6C"
+      ]
+    },
+    {
+      "id": "SRPJ_000353",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-C2AF89F09C3E"
+      ]
+    },
+    {
+      "id": "SRPJ_000364",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-88EEC373EF6C"
+      ]
+    },
+    {
+      "id": "SRPJ_000369",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-AF7135557795 刘1某"
+      ]
+    },
+    {
+      "id": "SRPJ_000371",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-18B8234F97F8"
+      ]
+    },
+    {
+      "id": "SRPJ_000374",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-E4FEB96CC40F"
+      ]
+    },
+    {
+      "id": "SRPJ_000383",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-BFBE90DEAFDD"
+      ]
+    },
+    {
+      "id": "SRPJ_000387",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-F5E5125FA838"
+      ]
+    },
+    {
+      "id": "SRPJ_000389",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Friend owns vehicle, driver distinct.",
+      "decisions": [
+        "driver SYN-VEH-68D98E0C95C4 周某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000390",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-B7166B3A7F1B"
+      ]
+    },
+    {
+      "id": "SRPJ_000392",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-B93AAD11B8E0"
+      ]
+    },
+    {
+      "id": "SRPJ_000395",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-F96DCD8F0CEF"
+      ]
+    },
+    {
+      "id": "SRPJ_000397",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "omit inconsistent birth date 胥某; no inferred source age"
+      ]
+    },
+    {
+      "id": "SRPJ_000398",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-341D0DC8CBCE 连某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000403",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-A4F441AD655B 曹某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000405",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-CE22DE687F04 李3某"
+      ]
+    },
+    {
+      "id": "SRPJ_000408",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "No plate describes the supplier truck.",
+      "decisions": [
+        "no displayed plate SYN-VEH-0A1B8E824CAE"
+      ]
+    },
+    {
+      "id": "SRPJ_000416",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-V9-4FAE0FFC430E 任某"
+      ]
+    },
+    {
+      "id": "SRPJ_000419",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-5AAA8DA92717 魏某"
+      ]
+    },
+    {
+      "id": "SRPJ_000430",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-AFF6246178BC 徐某"
+      ]
+    },
+    {
+      "id": "SRPJ_000432",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-ACD827739F1F 刘某"
+      ]
+    },
+    {
+      "id": "SRPJ_000433",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-F4E9254FFCE0 李某"
+      ]
+    },
+    {
+      "id": "SRPJ_000435",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-044C18C58452 陈5某"
+      ]
+    },
+    {
+      "id": "SRPJ_000436",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-4E11DD2B125D 翟某"
+      ]
+    },
+    {
+      "id": "SRPJ_000443",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "omit inconsistent birth date 全某; no inferred source age"
+      ]
+    },
+    {
+      "id": "SRPJ_000447",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-BC4D4E3C1C5B 代某"
+      ]
+    },
+    {
+      "id": "SRPJ_000454",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "9 seats, 28 aboard incl. 6 adults and 22 minors; no individual age inferred.",
+      "decisions": [
+        "source_minor_evidence_review_lock 9 seats, 28 aboard incl. 6 adults and 22 minors; no individual age inferred.",
+        "driver SYN-VEH-045E4664940E 罗某"
+      ]
+    },
+    {
+      "id": "SRPJ_000455",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-DD5EBE90CBDB 李某甲"
+      ]
+    },
+    {
+      "id": "SRPJ_000461",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Owner Ren hired driver Jin.",
+      "decisions": [
+        "driver SYN-VEH-04C14804D055 金某"
+      ]
+    },
+    {
+      "id": "SRPJ_000462",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-BB1670B61C81 刘某"
+      ]
+    },
+    {
+      "id": "SRPJ_000471",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-E34374366990 丁某"
+      ]
+    },
+    {
+      "id": "SRPJ_000476",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-6B9C01673004 龚某"
+      ]
+    },
+    {
+      "id": "SRPJ_000491",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-87521CBEF97F 陈2某"
+      ]
+    },
+    {
+      "id": "SRPJ_000492",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Personal ownership and company registration distinct.",
+      "decisions": [
+        "driver SYN-VEH-B8E6EF4ED340 张2某"
+      ]
+    },
+    {
+      "id": "SRPJ_000495",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-9C3BADD9595A 杨某"
+      ]
+    },
+    {
+      "id": "SRPJ_000505",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "no displayed plate SYN-VEH-E215CB9AA1CE"
+      ]
+    },
+    {
+      "id": "SRPJ_000506",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-D3CB1FE35FF6 李某"
+      ]
+    },
+    {
+      "id": "SRPJ_000513",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-2E7D08C6D977 张某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000527",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-833E7F45077F 黄2某"
+      ]
+    },
+    {
+      "id": "SRPJ_000543",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Driver 郑某友 identified by shortened code 郑某.",
+      "decisions": [
+        "driver SYN-VEH-V9-5203BEB41DEA 郑某"
+      ]
+    },
+    {
+      "id": "SRPJ_000546",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-7FA93F5110A1 杨某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000551",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-9CCAD27B3049 李1某"
+      ]
+    },
+    {
+      "id": "SRPJ_000554",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-18DC3C2871A9 钟某"
+      ]
+    },
+    {
+      "id": "SRPJ_000570",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-V9-B6A38EC1AE54 郭某"
+      ]
+    },
+    {
+      "id": "SRPJ_000584",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-V9-4E46A3FE4FC0 李1某"
+      ]
+    },
+    {
+      "id": "SRPJ_000585",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-D584CEFDC7F3 汤某"
+      ]
+    },
+    {
+      "id": "SRPJ_000592",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-B0ADB72E4F67 郑某"
+      ]
+    },
+    {
+      "id": "SRPJ_000593",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Unprofiled vehicle 20 aboard, capacity 6. No plate synthesis.",
+      "decisions": [
+        "unprofiled_source_vehicle_lock Unprofiled vehicle 20 aboard, capacity 6. No plate synthesis."
+      ]
+    },
+    {
+      "id": "SRPJ_000595",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "driver SYN-VEH-F74D533D02E3 何某"
+      ]
+    },
+    {
+      "id": "SRPJ_000603",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "bus crew or travellers targeted in transit",
+      "note": "Repeated masked bus registration does not prove a third bus or a shared physical bus.",
+      "decisions": [
+        "source_ambiguity_lock Repeated masked bus registration does not prove a third bus or a shared physical bus.",
+        "bus crew or travellers targeted in transit"
+      ]
+    },
+    {
+      "id": "SRPJ_000604",
+      "status": "hold_classification",
+      "transport": "hold: mixed episodes require class adjudication",
+      "note": null,
+      "decisions": [
+        "hold: mixed episodes require class adjudication"
+      ]
+    },
+    {
+      "id": "SRPJ_000606",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "toll evasion involving commercial vehicles",
+      "note": null,
+      "decisions": [
+        "toll evasion involving commercial vehicles",
+        "driver SYN-VEH-DB6C3D920E22 张某"
+      ]
+    },
+    {
+      "id": "SRPJ_000609",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": null,
+      "decisions": [
+        "omit inconsistent birth date 郁某甲; no inferred source age"
+      ]
+    },
+    {
+      "id": "SRPJ_000610",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted",
+        "driver SYN-VEH-AC2D93202356 高某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000611",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000612",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000613",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000614",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "bus crew or travellers targeted in transit",
+      "note": null,
+      "decisions": [
+        "bus crew or travellers targeted in transit"
+      ]
+    },
+    {
+      "id": "SRPJ_000615",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000616",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000617",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "bus crew or travellers targeted in transit",
+      "note": null,
+      "decisions": [
+        "bus crew or travellers targeted in transit"
+      ]
+    },
+    {
+      "id": "SRPJ_000618",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "toll evasion involving commercial vehicles",
+      "note": null,
+      "decisions": [
+        "toll evasion involving commercial vehicles",
+        "driver SYN-VEH-7637C316FEA2 刘某"
+      ]
+    },
+    {
+      "id": "SRPJ_000619",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000621",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000623",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000625",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "targeted drivers or occupants during road journeys",
+      "note": null,
+      "decisions": [
+        "targeted drivers or occupants during road journeys"
+      ]
+    },
+    {
+      "id": "SRPJ_000626",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000628",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle used directly in attack or pursuit",
+      "note": null,
+      "decisions": [
+        "vehicle used directly in attack or pursuit"
+      ]
+    },
+    {
+      "id": "SRPJ_000632",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000633",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000634",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Pursued motorcycle is the same vehicle. Shen rode, Xu was passenger.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "driver SYN-VEH-490B7D0A19CB 沈某"
+      ]
+    },
+    {
+      "id": "SRPJ_000635",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "toll evasion involving commercial vehicles",
+      "note": null,
+      "decisions": [
+        "toll evasion involving commercial vehicles"
+      ]
+    },
+    {
+      "id": "SRPJ_000639",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000640",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000641",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000642",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000643",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport",
+        "omit inconsistent birth date 郗某某; no inferred source age"
+      ]
+    },
+    {
+      "id": "SRPJ_000644",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "targeted drivers or occupants during road journeys",
+      "note": "Four people on two motorcycles. No per-bike mapping.",
+      "decisions": [
+        "targeted drivers or occupants during road journeys",
+        "role_only SYN-VEH-F74139DAAD6E"
+      ]
+    },
+    {
+      "id": "SRPJ_000647",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000648",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle or vehicle equipment targeted",
+      "note": null,
+      "decisions": [
+        "vehicle or vehicle equipment targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000650",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000651",
+      "status": "hold_classification",
+      "transport": "hold: mixed episodes require class adjudication",
+      "note": null,
+      "decisions": [
+        "hold: mixed episodes require class adjudication"
+      ]
+    },
+    {
+      "id": "SRPJ_000652",
+      "status": "hold_classification",
+      "transport": "hold: wrong-way driving and separate nontraffic offences",
+      "note": "Wrong-way motorway travel and attempted vehicle taking alongside unrelated offences.",
+      "decisions": [
+        "role_only SYN-VEH-23EF71A79EAE"
+      ]
+    },
+    {
+      "id": "SRPJ_000653",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000655",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000658",
+      "status": "hold_classification",
+      "transport": "hold: mixed episodes require class adjudication",
+      "note": null,
+      "decisions": [
+        "hold: mixed episodes require class adjudication"
+      ]
+    },
+    {
+      "id": "SRPJ_000659",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle or vehicle equipment targeted",
+      "note": null,
+      "decisions": [
+        "vehicle or vehicle equipment targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000660",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "targeted drivers or occupants during road journeys",
+      "note": null,
+      "decisions": [
+        "targeted drivers or occupants during road journeys"
+      ]
+    },
+    {
+      "id": "SRPJ_000662",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000663",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000664",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle used directly in attack or pursuit",
+      "note": null,
+      "decisions": [
+        "vehicle used directly in attack or pursuit"
+      ]
+    },
+    {
+      "id": "SRPJ_000665",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000666",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000667",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000668",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000669",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000670",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": "Four taxi drivers. Summary is not one identifiable taxi.",
+      "decisions": [
+        "taxi or hired transport directly targeted",
+        "role_only SYN-VEH-98E570A6753D"
+      ]
+    },
+    {
+      "id": "SRPJ_000671",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Huang rides at interception, Fang rides during later escape.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "driver SYN-VEH-58BED8DABC82 黄某"
+      ]
+    },
+    {
+      "id": "SRPJ_000672",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000673",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000674",
+      "status": "hold_classification",
+      "transport": "hold: mixed episodes require class adjudication",
+      "note": null,
+      "decisions": [
+        "hold: mixed episodes require class adjudication",
+        "omit inconsistent birth date 池某; no inferred source age"
+      ]
+    },
+    {
+      "id": "SRPJ_000675",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000676",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000677",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle or vehicle equipment targeted",
+      "note": null,
+      "decisions": [
+        "vehicle or vehicle equipment targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000678",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000679",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000680",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000681",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted",
+        "driver SYN-VEH-65D03D010F21 谢某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000682",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000683",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000684",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000685",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000686",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Repeated unplated car description. Avoid counting a new car from repetition.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "no displayed plate SYN-VEH-64BC02B8CBB4",
+        "no displayed plate SYN-VEH-5B8F92CD1A7B"
+      ]
+    },
+    {
+      "id": "SRPJ_000687",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted",
+        "driver SYN-VEH-A04EFA949D13 张某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000688",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000689",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle used directly in attack or pursuit",
+      "note": null,
+      "decisions": [
+        "vehicle used directly in attack or pursuit"
+      ]
+    },
+    {
+      "id": "SRPJ_000690",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000691",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000692",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000693",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted",
+        "driver SYN-VEH-8614AE470CE9 李某"
+      ]
+    },
+    {
+      "id": "SRPJ_000694",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000695",
+      "status": "hold_classification",
+      "transport": "hold: mixed episodes require class adjudication",
+      "note": null,
+      "decisions": [
+        "hold: mixed episodes require class adjudication"
+      ]
+    },
+    {
+      "id": "SRPJ_000696",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000697",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "passenger dispute or forced transport",
+      "note": "Peng originally drove taxi. Liu later drove it after assault.",
+      "decisions": [
+        "passenger dispute or forced transport",
+        "driver SYN-VEH-D5524F68B513 刘某某"
+      ]
+    },
+    {
+      "id": "SRPJ_000698",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle used directly in attack or pursuit",
+      "note": null,
+      "decisions": [
+        "vehicle used directly in attack or pursuit"
+      ]
+    },
+    {
+      "id": "SRPJ_000699",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000700",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000701",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000702",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000703",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000705",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle collision or assault during flight",
+      "note": null,
+      "decisions": [
+        "vehicle collision or assault during flight"
+      ]
+    },
+    {
+      "id": "SRPJ_000706",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000707",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Seven people split across three motorcycles.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "role_only SYN-VEH-7D3DC866BA23"
+      ]
+    },
+    {
+      "id": "SRPJ_000708",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle collision or assault during flight",
+      "note": null,
+      "decisions": [
+        "vehicle collision or assault during flight"
+      ]
+    },
+    {
+      "id": "SRPJ_000709",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "passenger dispute or forced transport",
+      "note": null,
+      "decisions": [
+        "passenger dispute or forced transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000710",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000711",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "interference with driver or vehicle in motion",
+      "note": null,
+      "decisions": [
+        "interference with driver or vehicle in motion"
+      ]
+    },
+    {
+      "id": "SRPJ_000712",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000713",
+      "status": "reviewed_for_flagged_issue",
+      "transport": null,
+      "note": "Yu passenger, Zou driver, Bao conductor.",
+      "decisions": [
+        "driver SYN-VEH-V9-830EE782C3C7 邹某"
+      ]
+    },
+    {
+      "id": "SRPJ_000714",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000715",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000716",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000717",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000718",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders",
+        "omit inconsistent birth date 池某; no inferred source age"
+      ]
+    },
+    {
+      "id": "SRPJ_000719",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000720",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders",
+        "no displayed plate SYN-VEH-52DCDF8FEA42"
+      ]
+    },
+    {
+      "id": "SRPJ_000721",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle or vehicle equipment targeted",
+      "note": null,
+      "decisions": [
+        "vehicle or vehicle equipment targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000722",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000723",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle or vehicle equipment targeted",
+      "note": null,
+      "decisions": [
+        "vehicle or vehicle equipment targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000724",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle collision or assault during flight",
+      "note": null,
+      "decisions": [
+        "vehicle collision or assault during flight"
+      ]
+    },
+    {
+      "id": "SRPJ_000725",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000726",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000727",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000728",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "passenger dispute or forced transport",
+      "note": null,
+      "decisions": [
+        "passenger dispute or forced transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000729",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000730",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000731",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000732",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000733",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000734",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000735",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Group attempted to stop an electric rider. No sole operator in first event.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "role_only SYN-VEH-299260978E7D"
+      ]
+    },
+    {
+      "id": "SRPJ_000736",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000737",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000738",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000739",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000740",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000741",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "targeted drivers or occupants during road journeys",
+      "note": null,
+      "decisions": [
+        "targeted drivers or occupants during road journeys"
+      ]
+    },
+    {
+      "id": "SRPJ_000742",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000743",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000744",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000745",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Multiple participants, no unique motorcycle operator.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "role_only SYN-VEH-D40F483BCF7C"
+      ]
+    },
+    {
+      "id": "SRPJ_000746",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000747",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000748",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000749",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "passenger dispute or forced transport",
+      "note": null,
+      "decisions": [
+        "passenger dispute or forced transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000750",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Spouses together, individual driver not established.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "no displayed plate SYN-VEH-V9-C160A23E3E19",
+        "role_only SYN-VEH-V9-D86937B10917"
+      ]
+    },
+    {
+      "id": "SRPJ_000751",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000752",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000753",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000754",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000755",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000756",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000757",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "bus crew or travellers targeted in transit",
+      "note": null,
+      "decisions": [
+        "bus crew or travellers targeted in transit"
+      ]
+    },
+    {
+      "id": "SRPJ_000758",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000759",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000760",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000761",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000762",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "staged road incident and forced stop",
+      "note": "Intercepted truck driver distinct from pursuing group.",
+      "decisions": [
+        "staged road incident and forced stop",
+        "role_only SYN-VEH-72FB0A96C440"
+      ]
+    },
+    {
+      "id": "SRPJ_000763",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "targeted drivers or occupants during road journeys",
+      "note": null,
+      "decisions": [
+        "targeted drivers or occupants during road journeys"
+      ]
+    },
+    {
+      "id": "SRPJ_000764",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000765",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders",
+        "driver SYN-VEH-EB27F240CB9D 徐某"
+      ]
+    },
+    {
+      "id": "SRPJ_000766",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle used directly in attack or pursuit",
+      "note": null,
+      "decisions": [
+        "vehicle used directly in attack or pursuit",
+        "no displayed plate SYN-VEH-67F53F5C5D59"
+      ]
+    },
+    {
+      "id": "SRPJ_000767",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": "Two people escaped in stolen taxi, driver not isolated.",
+      "decisions": [
+        "taxi or hired transport directly targeted",
+        "role_only SYN-VEH-0A258AAF5958"
+      ]
+    },
+    {
+      "id": "SRPJ_000768",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Zhao rode at approach, Liu at escape.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "driver SYN-VEH-0A3977BBB4F8 赵某"
+      ]
+    },
+    {
+      "id": "SRPJ_000769",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000770",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Multiple truck drivers across events.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "role_only SYN-VEH-ED86CCAAD52E"
+      ]
+    },
+    {
+      "id": "SRPJ_000771",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000772",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000773",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000774",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000775",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": null,
+      "decisions": [
+        "taxi or hired transport directly targeted"
+      ]
+    },
+    {
+      "id": "SRPJ_000776",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000777",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": null,
+      "decisions": [
+        "hold: incidental location or transport"
+      ]
+    },
+    {
+      "id": "SRPJ_000778",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "vehicle used directly in attack or pursuit",
+      "note": "Shared motorcycle, no unique operator.",
+      "decisions": [
+        "vehicle used directly in attack or pursuit",
+        "role_only SYN-VEH-F0EECCFD7606"
+      ]
+    },
+    {
+      "id": "SRPJ_000779",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000781",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "taxi or hired transport directly targeted",
+      "note": "Planning reference is not one taxi. Zhang 2 rode unplated bike. Liu and Lu separate fares.",
+      "decisions": [
+        "taxi or hired transport directly targeted",
+        "role_only SYN-VEH-DE67416445DB",
+        "no displayed plate SYN-VEH-AC8F2A12DF58"
+      ]
+    },
+    {
+      "id": "SRPJ_000782",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000783",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000784",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000785",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000786",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000787",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000788",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "targeted drivers or occupants during road journeys",
+      "note": null,
+      "decisions": [
+        "targeted drivers or occupants during road journeys"
+      ]
+    },
+    {
+      "id": "SRPJ_000789",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000790",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders",
+        "no displayed plate SYN-VEH-F6A9E9ADCE71"
+      ]
+    },
+    {
+      "id": "SRPJ_000791",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000793",
+      "status": "hold_classification",
+      "transport": "hold: incidental location or transport",
+      "note": "Passing driver intervened only. Under 14 is an upper bound. No driver or vehicle assignment.",
+      "decisions": [
+        "unprofiled_source_vehicle_lock Passing driver intervened only. Under 14 is an upper bound. No driver or vehicle assignment.",
+        "hold: incidental location or transport",
+        "source_age Passing driver intervened only. Under 14 is an upper bound. No driver or vehicle assignment.",
+        "source_age Passing driver intervened only. Under 14 is an upper bound. No driver or vehicle assignment.",
+        "source_age Passing driver intervened only. Under 14 is an upper bound. No driver or vehicle assignment."
+      ]
+    },
+    {
+      "id": "SRPJ_000795",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Truck targeted, no unique driver profile.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "role_only SYN-VEH-EEAFFA14C1A2"
+      ]
+    },
+    {
+      "id": "SRPJ_000796",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000797",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": "Four riders, no sole operator. Preserve separate truck encounters.",
+      "decisions": [
+        "road interception of vehicles or riders",
+        "role_only SYN-VEH-87B84EF495CE"
+      ]
+    },
+    {
+      "id": "SRPJ_000798",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000799",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    },
+    {
+      "id": "SRPJ_000800",
+      "status": "reviewed_for_flagged_issue",
+      "transport": "road interception of vehicles or riders",
+      "note": null,
+      "decisions": [
+        "road interception of vehicles or riders"
+      ]
+    }
+  ]
+}

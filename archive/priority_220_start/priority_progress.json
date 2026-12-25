@@ -1,0 +1,606 @@
+{
+  "log": [
+    {
+      "id": "SR_000009",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000014",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000016",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000019",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000023",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000033",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000035",
+      "note": "Injury cue in statutory wording."
+    },
+    {
+      "id": "SR_000037",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000045",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000058",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000066",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000068",
+      "note": "Negative screen."
+    },
+    {
+      "id": "SR_000071",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000077",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000082",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000092",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000093",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000098",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000106",
+      "note": "Injury cue in statutory wording."
+    },
+    {
+      "id": "SR_000110",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000111",
+      "note": "Two fatalities. Earlier fall does not add another casualty."
+    },
+    {
+      "id": "SR_000113",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000117",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000126",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000154",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000155",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000163",
+      "note": "Earlier injury evidence superseded by death in hospital."
+    },
+    {
+      "id": "SR_000171",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000186",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000196",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000199",
+      "note": "Injury followed by death. Do not double count."
+    },
+    {
+      "id": "SR_000219",
+      "note": "Later tip concerning another person, not drug use by driver."
+    },
+    {
+      "id": "SR_000229",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "SR_000237",
+      "note": "Second rider travelling against traffic; first rider blood result. Reconsider category."
+    },
+    {
+      "id": "SR_000285",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "SR_000325",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "SR_000327",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "SR_000396",
+      "note": "Test documentation alone does not establish a positive result."
+    },
+    {
+      "id": "BOTH_000208",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000247",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000815",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000266",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000823",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000508",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000525",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000542",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000551",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000976",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000998",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000652",
+      "note": "Rebuilt incident sequence; review secondary details."
+    },
+    {
+      "id": "BOTH_000308",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000331",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000349",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000418",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000489",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000515",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000618",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000871",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000888",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000889",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000896",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000941",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000955",
+      "note": "Rebuilt narrative from Chinese packet and localized profiles. Initial flags retained for comparison."
+    },
+    {
+      "id": "BOTH_000211",
+      "note": "حادث مرور أعقبته مقاومة أعوان الأمن"
+    },
+    {
+      "id": "BOTH_000218",
+      "note": "حادث على الطريق السيار أعقبه اعتراض مركبات"
+    },
+    {
+      "id": "BOTH_000808",
+      "note": "اصطدام دراجة نارية كهربائية بدراجة هوائية"
+    },
+    {
+      "id": "BOTH_000292",
+      "note": "اصطدام دراجة نارية بسيارة أعقبه اعتداء على سائقها وعونين"
+    },
+    {
+      "id": "BOTH_000302",
+      "note": "حادث مرور أعقبه اعتداء على عونين أثناء محاولة رفع السيارة"
+    },
+    {
+      "id": "BOTH_000305",
+      "note": "احتكاك بسيارة متوقفة عند إشارة حمراء متبوع بالفرار"
+    },
+    {
+      "id": "BOTH_000339",
+      "note": "الاعتداء على عونين أثناء أخذ عينة دم"
+    },
+    {
+      "id": "BOTH_000358",
+      "note": "الاعتداء على أعوان أثناء التحقق من بلاغ عن سرقة"
+    },
+    {
+      "id": "BOTH_000067",
+      "note": "حادث مرور مميت أعقبه ادعاء شخص آخر قيادة المركبة (01 وفاة)"
+    },
+    {
+      "id": "BOTH_000190",
+      "note": "دهس راجلين على ممر المشاة والفرار (01 متوفى + 01 جريح)"
+    },
+    {
+      "id": "BOTH_000605",
+      "note": "بناء غير مرخص يهدد سلامة جسر بالطريق السيار"
+    },
+    {
+      "id": "BOTH_000608",
+      "note": "تخريب تجهيزات الطريق السيار لتسهيل تهريب سلع مجمدة"
+    },
+    {
+      "id": "BOTH_000636",
+      "note": "حفر الطريق العام دون ترخيص وتعريض حركة المرور للخطر"
+    },
+    {
+      "id": "BOTH_000637",
+      "note": "سرقة كابلات اللوحات الإلكترونية بالطريق السيار"
+    },
+    {
+      "id": "BOTH_000645",
+      "note": "تعطيل إشارات المرور بمفترق طرق في أربع مناسبات"
+    },
+    {
+      "id": "BOTH_000638",
+      "note": "التخريب المتكرر لسيارة إثر خلاف مروري"
+    },
+    {
+      "id": "BOTH_000646",
+      "note": "التهديد بإحراق حافلة داخل محطة نقل المسافرين"
+    },
+    {
+      "id": "BOTH_000649",
+      "note": "إتلاف إطارات ثلاث شاحنات لنقل الحجارة"
+    },
+    {
+      "id": "BOTH_000656",
+      "note": "تخريب سيارة أدى إلى توقف محركها أثناء السير"
+    },
+    {
+      "id": "BOTH_000657",
+      "note": "ابتزاز ناقلي الأخشاب وإتلاف إطارات الشاحنات"
+    },
+    {
+      "id": "BOTH_000633",
+      "note": "الاعتداء على سائقة حافلة أثناء السير على الطريق السيار"
+    },
+    {
+      "id": "BOTH_000640",
+      "note": "اعتداء راكب على سائق حافلة بسبب ثمن التذكرة"
+    },
+    {
+      "id": "BOTH_000641",
+      "note": "اصطدام حافلة بالحاجز الفاصل للطريق"
+    },
+    {
+      "id": "BOTH_000650",
+      "note": "منازعة سائق حافلة على المقود بالطريق السيار"
+    },
+    {
+      "id": "BOTH_000653",
+      "note": "اعتداء على سائق حافلة عقب اعتراض مستعملي الطريق"
+    },
+    {
+      "id": "BOTH_000655",
+      "note": "انحراف حافلة نحو الرصيف (02 جريحان)"
+    },
+    {
+      "id": "BOTH_000663",
+      "note": "اصطدام حافلة بحافة الرصيف وإصابة عدد من الركاب"
+    },
+    {
+      "id": "BOTH_000665",
+      "note": "انحراف حافلة واصطدامها بشجرتين (04 جرحى)"
+    },
+    {
+      "id": "BOTH_000699",
+      "note": "انحراف مركبة ووفاة عامل نظافة (01 متوفى)"
+    },
+    {
+      "id": "BOTH_000702",
+      "note": "توقف مفاجئ لحافلة ليلية وإصابة راكب (01 جريح)"
+    },
+    {
+      "id": "BOTH_000710",
+      "note": "تعريض ركاب حافلة للخطر أثناء السير على الطريق السيار"
+    },
+    {
+      "id": "BOTH_000711",
+      "note": "انحراف سيارة أجرة وصعودها على الرصيف (03 جرحى)"
+    }
+  ],
+  "remaining_high": [
+    "BOTH_001235",
+    "BOTH_000033",
+    "BOTH_000043",
+    "BOTH_000102",
+    "BOTH_000404",
+    "BOTH_000432",
+    "BOTH_000451",
+    "BOTH_000510",
+    "BOTH_000555",
+    "BOTH_000561",
+    "BOTH_000583",
+    "BOTH_000601",
+    "BOTH_000604",
+    "BOTH_000851",
+    "BOTH_000852",
+    "BOTH_000853",
+    "BOTH_000860",
+    "BOTH_000865",
+    "BOTH_000620",
+    "BOTH_000629",
+    "BOTH_000878",
+    "BOTH_000880",
+    "BOTH_000881",
+    "BOTH_000882",
+    "BOTH_000643",
+    "BOTH_000884",
+    "BOTH_000886",
+    "BOTH_000892",
+    "BOTH_000894",
+    "BOTH_000895",
+    "BOTH_000658",
+    "BOTH_000899",
+    "BOTH_000903",
+    "BOTH_000906",
+    "BOTH_000907",
+    "BOTH_000908",
+    "BOTH_000916",
+    "BOTH_000918",
+    "BOTH_000924",
+    "BOTH_000928",
+    "BOTH_000929",
+    "BOTH_000931",
+    "BOTH_000936",
+    "BOTH_000937",
+    "BOTH_000938",
+    "BOTH_000939",
+    "BOTH_000706",
+    "BOTH_000942",
+    "BOTH_000943",
+    "BOTH_000944",
+    "BOTH_000947",
+    "BOTH_000948",
+    "BOTH_000949",
+    "BOTH_000950",
+    "BOTH_000951",
+    "BOTH_000952",
+    "BOTH_000953",
+    "BOTH_000954",
+    "BOTH_000956",
+    "BOTH_000959",
+    "BOTH_000962",
+    "BOTH_000963",
+    "BOTH_000964",
+    "BOTH_000966",
+    "BOTH_000969",
+    "BOTH_000991",
+    "BOTH_001010",
+    "BOTH_001014",
+    "BOTH_001019",
+    "BOTH_000793",
+    "BOTH_000794",
+    "BOTH_001022",
+    "BOTH_000034",
+    "BOTH_000238",
+    "BOTH_000252",
+    "BOTH_000275",
+    "BOTH_000301",
+    "BOTH_000347",
+    "BOTH_000391",
+    "BOTH_000407",
+    "BOTH_000603",
+    "BOTH_000607",
+    "BOTH_000610",
+    "BOTH_000612",
+    "BOTH_000613",
+    "BOTH_000614",
+    "BOTH_000615",
+    "BOTH_000616",
+    "BOTH_000617",
+    "BOTH_000619",
+    "BOTH_000623",
+    "BOTH_000625",
+    "BOTH_000626",
+    "BOTH_000628",
+    "BOTH_000632",
+    "BOTH_000634",
+    "BOTH_000635",
+    "BOTH_000639",
+    "BOTH_000642",
+    "BOTH_000644",
+    "BOTH_000648",
+    "BOTH_000651",
+    "BOTH_000654",
+    "BOTH_000660",
+    "BOTH_000661",
+    "BOTH_000662",
+    "BOTH_000664",
+    "BOTH_000666",
+    "BOTH_000667",
+    "BOTH_000668",
+    "BOTH_000669",
+    "BOTH_000670",
+    "BOTH_000671",
+    "BOTH_000672",
+    "BOTH_000673",
+    "BOTH_000674",
+    "BOTH_000675",
+    "BOTH_000676",
+    "BOTH_000677",
+    "BOTH_000678",
+    "BOTH_000679",
+    "BOTH_000680",
+    "BOTH_000681",
+    "BOTH_000682",
+    "BOTH_000683",
+    "BOTH_000686",
+    "BOTH_000687",
+    "BOTH_000688",
+    "BOTH_000689",
+    "BOTH_000690",
+    "BOTH_000691",
+    "BOTH_000692",
+    "BOTH_000693",
+    "BOTH_000694",
+    "BOTH_000695",
+    "BOTH_000698",
+    "BOTH_000700",
+    "BOTH_000701",
+    "BOTH_000703",
+    "BOTH_000704",
+    "BOTH_000705",
+    "BOTH_000707",
+    "BOTH_000708",
+    "BOTH_000709",
+    "BOTH_000712",
+    "BOTH_000713",
+    "BOTH_000714",
+    "BOTH_000716",
+    "BOTH_000717",
+    "BOTH_000718",
+    "BOTH_000719",
+    "BOTH_000720",
+    "BOTH_000721",
+    "BOTH_000722",
+    "BOTH_000723",
+    "BOTH_000724",
+    "BOTH_000725",
+    "BOTH_000726",
+    "BOTH_000727",
+    "BOTH_000729",
+    "BOTH_000730",
+    "BOTH_000731",
+    "BOTH_000732",
+    "BOTH_000735",
+    "BOTH_000736",
+    "BOTH_000737",
+    "BOTH_000738",
+    "BOTH_000739",
+    "BOTH_000740",
+    "BOTH_000741",
+    "BOTH_000743",
+    "BOTH_000744",
+    "BOTH_000745",
+    "BOTH_000746",
+    "BOTH_000747",
+    "BOTH_000748",
+    "BOTH_000749",
+    "BOTH_000750",
+    "BOTH_000751",
+    "BOTH_000752",
+    "BOTH_000753",
+    "BOTH_000754",
+    "BOTH_000755",
+    "BOTH_000756",
+    "BOTH_000757",
+    "BOTH_000758",
+    "BOTH_000760",
+    "BOTH_000761",
+    "BOTH_000762",
+    "BOTH_000764",
+    "BOTH_000765",
+    "BOTH_000766",
+    "BOTH_000767",
+    "BOTH_000768",
+    "BOTH_000769",
+    "BOTH_000770",
+    "BOTH_000772",
+    "BOTH_000773",
+    "BOTH_000774",
+    "BOTH_000775",
+    "BOTH_000776",
+    "BOTH_000778",
+    "BOTH_000779",
+    "BOTH_000781",
+    "BOTH_000782",
+    "BOTH_000783",
+    "BOTH_000784",
+    "BOTH_000785",
+    "BOTH_000787",
+    "BOTH_000788",
+    "BOTH_000789",
+    "BOTH_000790",
+    "BOTH_000791",
+    "BOTH_000795",
+    "BOTH_000796",
+    "BOTH_000797",
+    "BOTH_000798",
+    "BOTH_000799",
+    "BOTH_000800",
+    "BOTH_000763"
+  ]
+}

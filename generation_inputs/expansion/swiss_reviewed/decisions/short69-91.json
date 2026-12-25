@@ -1,0 +1,308 @@
+{
+ "334": {
+  "id": "SR_CH_9eb750ad84a1872c",
+  "p": "A f driver;other m injured_motorcyclist",
+  "note": "Police report red signal and minor injury. Category B since 1986. C licence procedure.",
+  "spans": [
+   [
+    11,
+    369
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "334.A": 51
+  }
+ },
+ "340": {
+  "id": "SR_CH_a298177c1e69ba39",
+  "p": "A m42 injured_pedestrian;other u truck_driver",
+  "note": "Aug 29 incident, Sep 25 notice. Exited disabled van, right mirror at approx 85 threw him into lane. Discharged next day. C compensation.",
+  "spans": [
+   [
+    325,
+    962
+   ]
+  ],
+  "profile": {
+   "340.A": {
+    "birth_year": 1968,
+    "profession": "مسير شركة لصناعة النوافذ"
+   }
+  }
+ },
+ "381": {
+  "id": "SR_CH_be0fbb66fd2f2db1",
+  "p": "D m25 injured_skater_then_driver;first u car_driver;second u oncoming_driver",
+  "note": "2000 inline skater right tibia, 2004 driver right knee. C later left knee disputed. Hold for separate accident inputs. Ages refer to first.",
+  "spans": [
+   [
+    16,
+    695
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true,
+  "profile": {
+   "381.D": {
+    "birth_year": 1974,
+    "profession": "عامل طلاء"
+   }
+  }
+ },
+ "521": {
+  "id": "PJ_CH_104c895f623499ee",
+  "p": "A m suspect;B u co_participant",
+  "note": "Two premises. Stairwell window first only. Restore second amount 19641.90 CHF. C cross-appeals.",
+  "spans": [
+   [
+    977,
+    1378
+   ]
+  ]
+ },
+ "541": {
+  "id": "PJ_CH_197663868da77040",
+  "p": "X m suspect;A u wallet_owner;B u jacket_owner",
+  "note": "Wallet CHF 50 with CHF 20–70, jacket CHF 235 from different person. No drug event details. C appeal.",
+  "spans": [
+   [
+    16,
+    229
+   ]
+  ]
+ },
+ "584": {
+  "id": "PJ_CH_32df39e33acbd79a",
+  "p": "X m suspect_driver;former f former_partner_victim",
+  "note": "Initial restraint, two slaps in transit, SIM removed at rest area. Re-entry requested, refusal to go home then left in village. B impaired driving unlinked. C disputes confinement.",
+  "spans": [
+   [
+    16,
+    951
+   ]
+  ]
+ },
+ "645": {
+  "id": "PJ_CH_53abd3cbb20f73ff",
+  "p": "A m grower_shopkeeper;customers u private_buyers;traders u commercial_buyers",
+  "note": "Remove repeated paragraph. Cultivation 1999 to Jun 2004, shop from Apr 2001. C disputes findings.",
+  "spans": [
+   [
+    527,
+    944
+   ]
+  ],
+  "profile": {
+   "645.A": {
+    "profession": "صاحب محل"
+   }
+  }
+ },
+ "670": {
+  "id": "PJ_CH_623290aba72fe9ea",
+  "p": "X m suspect;guardian f injured_appointed_guardian",
+  "note": "Social service office, repeated head strikes against wall and choking. Regional service A is an institution. C conditional release.",
+  "spans": [
+   [
+    16,
+    404
+   ]
+  ]
+ },
+ "671": {
+  "id": "PJ_CH_624595a404da17d3",
+  "p": "X m planner_and_document_lender;Y m armed_attacker;manager m threatened_manager;other u alleged_associate;guards u two_border_officers",
+  "note": "X withdrew, Y attempted alone, no loss or injury. Restore Aug 2008 Y statement, ID misuse and arrest. No vehicle specified at border. C contested.",
+  "spans": [
+   [
+    21,
+    1429
+   ]
+  ]
+ },
+ "677": {
+  "id": "PJ_CH_65316d6af15adab8",
+  "p": "A m24 suspect;officers u responding_officers",
+  "note": "Restore ear mark and two swabs, mixed profile July 2012 and major profile identification May 2016. C contests mechanism of deposition.",
+  "spans": [
+   [
+    749,
+    1627
+   ]
+  ],
+  "profile": {
+   "677.A": {
+    "birth_year": 1987
+   }
+  }
+ },
+ "709": {
+  "id": "PJ_CH_73c0cd9ea27fe027",
+  "p": "X m suspect;Y f partner_victim",
+  "note": "Key taken and forced into own flat. Add later unfounded counterclaim in August, do not reverse roles. No C.",
+  "spans": [
+   [
+    29,
+    862
+   ]
+  ]
+ },
+ "712": {
+  "id": "PJ_CH_766c7fa46b21abc4",
+  "p": "X m injured_neighbor;Y m visitor;brother m brother_of_Y;A u host;B m host_attacker",
+  "note": "B kicked and punched, then Y reportedly struck face outside flat. Add alleged injuries without assigning them to Y given C. No entry inferred.",
+  "spans": [
+   [
+    16,
+    739
+   ]
+  ]
+ },
+ "733": {
+  "id": "PJ_CH_838a4225c97509de",
+  "p": "X m suspect;Y f cohabiting_partner_victim",
+  "note": "Aug 19 threats with bread knife, neck compression 20–30s. No confirmed unconsciousness. Aug 20 written threat. C appeal.",
+  "spans": [
+   [
+    16,
+    851
+   ]
+  ]
+ },
+ "744": {
+  "id": "PJ_CH_8a10e96c69c38218",
+  "p": "X m suspect;A f victim_and_club_worker;supplier m club_operator",
+  "note": "Restore repeated assault allegations. February work arrangement before spring allegations. CHF 1800 split 1000/800 then common fund. Alternative commission. C disputed.",
+  "spans": [
+   [
+    16,
+    816
+   ]
+  ],
+  "kind": "alleged_partner_abuse_and_exploitation"
+ },
+ "795": {
+  "id": "PJ_CH_a4607132815ece3c",
+  "p": "X m suspect;others u associates",
+  "note": "Burglary, vacuum machines, theft from cars, two small cannabis deals, repeated card misuse. C disputes some acts. No traffic link.",
+  "spans": [
+   [
+    394,
+    740
+   ]
+  ]
+ },
+ "815": {
+  "id": "PJ_CH_ae6575fcb03ba70d",
+  "p": "A.X f organizer_and_seller;B.X m father_courier;C m original_organizer;others u other_carriers;buyers u buyers",
+  "note": "Restore prior deliveries from Sep 2005. Temporary control during C absence. Three kg part of approx 40 kg, no road check. No C section.",
+  "spans": [
+   [
+    719,
+    1545
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "815.A.X": 27,
+   "815.B.X": 56
+  }
+ },
+ "846": {
+  "id": "PJ_CH_bb03f1488449613a",
+  "p": "A.X m suspect_father;B.X f victim_mother;C.X v infant_daughter;family u threatened_relatives",
+  "note": "Five-month-old daughter at first threat. Three August dates then daily to early November. Threats through April 2010. Separate Oct 2010 impaired driving and blood refusal excluded. C sentencing.",
+  "spans": [
+   [
+    548,
+    1639
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "846.C.X": {
+    "age_months": 5
+   },
+   "846.A.X": {
+    "children_minimum": 1
+   },
+   "846.B.X": {
+    "children_minimum": 1
+   }
+  }
+ },
+ "856": {
+  "id": "PJ_CH_be8dab18cd83a217",
+  "p": "X m suspect;A f deceased_victim;I m husband_reference",
+  "note": "Entry by pretext, assault, search for cash and valuables, sexual act before death. Other cases separate. C husband compensation.",
+  "spans": [
+   [
+    10,
+    532
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "856.A": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "860": {
+  "id": "PJ_CH_c0a324f2d987d437",
+  "p": "X m suspect_passenger;C u both_burglaries;B u second_burglary;E u second_burglary",
+  "note": "Two shopping centres. X passenger directing route on second. Restore cents of CHF 70881.80. No driver attribution or extra participant from verdict. C contested.",
+  "spans": [
+   [
+    1097,
+    1867
+   ]
+  ]
+ },
+ "895": {
+  "id": "PJ_CH_db4367717dd0b1a4",
+  "p": "Y m suspect;B u first_victim;one u first_accomplice;group u five_later_accomplices;couple u villa_owners;mother f mother_of_owner;staff1 f victim_employee;staff2 f victim_employee;guard m security_guard",
+  "note": "Two burglaries, six in second. Two workers assaulted, mother restrained. Safe dislodged, removal interrupted, lighter stolen. Guard detained one other. C sentence.",
+  "spans": [
+   [
+    721,
+    1662
+   ]
+  ]
+ },
+ "903": {
+  "id": "PJ_CH_e2bd76b76d1bbdc4",
+  "p": "X m husband_suspect;wife f victim;caller u caller",
+  "note": "Add Apr 22 assault, alleged affair unverified. May 1, next night, May 2 withdrawal 5000 CHF and May 5 distinct. C sentence.",
+  "spans": [
+   [
+    10,
+    1120
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "903.X": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "919": {
+  "id": "PJ_CH_ebaa371478a7e969",
+  "p": "X m intermediary_phone_owner;A m buyer_and_depositor;B m supplier;C u intermediary",
+  "note": "Nine purchases, B first two deliveries, C or X intermediaries. Restore payment, 500 g market, 2.9 kg stored including 1.7 by A. C disputed.",
+  "spans": [
+   [
+    562,
+    1526
+   ]
+  ]
+ }
+}

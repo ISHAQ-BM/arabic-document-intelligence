@@ -1,0 +1,174 @@
+{
+ "362": {
+  "id": "SR_CH_b22727a426e7927b",
+  "p": "P m53 injured_driver;other m driver;doctor u hospital_doctor",
+  "note": "Restore two-day admission, right fourth metacarpal fracture, concussion and left arm and chest contusions. C later treatment dispute.",
+  "spans": [
+   [
+    319,
+    809
+   ]
+  ],
+  "profile": {
+   "362.P": {
+    "birth_year": 1935,
+    "profession": "موظف بالبريد"
+   }
+  }
+ },
+ "396": {
+  "id": "SR_CH_c8d7410360371b26",
+  "p": "N m37 driver;other u oncoming_driver;A m treating_doctor",
+  "note": "Restore belt and posture, pain, no injuries reported by police vs diagnosis next day. No assumption of long-term effects. C benefits.",
+  "spans": [
+   [
+    270,
+    1058
+   ]
+  ],
+  "profile": {
+   "396.N": {
+    "birth_year": 1957,
+    "profession": "مدير تقني"
+   }
+  }
+ },
+ "400": {
+  "id": "SR_CH_cb73fb5417f2607f",
+  "p": "L f51 injured_driver;rear m rear_driver;lead u signaling_driver;husband m transported_wife;T m treating_doctor",
+  "note": "Rear speed about 60. Fell against door after exiting. Husband transported. Remove later degenerative findings not caused by impact. C benefits.",
+  "spans": [
+   [
+    192,
+    1187
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "400.L": {
+    "birth_year": 1951,
+    "profession": "مساعدة استشفائية",
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "534": {
+  "id": "PJ_CH_1481c0af2ff3ceca",
+  "p": "F.X b15 teenage_shooter;G.M b deceased_friend;H.N u friend_present;I.O u friend_present;J.X u parent;A.X m father;C.Z m club_president;B.Y m range_supervisor",
+  "note": "G handled rifle, F took it back and pointed, intent not established. Model 90 distinct from father’s 57. One of five October rounds retained. Restore storage context. C adults’ appeals.",
+  "spans": [
+   [
+    23,
+    1112
+   ],
+   [
+    4302,
+    4635
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "534.A.X": 44
+  }
+ },
+ "539": {
+  "id": "PJ_CH_17e1ae39e30d8b79",
+  "p": "X m30 suspected_accountant;K m administrator;L m injured_replacement;G.Y m deceased_successor;M u witness;partner f alibi_contact",
+  "note": "Replace unrelated 1987 juvenile history with accounting case, attack on L (shoe trace not conclusive attribution), March 2002 death of G.Y and evidence once. Inscription misleading. X denies acts, age at homicide. C challenges evidence.",
+  "spans": [
+   [
+    1718,
+    4941
+   ],
+   [
+    4973,
+    4997
+   ],
+   [
+    5107,
+    5670
+   ],
+   [
+    5815,
+    6316
+   ]
+  ],
+  "cat": "PJ",
+  "kind": "homicide_and_accounting_fraud",
+  "profile": {
+   "539.X": {
+    "birth_year": 1971,
+    "profession": "محاسب"
+   },
+   "539.L": {
+    "profession": "محاسب"
+   },
+   "539.G.Y": {
+    "profession": "محاسب"
+   }
+  }
+ },
+ "707": {
+  "id": "PJ_CH_724b5a66d7c8cc78",
+  "p": "Y m20 suspect;M m assaulted_inspector;N u injured_inspector;B m co_suspect;A b co_suspect;O m19 passenger_victim",
+  "note": "Restore May 18 ticket inspection and May 20 phone episode. June 1 recorded separately in PJ_CH_9e88561e5254650c. O born Jan 1984. C sentence.",
+  "spans": [
+   [
+    3855,
+    4958
+   ]
+  ],
+  "profile": {
+   "707.Y": {
+    "birth_year": 1982
+   }
+  },
+  "kind": "train_assaults_and_phone_theft",
+  "ages": {
+   "707.B": 24
+  }
+ },
+ "727": {
+  "id": "PJ_CH_824a6e7402ce2e00",
+  "p": "A m post_author;users u commenters;reporter m journalist;D u reporting_party;E u reporting_party",
+  "note": "Shooting is quoted news only. Focus on public posts, reactions, denial of incitement and complaints. No implication A present at shooting. C appeal.",
+  "spans": [
+   [
+    3457,
+    3656
+   ],
+   [
+    5917,
+    8063
+   ]
+  ],
+  "cat": "PJ",
+  "kind": "reported_online_incitement",
+  "ages": {
+   "727.A": 52
+  },
+  "profile": {
+   "727.A": {
+    "profession": "محام"
+   }
+  }
+ },
+ "781": {
+  "id": "PJ_CH_9cde56fa08e30713",
+  "p": "X m suspect;A m intended_buyer_knife_provider;B m injured_bystander",
+  "note": "Two phases near bus stop, six wounds, cardiac surgery. No confirmed sale or bag seizure. C recurrence assessment, D prison incidents unrelated.",
+  "spans": [
+   [
+    1568,
+    3546
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "781.X": 24
+  }
+ }
+}

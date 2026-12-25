@@ -1,0 +1,198 @@
+{
+ "193": {
+  "id": "SR_CH_48ca5bec1522357f",
+  "p": "X m car_driver;A u semi_driver",
+  "note": "Two lanes split into three. Truck from right already partly in middle, car moved from left to middle, sideswipe before light. C disputes.",
+  "spans": [
+   [
+    16,
+    734
+   ]
+  ]
+ },
+ "194": {
+  "id": "SR_CH_49aa556c336923b9",
+  "p": "C f40 injured_driver;other u other_driver;G m treating_doctor",
+  "note": "Front right impact March 10, treatment March 18 for left back pain. X-ray negative for visible trauma. Amputation in 1974, later fall and disputed spinal findings excluded. C benefits.",
+  "spans": [
+   [
+    10,
+    533
+   ],
+   [
+    613,
+    704
+   ],
+   [
+    847,
+    983
+   ]
+  ],
+  "profile": {
+   "194.C": {
+    "birth_year": 1963
+   }
+  }
+ },
+ "195": {
+  "id": "SR_CH_49c1b082bbbf6709",
+  "p": "Y f turning_driver;X m following_driver",
+  "note": "Y looked twice at 80 and 42 m. Right signal but left turn as X avoided her. Impact left lane. C appeal.",
+  "spans": [
+   [
+    681,
+    1450
+   ]
+  ]
+ },
+ "196": {
+  "id": "SR_CH_4b1046c65169b0c3",
+  "p": "X f19 driver;F v front_passenger_friend;H m deceased_motorcyclist;other u lead_driver",
+  "note": "Rider fell then struck central barriers. Sliding bike struck bumper and left rear wheel. Rider died on site. C contests.",
+  "spans": [
+   [
+    517,
+    1797
+   ]
+  ],
+  "profile": {
+   "196.X": {
+    "birth_year": 1993
+   }
+  }
+ },
+ "197": {
+  "id": "SR_CH_4b66b5d4cf236758",
+  "p": "W f35 injured_motorcyclist;other u following_driver",
+  "note": "Oct 2001 small motorcycle stopped before crossing. Right knee and shoulder contusions, mild sprain. Separate 2004 chain crash involved car and incapacity. C benefits.",
+  "spans": [
+   [
+    16,
+    572
+   ]
+  ],
+  "profile": {
+   "197.W": {
+    "birth_year": 1965
+   }
+  }
+ },
+ "199": {
+  "id": "SR_CH_4bcbadec1ae94038",
+  "p": "X f85 injured_driver;other u oncoming_van_driver",
+  "note": "Slight injuries following head-on collision. Fitness assessment October, later challenged with supplemental exam ordered in C. Do not infer causal incapacity in August.",
+  "spans": [
+   [
+    16,
+    381
+   ]
+  ],
+  "profile": {
+   "199.X": {
+    "birth_year": 1925
+   }
+  }
+ },
+ "200": {
+  "id": "SR_CH_4cbd6cfe46bdcc40",
+  "p": "D f28 injured_middle_driver;other u following_driver;front u lead_driver;F m treating_doctor",
+  "note": "Stopped queue, rear then front impact. Restore whiplash, muscle and tendon issues, mild concussion signs and incapacity, no neurological deficits. C benefits.",
+  "spans": [
+   [
+    236,
+    1044
+   ]
+  ],
+  "profile": {
+   "200.D": {
+    "birth_year": 1969,
+    "profession": "عاملة وصل"
+   }
+  }
+ },
+ "201": {
+  "id": "SR_CH_4da31c842faab31e",
+  "p": "S m39 injured_driver;front u lead_driver;D m treating_doctor",
+  "note": "S struck first car waiting at red. Whiplash diagnosed same day. Earlier wrist injury at work separate. C benefits.",
+  "spans": [
+   [
+    507,
+    826
+   ]
+  ],
+  "profile": {
+   "201.S": {
+    "birth_year": 1964,
+    "profession": "مسؤول الصيانة التقنية للمباني"
+   }
+  }
+ },
+ "203": {
+  "id": "SR_CH_4e768a2a6c75b250",
+  "p": "Y f23 injured_motorcyclist;other m oncoming_driver",
+  "note": "Car turned left. Brain injury and left ankle and clavicle fractures. Three surgeries, residual disability. Marriage and four children postdate event. C compensation.",
+  "spans": [
+   [
+    10,
+    596
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "203.Y": {
+    "birth_date": "28/02/1971",
+    "profession": "بستانية بالبلدية"
+   }
+  }
+ },
+ "204": {
+  "id": "SR_CH_4ebfd75bde0a4b11",
+  "p": "A f overtaking_driver;X m reversing_driver;tractor u tractor_driver",
+  "note": "Tractor 25–30, limit 60, X visibility 10 m. B says crossing point of solid line uncertain. C repeated. Use road details once.",
+  "spans": [
+   [
+    29,
+    1157
+   ],
+   [
+    2449,
+    2540
+   ]
+  ]
+ },
+ "205": {
+  "id": "SR_CH_4ed5c2055adb8c10",
+  "p": "R f25 injured_driver;other u other_driver;G m treating_doctor",
+  "note": "March 2001 lane change, bruises and cervical sprain. August 2002 rear impact separate despite duplicated passage. C insurance.",
+  "spans": [
+   [
+    212,
+    509
+   ]
+  ],
+  "profile": {
+   "205.R": {
+    "birth_year": 1975,
+    "profession": "عاملة بمصنع"
+   }
+  }
+ },
+ "206": {
+  "id": "SR_CH_505d1fda9a365932",
+  "p": "H m23 injured_passenger;driver m driver",
+  "note": "H showed picture, driver took phone and struck stopped patrol car with warning lights. Passenger admitted unconscious. No pursuit. C insurance.",
+  "spans": [
+   [
+    16,
+    716
+   ]
+  ],
+  "profile": {
+   "206.H": {
+    "birth_year": 1983,
+    "profession": "نادل بفندق"
+   }
+  }
+ }
+}

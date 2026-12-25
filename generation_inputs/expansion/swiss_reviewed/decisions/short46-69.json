@@ -1,0 +1,349 @@
+{
+ "331": {
+  "id": "SR_CH_9de1cf479e69214d",
+  "p": "X m trolleybus_driver;A u fallen_motorcyclist;B u reporting_motorcyclist",
+  "note": "No contact. Wet road, B alerted X, X continued past scene at 18:41 then returned after dispatch. C contests. No invented injuries.",
+  "spans": [
+   [
+    771,
+    1581
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "continuing_after_notified_of_noncontact_crash",
+  "accident": true,
+  "profile": {
+   "331.X": {
+    "profession": "سائق حافلة كهربائية"
+   }
+  }
+ },
+ "337": {
+  "id": "SR_CH_a11b248468843362",
+  "p": "X m driver;first u passed_driver;second u passed_driver",
+  "note": "Left to middle to right. Passed two slowing vehicles at approx 90 without acceleration. C disputes seriousness.",
+  "spans": [
+   [
+    16,
+    588
+   ]
+  ],
+  "cat": null,
+  "kind": "right_side_passing",
+  "accident": false
+ },
+ "393": {
+  "id": "SR_CH_c6a25bcd865be810",
+  "p": "X m driver",
+  "note": "100 temporary limit. Early return to works lane, cones, 2–3 spins, trailer. Inattention tentative. C appeal.",
+  "spans": [
+   [
+    411,
+    1042
+   ]
+  ]
+ },
+ "421": {
+  "id": "SR_CH_d64d9cc22544f1e4",
+  "p": "G f40 injured_driver;lead u turning_driver;rear f following_driver;H m treating_doctor",
+  "note": "Brake for turning vehicle. Restore delayed symptoms at eight hours and Aug 29 cervical diagnosis. C benefits.",
+  "spans": [
+   [
+    414,
+    864
+   ]
+  ],
+  "profile": {
+   "421.G": {
+    "birth_year": 1965,
+    "profession": "موظفة بأمانة مدرسة وبائعة بدوام جزئي"
+   }
+  }
+ },
+ "436": {
+  "id": "SR_CH_df232af8bf3c08c1",
+  "p": "A m83 driver;other u crossing_driver",
+  "note": "Stopped, wall restricted view, impact on left flank of other car which spun to field 65 m away. Significant damage, no injuries. C driving assessment.",
+  "spans": [
+   [
+    208,
+    867
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "436.A": {
+    "birth_date": "12/05/1928",
+    "licence_since": "12/06/1950"
+   }
+  }
+ },
+ "441": {
+  "id": "SR_CH_e2f6c4b160fbe3f4",
+  "p": "A m injured_cyclist;X f turning_driver;B m fallen_motorcyclist",
+  "note": "A avoided X, B fell first. A hit B and fell, injuries to A right shoulder and left hand. C appeal.",
+  "spans": [
+   [
+    11,
+    780
+   ]
+  ]
+ },
+ "453": {
+  "id": "SR_CH_e96f8758f35c2f6b",
+  "p": "X m driver;A f injured_pedestrian",
+  "note": "Crossing area. Pelvic fracture plus knee and head injury. C concerns priority only. Avoid categorical inattention.",
+  "spans": [
+   [
+    16,
+    319
+   ]
+  ]
+ },
+ "463": {
+  "id": "SR_CH_ed88ffd9deb5b1fe",
+  "p": "X m overtaking_driver;A m injured_overtaking_driver;lead1 u vehicle_ahead_of_X_driver;lead2 u vehicle_ahead_of_A_driver",
+  "note": "Opposing simultaneous overtakes with visible traffic. No head-on contact, A swerved into tree. C concerns negligence.",
+  "spans": [
+   [
+    16,
+    779
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "dangerous_opposing_overtakes",
+  "accident": true
+ },
+ "486": {
+  "id": "SR_CH_fc6803596ade1174",
+  "p": "X m truck_driver;C.A u deceased_van_driver",
+  "note": "Truck rear impact then van traveled 102 m to concrete pillar. Same-day death, location unspecified. No C.",
+  "spans": [
+   [
+    16,
+    620
+   ]
+  ]
+ },
+ "540": {
+  "id": "PJ_CH_17e83169c8f35777",
+  "p": "A b14 alleged_participant;group n three_schoolmates;first b first_injured_boy;second b second_injured_boy",
+  "note": "Remove duplicate and DOB. Four youths, two victims with distinct injuries, both in shock. C through parents.",
+  "spans": [
+   [
+    456,
+    944
+   ]
+  ]
+ },
+ "614": {
+  "id": "PJ_CH_42cdc28dcab6a6a5",
+  "p": "X m alleged_second_entrant;first u armed_entrant;staff1 f threatened_employee;staff2 f threatened_employee;staff3 f threatened_employee",
+  "note": "Add alleged identification. Camera covers entry only, apparent gun, two of three reportedly threatened with knife. No confirmed explosive. CHF 119709.30. C denial.",
+  "spans": [
+   [
+    16,
+    1264
+   ]
+  ]
+ },
+ "621": {
+  "id": "PJ_CH_46378660a8067bed",
+  "p": "A m seller;X u prospective_buyer;Y u buyer;Z m alias_buyer;supplier u supplier",
+  "note": "Sep 15 failed sample, Sep 19 and 22 sales, Oct 14 arrest before transfer. 400 planned vs 409 carried, 3%. Add unlicensed acquisition. No C.",
+  "spans": [
+   [
+    16,
+    1273
+   ]
+  ]
+ },
+ "627": {
+  "id": "PJ_CH_4a1e8b8c034d5fca",
+  "p": "A m injured_pedestrian;X m alleged_participant;friends u companions;occupants u five_occupants",
+  "note": "Passing car triggered confrontation. Hood or window uncertain. Five exited, individual acts unclear. Do not add X to count or identify driver. C disputes participation.",
+  "spans": [
+   [
+    394,
+    1372
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "road_user_confrontation_assault",
+  "accident": false
+ },
+ "628": {
+  "id": "PJ_CH_4b50606f797091f1",
+  "p": "X m husband_suspect;A f injured_wife",
+  "note": "Restore marriage and recent reunion. Phone call then meeting at parental home entrance. First strike toward face or neck, others multiple sites, flight. C intent contested.",
+  "spans": [
+   [
+    16,
+    1227
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "628.X": {
+    "marital_status_ar": "متزوج"
+   },
+   "628.A": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "631": {
+  "id": "PJ_CH_4dd95a7d4c268fb5",
+  "p": "X m alleged_operator;A u buyer_and_recipient;B u recipient;others u collaborators",
+  "note": "Restore three plantations and 118 kg plus separate 12 kg. Corrected 1136 cuttings total. Cash seizure 508300 CHF mentioned only in B, no timing. Partly disputed. No C.",
+  "spans": [
+   [
+    913,
+    1395
+   ],
+   [
+    1818,
+    1865
+   ]
+  ]
+ },
+ "635": {
+  "id": "PJ_CH_4e97650fba446f36",
+  "p": "X m suspect;A u co_attacker;Y m injured_victim;other u unidentified_attacker;friend f girlfriend_of_A",
+  "note": "Third person used stool. X and A fists, kicks and batons. At least 31 injuries, one week off. No associated traffic event. C disputes severity.",
+  "spans": [
+   [
+    16,
+    759
+   ]
+  ]
+ },
+ "698": {
+  "id": "PJ_CH_6ec7a9c842f6a39e",
+  "p": "X m husband_suspect;wife f deceased_victim",
+  "note": "Wife's apartment, restraints, injuries then fatal knife wound. No support for additional assault type or link to driving. C sentence.",
+  "spans": [
+   [
+    11,
+    249
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "698.X": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "732": {
+  "id": "PJ_CH_837b1515f4630878",
+  "p": "A.X m separated_husband;B.X f deceased_wife;F.X b son;C.X b son;D.X n child;E.X n child",
+  "note": "Morning blow and afternoon stabbing. Shopping with two sons then collected other two children. Denial and admission once, no witnesses inferred. C appeal.",
+  "spans": [
+   [
+    19,
+    1035
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "732.A.X": {
+    "marital_status_ar": "منفصل عن زوجته",
+    "children_count": 4
+   },
+   "732.B.X": {
+    "marital_status_ar": "منفصلة عن زوجها"
+   }
+  },
+  "ages": {
+   "732.A.X": 43,
+   "732.B.X": 39
+  }
+ },
+ "776": {
+  "id": "PJ_CH_9aef1efba005fb50",
+  "p": "X m21 driver_injured_counterattacker;A m70 injured_first_striker;partner f signalling_partner_of_A",
+  "note": "After overtaking, partner signalled, A opened door and hit first, X struck back. C claims self-defence. No vehicle crash.",
+  "spans": [
+   [
+    16,
+    886
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "road_rage_assault",
+  "accident": false,
+  "profile": {
+   "776.X": {
+    "birth_year": 1986
+   },
+   "776.A": {
+    "birth_year": 1937
+   }
+  }
+ },
+ "787": {
+  "id": "PJ_CH_a02e6865a17cc734",
+  "p": "X m alleged_attacker;Y u initial_striker;A m injured_victim;others u interveners",
+  "note": "Y knocked A down. Add alleged 5–10 seconds of kicks by both, intervention and head, lips and incisor injuries. C disputes severity.",
+  "spans": [
+   [
+    16,
+    632
+   ]
+  ]
+ },
+ "791": {
+  "id": "PJ_CH_a3211127ad2f0498",
+  "p": "X m father_suspect;A f wife_victim;B v daughter_victim;friend f host",
+  "note": "Daughter threatened first, wife intervened and threatened 3–5 minutes. Week away with work and school absence. No C.",
+  "spans": [
+   [
+    29,
+    701
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "791.X": 40,
+   "791.A": 38
+  },
+  "profile": {
+   "791.X": {
+    "marital_status_ar": "متزوج",
+    "children_minimum": 1
+   },
+   "791.A": {
+    "marital_status_ar": "متزوجة",
+    "children_minimum": 1
+   }
+  }
+ },
+ "845": {
+  "id": "PJ_CH_ba7d5bca15687f9c",
+  "p": "X m assisting_brother;brother m organizer;partner f organizers_partner;buyers u buyers",
+  "note": "Keep 3.703 kg, 200 g and 40 g role-specific. CHF 210–320k turnover, profit mainly brother. C disputes group characterization.",
+  "spans": [
+   [
+    16,
+    1291
+   ]
+  ]
+ },
+ "930": {
+  "id": "PJ_CH_f0f32ab383760b8f",
+  "p": "A m trader;others u co_participants",
+  "note": "8655 g mushrooms imported versus 3794 g sold. No assumption leftovers seized. C disputes food-law charge.",
+  "spans": [
+   [
+    205,
+    524
+   ]
+  ]
+ }
+}

@@ -1,0 +1,354 @@
+{
+ "372": {
+  "id": "SR_CH_b8f1d38684866eca",
+  "p": "X m van_driver;other m injured_car_driver",
+  "note": "Braking and evasive move into opposite lane. Car driver whiplash. D does not establish identity as A. C disputes blame.",
+  "spans": [
+   [
+    16,
+    737
+   ]
+  ]
+ },
+ "404": {
+  "id": "SR_CH_cc7c78a27f9c99be",
+  "p": "S f44 injured_driver;other m car_driver",
+  "note": "Restore date. Other ran stop unbraked at about 40. Chest, cervical and thoracic spine, left knee. C shoulder claim separate.",
+  "spans": [
+   [
+    204,
+    562
+   ]
+  ],
+  "profile": {
+   "404.S": {
+    "birth_year": 1964,
+    "profession": "مهندسة"
+   }
+  }
+ },
+ "444": {
+  "id": "SR_CH_e3f61958d8147763",
+  "p": "B f51 injured_jeep_driver;other u articulated_truck_driver;G m treating_doctor",
+  "note": "Truck required to yield. Head, neck and back pain. Add delayed seasonal work and 50% capacity. C insurance.",
+  "spans": [
+   [
+    16,
+    600
+   ]
+  ],
+  "profile": {
+   "444.B": {
+    "birth_year": 1951,
+    "profession": "عاملة موسمية بمخيم"
+   }
+  }
+ },
+ "524": {
+  "id": "PJ_CH_109bd525533d0f8e",
+  "p": "A m writer;B f recipient;C m subject_of_letter",
+  "note": "Complaint after letter. Seizure during questioning, powder unknown 6 g gross, cannabis separate. No confirmed consumption. C disputes.",
+  "spans": [
+   [
+    16,
+    628
+   ]
+  ],
+  "profile": {
+   "524.B": {
+    "profession": "موظفة بالشؤون الاجتماعية"
+   },
+   "524.C": {
+    "profession": "رئيس مصلحة الشؤون الاجتماعية"
+   }
+  }
+ },
+ "558": {
+  "id": "PJ_CH_1faf9dc643494347",
+  "p": "Y m initial_attacker;X m wounded_pursuer",
+  "note": "Y fired twice indoors, second neck hit. Outdoors Y from 10–15 m and X each fired and missed. C sentencing.",
+  "spans": [
+   [
+    16,
+    749
+   ]
+  ]
+ },
+ "571": {
+  "id": "PJ_CH_2802fdd56245eeb2",
+  "p": "B m suspect;S m target;witnesses u street_witnesses",
+  "note": "Restore June 1 witnessed discriminatory remarks, paraphrase without slurs. Aug 14 entry allegation unproven. C concerns discrimination.",
+  "spans": [
+   [
+    28,
+    317
+   ],
+   [
+    407,
+    739
+   ]
+  ]
+ },
+ "601": {
+  "id": "PJ_CH_3ed13d9890a97de4",
+  "p": "X m knife_holder;A f injured_resident;others u four_accomplices",
+  "note": "Five masked entrants. X intoxicated. Scratch to thigh, property carried off, no cash reported taken. C gravity disputed.",
+  "spans": [
+   [
+    16,
+    950
+   ]
+  ],
+  "kind": "violent_home_entry_and_theft"
+ },
+ "615": {
+  "id": "PJ_CH_4349ccf5939300e3",
+  "p": "Y m garage_holder;X m directing_seller;A u importer;B u transfer_participant;C u bmw_driver;buyers u unidentified_buyers",
+  "note": "Restore garage minimum 7 of approx 12.5 kg. About 5 kg subset intercepted in C's BMW. 1200 g pure. Do not add quantities or infer which lead occupant drove. No C section.",
+  "spans": [
+   [
+    450,
+    1518
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "road_interception_heroin",
+  "accident": false
+ },
+ "653": {
+  "id": "PJ_CH_57610d0f0aed92fa",
+  "p": "X m suspect;first f february_victim;second f spring_victim;third f may_injured_victim;fourth u extortion_victim",
+  "note": "Separate three women and fourth extortion target. May attempt and injuries after refusal of coercion. Vehicle incidental. C detention.",
+  "spans": [
+   [
+    16,
+    600
+   ]
+  ]
+ },
+ "694": {
+  "id": "PJ_CH_6dbc8caabea6e047",
+  "p": "A m exit_guard;B u pistol_holder;C u waiting_in_car;D u attacker;first u punched_guest;second u kicked_guest;staff u staff_victims;guests u guests",
+  "note": "C remained outside. B pistol secured, magazine loaded, chamber empty. D struck two, A struck none. Around CHF 400 each. No C section.",
+  "spans": [
+   [
+    29,
+    930
+   ]
+  ]
+ },
+ "697": {
+  "id": "PJ_CH_6e7b227c544d10af",
+  "p": "X m suspect;Y u june_accomplice",
+  "note": "Restore June station, 02:11 and Y. July travel office separate, no Y attribution. Keep cash, vouchers and damages distinct. No C.",
+  "spans": [
+   [
+    900,
+    1518
+   ]
+  ]
+ },
+ "700": {
+  "id": "PJ_CH_6f39d478c9072017",
+  "p": "X m46 husband_suspect;Y f wife_victim;B m partner_of_Y;guest1 u rescuer;guest2 u rescuer",
+  "note": "A._ maiden name of Y. After 17 years of marriage. May 31 hospitalization, June 1 assault, two guests intervened. Exclude other driving charges. C appeal.",
+  "spans": [
+   [
+    16,
+    1165
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "700.X": {
+    "birth_year": 1954,
+    "marital_status_ar": "متزوج",
+    "profession": "مسير مطعم"
+   },
+   "700.Y": {
+    "marital_status_ar": "متزوجة",
+    "profession": "مسيرة مطعم"
+   }
+  },
+  "ages": {
+   "700.Y": 43
+  }
+ },
+ "708": {
+  "id": "PJ_CH_72e0f27e99daeecb",
+  "p": "X m instigator_and_ransom_caller;owner f horse_owner;first u two_2002_accomplices;later u two_2004_arrestees",
+  "note": "Fire did not spread yet damage CHF 500000. Separate opportunistic ransom same amount. No attribution of horse theft or equivalence of accomplices. C sentence.",
+  "spans": [
+   [
+    16,
+    920
+   ]
+  ]
+ },
+ "740": {
+  "id": "PJ_CH_86ddb036d83efa53",
+  "p": "X m suspect;officer m plainclothes_buyer;escort m restraining_officer;buyers u other_buyers",
+  "note": "52 units sold and separate 43.9 g sale. Attempted headbutts. 11 units plus 18.8 g found. Gross weights, officer roles may overlap. C severity.",
+  "spans": [
+   [
+    10,
+    594
+   ]
+  ]
+ },
+ "746": {
+  "id": "PJ_CH_8c5ab0b348fa6d70",
+  "p": "A m suspect;E u participant;F u participant;B u first_victim;C m chased_victim;D u later_victim;friend f girlfriend_of_E",
+  "note": "Restore July 2016 date and group. Only C chased and kicked. Alleged harassment not attributed to victims. Feb 2017 D lost incisor to A. No C section.",
+  "spans": [
+   [
+    690,
+    1532
+   ]
+  ]
+ },
+ "750": {
+  "id": "PJ_CH_8fa3746828756f7d",
+  "p": "X m50 father_suspect;A m22 adult_son_victim",
+  "note": "Third child is adult. Ages at July 2017. Preserve repeated assaults since Aug 2015 and July 10, 13, 16 injuries separately. C requests examination only.",
+  "spans": [
+   [
+    795,
+    1001
+   ],
+   [
+    1074,
+    1419
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "750.X": {
+    "birth_year": 1966,
+    "children_minimum": 3
+   },
+   "750.A": {
+    "birth_year": 1994
+   }
+  }
+ },
+ "801": {
+  "id": "PJ_CH_a7a3d9e5671514d2",
+  "p": "X m outdoor_attacker;A m deceased_guard;held m confined_person;group u associates;attacker u unidentified_knife_assailant",
+  "note": "X chased and hit guard outside. No attribution of indoor attack or seven fatal stab wounds to X. Traffic charges unrelated. C remand.",
+  "spans": [
+   [
+    16,
+    1025
+   ]
+  ],
+  "profile": {
+   "801.A": {
+    "profession": "عون أمن"
+   }
+  }
+ },
+ "825": {
+  "id": "PJ_CH_b25d7d38587e12af",
+  "p": "X m employee_and_driver",
+  "note": "Unrelated depot theft and later damage crash with alleged test evasion. Keep separate. Immediate notification. No intoxication result. C sentencing. Hold for split.",
+  "spans": [
+   [
+    474,
+    1143
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "theft_and_separate_collision_test_evasion",
+  "hold": true,
+  "accident": true
+ },
+ "837": {
+  "id": "PJ_CH_b8dde01ec34f2f17",
+  "p": "X f suspect;A u supplier;B u supplier;others u purchasers",
+  "note": "Restore consumption frequency and arrest date. Distinguish own use from over 15 pills and over 42 g supplied. C denial.",
+  "spans": [
+   [
+    704,
+    727
+   ],
+   [
+    767,
+    1376
+   ]
+  ]
+ },
+ "840": {
+  "id": "PJ_CH_b9cca12d41a53b68",
+  "p": "X m suspect;A.C v10 child_victim;mother f mother;D m threatened_officer;psychiatrist m message_recipient;E.G u threatened_party;F.G u threatened_party",
+  "note": "Restore alleged abuse beginning 2003 or 2004. Age range at 2003 only, use year internally. Omit unsubstantiated threat to mother. Psychiatrist received threats against others. Attempted permit only. C disputed.",
+  "spans": [
+   [
+    16,
+    658
+   ]
+  ],
+  "cat": null,
+  "kind": "alleged_child_abuse_and_threats",
+  "profile": {
+   "840.A.C": {
+    "birth_year": 1992
+   }
+  },
+  "ages": {
+   "840.X": 36
+  }
+ },
+ "869": {
+  "id": "PJ_CH_c5c900461cf195ec",
+  "p": "Z m alleged_coordinator;B m supplier;Y u seller;X u seller;C u courier;D u courier",
+  "note": "Add denial and limited admission, 10 kg Geneva plus 1 Hamburg. Approx kg per delivery, EUR 2/g. C contests counts.",
+  "spans": [
+   [
+    265,
+    1510
+   ]
+  ]
+ },
+ "904": {
+  "id": "PJ_CH_e2ff1ac1857e5b29",
+  "p": "A m farm_helper;B m deceased_delivery_driver",
+  "note": "Stationary trailer. Driver fell through uncovered 1.5 m square hatch during unloading. Death March 2 in hospital. C disputes negligence.",
+  "spans": [
+   [
+    664,
+    1745
+   ]
+  ],
+  "cat": null,
+  "kind": "fatal_workplace_fall",
+  "profile": {
+   "904.B": {
+    "profession": "سائق شاحنة"
+   }
+  }
+ },
+ "912": {
+  "id": "PJ_CH_e9dc89f3e7a236fd",
+  "p": "A.X m husband_suspect;B.X f wife_victim;lawyer u lawyer",
+  "note": "Repeated coercion Aug–Sept. Restore separate Sept 23 threats, knife, physical assault and rifle taken away. No seizure. C judicial only.",
+  "spans": [
+   [
+    14,
+    830
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "912.A.X": {
+    "marital_status_ar": "متزوج"
+   },
+   "912.B.X": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ }
+}

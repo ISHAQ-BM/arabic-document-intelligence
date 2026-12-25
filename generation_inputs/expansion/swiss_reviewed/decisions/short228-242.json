@@ -1,0 +1,257 @@
+{
+ "384": {
+  "id": "SR_CH_c0f36b28219a019b",
+  "p": "X m exiting_driver;brother m guide;other u passing_driver",
+  "note": "Deduplicate testimony. Brother signalled after car passed him, intended X to wait for same car. X understood immediate clearance. No injury documented. C licence.",
+  "spans": [
+   [
+    29,
+    1148
+   ]
+  ]
+ },
+ "481": {
+  "id": "SR_CH_fa880b2b7702aba1",
+  "p": "X m25 turning_driver;G m deceased_scooter_rider",
+  "note": "Phone handled repeatedly en route, exact moment unknown. Left turn, fall before impact and dragging over 16 m. C competing legal characterizations, no finding of intent. Exclude driving history.",
+  "spans": [
+   [
+    1098,
+    1964
+   ]
+  ],
+  "profile": {
+   "481.X": {
+    "birth_year": 1990
+   }
+  }
+ },
+ "530": {
+  "id": "PJ_CH_134bb904ebf39f41",
+  "p": "X m suspected_participant;A m injured_victim;others u four_other_assailants;pair u two_other_victims",
+  "note": "Jan 18 five attackers and specified eye injuries. Mar 5 two persons struck, individual blows unattributed. No inventory inferred from orders. C resentencing.",
+  "spans": [
+   [
+    21,
+    583
+   ]
+  ]
+ },
+ "692": {
+  "id": "PJ_CH_6d91cfc68f8223e5",
+  "p": "X m suspected_assailant;A f estranged_partner;daughters n two_younger_daughters",
+  "note": "Restore July threats and maintenance nonpayment period. Assault at station, stalking despite order. Threat to take daughters not completed. C partial challenge.",
+  "spans": [
+   [
+    1290,
+    2403
+   ]
+  ]
+ },
+ "728": {
+  "id": "PJ_CH_8282dde1ee01c59b",
+  "p": "B.X m incarcerated_organizer;A.X m recipient;C.X m organizer_brother;D.X m organizer_brother;debtor m debtor;cousins u two_cousins;host u storage_host;contact u prospective_contact;Y m collaborator;Z u buyer;provider m supplier;brother m supplier_brother;couriers u transporters;third u cash_intermediary;sellers u cousins_of_recipient",
+  "note": "B.X coordinated by prison phone, proposed debt trip failed. Merge 771 once for 2005 4.850 kg shipment and A.X 5 kg storage. 7–8 kg total approximate vs 3–4 extra. 10–12 kg planned. Summer import attempted. Keep A.X 2003 failed deals, sales, attic and separate uninsured driving distinct. C challenges facts.",
+  "spans": [
+   [
+    321,
+    1480
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "aliases": {
+   "A.X._": "A.X._",
+   "B.X._": "B.X._",
+   "C.X._": "C.X._",
+   "D.X._": "D.X._",
+   "Y._": "Y._",
+   "Z._": "Z._"
+  },
+  "ages": {
+   "728.B.X": 48,
+   "728.A.X": 38,
+   "728.C.X": 45,
+   "728.D.X": 42
+  }
+ },
+ "739": {
+  "id": "PJ_CH_8639cdd3d9eeafae",
+  "p": "G m37 recruiter;Z u courier;B u struck_courier;D m planner;F m planner;X m attacker_with_spray;K m attacker_with_electric_device;informant u informant",
+  "note": "Restore bank employees and recruiter antecedent. D supplied equipment, K struck B. CHF 122000 plus USD 4500 and objects, later payments from proceeds. C disputes instigation.",
+  "spans": [
+   [
+    803,
+    2801
+   ]
+  ],
+  "profile": {
+   "739.G": {
+    "birth_year": 1959
+   }
+  }
+ },
+ "762": {
+  "id": "PJ_CH_94ea7c686fd369c8",
+  "p": "X m22 suspect;first u separate_group_of_three;second u accomplices;manager m intended_target;staff u five_employees;partner v deceased_partner;father m partner_father_car_owner",
+  "note": "2008 two venues. X aged 19–20 only in abandoned second attempt. Age range in profile at 2011 shooting. Partner 20–21 born Nov 1990. September damage separate. C appeal.",
+  "spans": [
+   [
+    11,
+    1921
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "762.X": {
+    "birth_year": 1988
+   },
+   "762.partner": {
+    "birth_month_year": "11/1990",
+    "possible_ages": [
+     20,
+     21
+    ],
+    "age_basis": "birth_month_range"
+   }
+  }
+ },
+ "763": {
+  "id": "PJ_CH_9539e689fc69218a",
+  "p": "X m18 suspect;D.Y m18 deceased_intervener;first m first_target;third u third_group_member",
+  "note": "Initial thrust evaded by different person. D.Y intervened, shoulder and heart wounds. Flight and concealment then arrest Aug 19. Alcohol indicated, no measured level. C sentencing.",
+  "spans": [
+   [
+    517,
+    1612
+   ]
+  ],
+  "profile": {
+   "763.X": {
+    "birth_year": 1986
+   },
+   "763.D.Y": {
+    "birth_year": 1986
+   }
+  }
+ },
+ "771": {
+  "id": "PJ_CH_986643bb6b3ecb70",
+  "p": "A.X m recipient;B.X m organizer;C.X m brother;D.X m brother;Y m collaborator;Z u buyer",
+  "note": "Companion to 728. Restore CHF 10000 remittance, collaboration and standalone April traffic issue. Three failed deals, attorney challenges wiretaps. No traffic link to deliveries.",
+  "spans": [
+   [
+    580,
+    2682
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true,
+  "duplicate_of": "PJ_CH_8282dde1ee01c59b"
+ },
+ "783": {
+  "id": "PJ_CH_9d51b5a0c63eb879",
+  "p": "X m suspected_dealer;suppliers u street_sellers",
+  "note": "Restore B.b–e intermittent stay, remittances ≥1590 CHF, cars 2200 CHF and consumption. Separate arrest and home seizures. C contests other charges, no admission inferred.",
+  "spans": [
+   [
+    886,
+    2289
+   ]
+  ]
+ },
+ "877": {
+  "id": "PJ_CH_cf3b3536fbe9a38a",
+  "p": "X m24 network_leader;B m courier;C u apartment_provider;D m driver;prior u former_operator;relative u relative;girl v15 minor_victim;others u collaborators",
+  "note": "Collapse duplicated final sentence. Victim 15 at arrest, possibly 14 earlier. Distinguish acquisition, sale, B train seizure, C premises, documents and other allegations. C appeal.",
+  "spans": [
+   [
+    17,
+    1904
+   ]
+  ],
+  "profile": {
+   "877.X": {
+    "birth_year": 1977
+   }
+  }
+ },
+ "878": {
+  "id": "PJ_CH_cfbc3099c4712c1e",
+  "p": "X m suspect;owner m threatened_owner;A m injured_patron;B m slapped_patron;companion u additional_assailant;C m extortion_target;D m cousin_and_assailant;E m injured_gun_holder",
+  "note": "Four episodes. CHF 10000 demand refused. April 30 repeated verbatim, E drew gun, two shots discharged, shooter unspecified. C appeal.",
+  "spans": [
+   [
+    29,
+    1291
+   ]
+  ]
+ },
+ "905": {
+  "id": "PJ_CH_e3e83a49ee289367",
+  "p": "X f suspect;patrol u patrol;E m officer_complainant;F f officer_injured_complainant",
+  "note": "Restore both ends. Two joints on person, bowl nearby. May identity check based on description, no established arson. May reading 2.78 per mille vs December refusal, assault and complaints. No C.",
+  "spans": [
+   [
+    949,
+    2858
+   ]
+  ]
+ },
+ "939": {
+  "id": "PJ_CH_f8dff4c4895a9c61",
+  "p": "A.X m husband_suspect;B.X f wife_victim;C.X u son_participant;Y m injured_caretaker;owner f cafe_operator",
+  "note": "Restore 2004 medical findings and separate 2007 cafe assault. Son took phone and tried binding ankles, father impeded breathing. No life-endangerment conclusion. C appeal.",
+  "spans": [
+   [
+    807,
+    2663
+   ]
+  ],
+  "cat": null,
+  "kind": "domestic_violence_and_assault",
+  "ages": {
+   "939.A.X": 47,
+   "939.B.X": 45
+  },
+  "profile": {
+   "939.A.X": {
+    "marital_status_ar": "متزوج"
+   },
+   "939.B.X": {
+    "marital_status_ar": "متزوجة"
+   },
+   "939.C.X": {
+    "gender": "male"
+   },
+   "939.Y": {
+    "profession": "حارس عمارة"
+   }
+  }
+ },
+ "947": {
+  "id": "PJ_CH_fe8156354fbe90d1",
+  "p": "X m suspect;buyer u buyer",
+  "note": "Monthly 10 g use separate from Jan 2.5 kg sale and Feb inventory. Garage equipment only. Omit limitation clause. Child birth timing unknown, bar later. C suspension.",
+  "spans": [
+   [
+    938,
+    967
+   ],
+   [
+    1007,
+    1455
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "947.X": {
+    "profession": "تاجر أجهزة إلكترونية",
+    "marital_status_ar": "متزوج"
+   }
+  }
+ }
+}

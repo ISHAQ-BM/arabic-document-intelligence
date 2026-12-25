@@ -1,0 +1,196 @@
+{
+ "422": {
+  "id": "SR_CH_d70f7920d4f9e664",
+  "p": "Y m motorist_complainant;X m motorcyclist_complainant",
+  "note": "Restore July 13 countercomplaint, 14:30 overtaking account. C confirms uncertainty even whether right forefoot injury occurred. Y complaint of assault and damage also unproven. No confirmed casualty count.",
+  "spans": [
+   [
+    29,
+    462
+   ],
+   [
+    1401,
+    1907
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "sideswipe_and_assault_complaint",
+  "accident": true
+ },
+ "456": {
+  "id": "SR_CH_e9fb9a3f8fafe4d7",
+  "p": "C m reversing_driver;A f injured_former_wife;D v daughter;E f treating_doctor",
+  "note": "Reversing after argument, open door hit A, C left without helping. Restore same-day findings. Later shoulder severity disputed. Daughter reason for visit only. C insurance.",
+  "spans": [
+   [
+    270,
+    1217
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "reversing_injury_and_departure",
+  "accident": true,
+  "profile": {
+   "456.C": {
+    "marital_status_ar": "مطلق"
+   },
+   "456.A": {
+    "profession": "مستشارة وممثلة تجارية بدوام جزئي",
+    "marital_status_ar": "مطلقة"
+   }
+  }
+ },
+ "468": {
+  "id": "SR_CH_f3345e35244a2660",
+  "p": "X f35 injured_driver;others u other_four_drivers;B m treating_doctor",
+  "note": "Five vehicles, X second from rear. Cervical injury and left knee contusion. Regular workload 70%. C later benefits.",
+  "spans": [
+   [
+    263,
+    769
+   ]
+  ],
+  "profile": {
+   "468.X": {
+    "birth_year": 1954,
+    "profession": "سكرتيرة إدارة"
+   }
+  }
+ },
+ "619": {
+  "id": "PJ_CH_45c297425ed14ab2",
+  "p": "A f victim;B u travelling_companion;X m suspect;C m associate",
+  "note": "Road breakdown explains meeting. Assault in apartment after B and C left, no participation inferred. Remove repeated passage. C appeal.",
+  "spans": [
+   [
+    29,
+    1760
+   ]
+  ],
+  "kind": "sexual_assault_in_apartment"
+ },
+ "741": {
+  "id": "PJ_CH_87281fd8102df367",
+  "p": "X m suspect;C u participant;D u participant;other u accompanying_person;B m injured_resident;A f injured_roommate;E m treating_doctor",
+  "note": "Restore spray, bicycle and both injury lists. D threw bike at A. Initial blow disputed. Right wrist fracture in acute report, later left forearm reference conflicting, do not merge sides. C contests assault.",
+  "spans": [
+   [
+    1183,
+    3472
+   ]
+  ]
+ },
+ "784": {
+  "id": "PJ_CH_9e747e8c262839db",
+  "p": "A m29 suspect;B f deceased_partner;C f deceased_witness;D n infant;E n infant;caretaker f caller;friends u concerned_friends",
+  "note": "Restore second death and two infants left ~39 hours. B ≥10 wounds, C ≥20. Mar 31 17:00 police discovery and moderate dehydration. No specific infant-to-mother mapping. C challenges danger.",
+  "spans": [
+   [
+    912,
+    2847
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "784.A": {
+    "birth_year": 1971
+   },
+   "784.D": {
+    "age_months": 8
+   },
+   "784.E": {
+    "age_months": 4
+   }
+  }
+ },
+ "789": {
+  "id": "PJ_CH_a1202048e52b446c",
+  "p": "X m20 suspect;B m accomplice;A f threatened_employee;police m responding_officer",
+  "note": "Restore X threat, forced alarm deactivation, collapse, police seen via cameras and arrests. Two knives recovered, no proceeds. C sentencing.",
+  "spans": [
+   [
+    1327,
+    3561
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "789.B": 23
+  },
+  "profile": {
+   "789.X": {
+    "birth_year": 1995,
+    "later_children_count": 1
+   },
+   "789.A": {
+    "profession": "عاملة بمحطة وقود"
+   }
+  }
+ },
+ "808": {
+  "id": "PJ_CH_ab3fad39c81dd68c",
+  "p": "X m35 taxi_driver_with_pipe;Y m58 injured_taxi_driver",
+  "note": "Taxi rank queue dispute. Chair put down, Y sprayed X who hit him with pipe. No driving manoeuvre involved. Exclude unrelated 2004 speeding repeated. C challenges injury charge.",
+  "spans": [
+   [
+    29,
+    1327
+   ]
+  ],
+  "profile": {
+   "808.X": {
+    "birth_year": 1967,
+    "profession": "سائق سيارة أجرة"
+   },
+   "808.Y": {
+    "birth_year": 1944,
+    "profession": "سائق سيارة أجرة"
+   }
+  }
+ },
+ "820": {
+  "id": "PJ_CH_af00ce7c5e23f264",
+  "p": "X f disputed_third_traveller;Y m courier;Z f courier;A m alleged_organizer;D u alleged_organizer;E f ticket_provider;F u name_on_note;unknown u unidentified_caller",
+  "note": "Restore A.b–d denial, account of discarded bottles, 16 calls, unknown number and note. Verified seizures only in Y and Z luggage. No proof of drugs in X bottles. C disputes.",
+  "spans": [
+   [
+    343,
+    3957
+   ]
+  ],
+  "profile": {
+   "820.X": {
+    "profession": "صاحبة محل ملابس"
+   }
+  }
+ },
+ "928": {
+  "id": "PJ_CH_f035f5b53ab9e1da",
+  "p": "X m33 suspected_supplier;Y m detained_suspect;Z b15 minor_courier;W m contact;neighbour f witness;client u unidentified_contact;others n young_resellers",
+  "note": "Restore Feb 19 arrest and March 3 search. Z carried three packets and CHF 2050. Distinguish two ledgers. C disputes January 27 delivery and caller location, no published phone numbers.",
+  "spans": [
+   [
+    292,
+    2250
+   ],
+   [
+    2326,
+    2751
+   ],
+   [
+    2767,
+    2858
+   ]
+  ],
+  "profile": {
+   "928.X": {
+    "birth_year": 1965
+   },
+   "928.Z": {
+    "birth_year": 1983
+   }
+  }
+ }
+}

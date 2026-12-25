@@ -1,0 +1,148 @@
+{
+ "330": {
+  "id": "SR_CH_9c4557bdcf8678b2",
+  "p": "A m30 driver",
+  "note": "Bird through open window. Island bollard hit, no pedestrian on crossing per D. C licence.",
+  "spans": [
+   [
+    16,
+    385
+   ],
+   [
+    2302,
+    2416
+   ]
+  ],
+  "profile": {
+   "330.A": {
+    "birth_year": 1983
+   }
+  }
+ },
+ "445": {
+  "id": "SR_CH_e44d35132577224d",
+  "p": "X m suspect_driver;A m driver_victim;B m false_confessor;wife f motorcycle_owner",
+  "note": "Restore May signal assault and false alibi. April 16 over 50 and misleading admission. September 25 over 60 on wife's motorcycle. No crash. No C.",
+  "spans": [
+   [
+    1339,
+    2376
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "road_assault_obstruction_and_forgery",
+  "accident": false,
+  "profile": {
+   "445.X": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "565": {
+  "id": "PJ_CH_2340129bceaeb501",
+  "p": "X m injured_then_knife_attacker;Y m bottle_attacker_then_injured;other u companion",
+  "note": "Two intervals around ten minutes. Bottle first, one stab, 16 cm blade vs 13 cm penetration. X surrendered in Spain, Y nine days hospital. C damages.",
+  "spans": [
+   [
+    10,
+    1186
+   ]
+  ]
+ },
+ "620": {
+  "id": "PJ_CH_46156fc99d55a979",
+  "p": "X m suspect;other m accomplice;B f victim;suppliers u sellers;friends u associates",
+  "note": "Salon attack by two, left thigh injury, CHF 1500, two phones, camera. Other drug acts by X separately, no inference of intoxication at attack. No C.",
+  "spans": [
+   [
+    29,
+    833
+   ]
+  ],
+  "kind": "sexual_assault_and_robbery"
+ },
+ "638": {
+  "id": "PJ_CH_50541d47fa535c16",
+  "p": "X m suspect;friend m car_theft_participant;others u associates",
+  "note": "Three visits each kiosk, shutter repairs separate. Valuables stolen from 11 of 12 cars over three nights. Weekend use. C sentencing.",
+  "spans": [
+   [
+    16,
+    1154
+   ]
+  ]
+ },
+ "640": {
+  "id": "PJ_CH_5183635927b69084",
+  "p": "X m director;C u board_chair",
+  "note": "Restore bankruptcy, disclosure, demands and price drop from 25000 to 10000. Distinguish trademark and physical sign. C denial.",
+  "spans": [
+   [
+    871,
+    2297
+   ]
+  ],
+  "profile": {
+   "640.X": {
+    "profession": "مسير شركة"
+   }
+  }
+ },
+ "668": {
+  "id": "PJ_CH_5fff7ef6c8095242",
+  "p": "A m23 seller;B f24 co_seller;landlord m former_partner_of_mother;suppliers u suppliers;buyers u customers",
+  "note": "Age February 2000. 7150 g shared total, less 2000 by B alone, plus 50 earlier for A, 5200 at 8.5%. Remove duplicate. C sentence.",
+  "spans": [
+   [
+    728,
+    2032
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "668.A": {
+    "birth_date": "03/04/1976"
+   },
+   "668.B": {
+    "birth_date": "07/07/1975"
+   }
+  }
+ },
+ "849": {
+  "id": "PJ_CH_bc2513eb12fa37de",
+  "p": "A.X m son_suspect;B.X u injured_parent;C.X u injured_parent",
+  "note": "Restore Apr 21 threat and lingering fear. July father first then mother upstairs. Parent genders cannot be mapped to letters for injuries. Keep by code only. C contested.",
+  "spans": [
+   [
+    812,
+    1586
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "849.A.X": 32
+  }
+ },
+ "902": {
+  "id": "PJ_CH_e16d5c6ec62aef4a",
+  "p": "X m shop_manager_suspect;A f former_partner_victim;C f acquaintance_victim;B f performer_victim;other f companion;bartender m companion",
+  "note": "Restore separate June 2004 A, Apr 2005 C and Aug 2007 B including refusal, assault and medical injuries. Companions left before last incident. C disputed.",
+  "spans": [
+   [
+    428,
+    2208
+   ]
+  ],
+  "profile": {
+   "902.X": {
+    "profession": "مسير محل"
+   },
+   "902.B": {
+    "profession": "فنانة استعراضية"
+   }
+  },
+  "kind": "sexual_assaults"
+ }
+}

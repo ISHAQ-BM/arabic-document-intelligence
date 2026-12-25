@@ -1,0 +1,232 @@
+{
+ "479": {
+  "id": "SR_CH_f9c8fed58b7accc7",
+  "p": "H m53 injured_driver",
+  "note": "Oct 7 rear impact, initially unremarkable. Neurological symptoms one week later. Keep hospital diagnoses separate from 1990 riding injury. C income.",
+  "spans": [
+   [
+    816,
+    1504
+   ]
+  ],
+  "profile": {
+   "479.H": {
+    "birth_year": 1942,
+    "profession": "ميكانيكي"
+   }
+  }
+ },
+ "639": {
+  "id": "PJ_CH_505969a86a1d74f6",
+  "p": "X m35 suspected_dealer;sister f storage_resident;supplier m supplier;buyers u buyers;intermediary m buyer_intermediary;third u remitter",
+  "note": "Amounts overlap. 3.930 kg at sister’s, ≥4.410 kg sold or intended. One buyer also intermediary. Reported remittance total 11105.50 conflicts with 3211.50 and 7935. Keep separate entries without deriving total. Weapons at X. C sentence.",
+  "spans": [
+   [
+    2968,
+    4235
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "639.X": {
+    "birth_year": 1980,
+    "profession": "بنّاء",
+    "marital_status_ar": "متزوج",
+    "children_count": 4
+   }
+  }
+ },
+ "684": {
+  "id": "PJ_CH_694bc479150f457a",
+  "p": "B.X f driver;A.X m injured_husband;Y m injured_participant;F m building_manager;G u witness;Z m treating_doctor;C m treating_doctor",
+  "note": "Restore July 7 private parking dispute, remove duplicate injuries, include both complaint dates. Husband shoved Y, Y used furniture leg, husband displayed imitation lighter gun. C self-defence context. No traffic manoeuvre.",
+  "spans": [
+   [
+    17,
+    1735
+   ],
+   [
+    2351,
+    2521
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "684.B.X": {
+    "marital_status_ar": "متزوجة"
+   },
+   "684.A.X": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "786": {
+  "id": "PJ_CH_9fc825a1090d40d7",
+  "p": "X f absent_tenant_and_claimant;A f suspected_trafficker;B f suspected_trafficker;couriers u two_couriers",
+  "note": "Restore approximate A 13 and B 12 kg context, bank evidence and apartment use. X absent, ownership disputed. Four inventories, claimed cash subsets do not sum to reported CHF total. Do not total items again. No C.",
+  "spans": [
+   [
+    652,
+    815
+   ],
+   [
+    957,
+    2594
+   ],
+   [
+    3810,
+    4192
+   ]
+  ]
+ },
+ "817": {
+  "id": "PJ_CH_ae93cb62f83d521a",
+  "p": "X m suspected_shooter;B u companion;C f identifying_companion;D m extortion_target;E m injured_driver;H m injured_intervener;J.A m deceased_victim;A m armed_companion;J.B u revenge_target;K u related_person;L u mediator",
+  "note": "Restore 2001 airport identification, attempted demand, separate wounds to E and H and subsequent apology. Currency uncertain. 2005 bar five shots, last fatal to J.A, J.B distinct. B challenges. No C.",
+  "spans": [
+   [
+    1345,
+    4103
+   ]
+  ]
+ },
+ "847": {
+  "id": "PJ_CH_bb2de69276ce2968",
+  "p": "X m21 suspect;Y m getaway_driver;A f59 injured_victim;friend u owner;guards u customs_agents",
+  "note": "Restore July 18 planning, theft, disposal, failed withdrawals and X version. No fall. Recovered except bag and ~20 CHF. Sept 1 customs arrest once, no traffic violation. C procedural.",
+  "spans": [
+   [
+    617,
+    2507
+   ],
+   [
+    2552,
+    2977
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "847.X": {
+    "birth_date": "15/05/1981",
+    "profession": "ميكانيكي آلات فلاحية"
+   },
+   "847.A": {
+    "birth_year": 1942
+   }
+  },
+  "ages": {
+   "847.Y": 23
+  }
+ },
+ "863": {
+  "id": "PJ_CH_c2304ef9e27090c0",
+  "p": "X m36 instructor;Y m former_partner_and_pilot;Z m pilot_and_assault_victim;passenger f tandem_passenger;others u two_pilots",
+  "note": "Restore school rivalry, 2003 interference with Z, July 2004 punches and separate tandem incident with Y. Threat alleged. Landing contact once, aviation only. No C.",
+  "spans": [
+   [
+    665,
+    3672
+   ]
+  ],
+  "profile": {
+   "863.X": {
+    "birth_year": 1967,
+    "profession": "مدرب طيران شراعي"
+   },
+   "863.Y": {
+    "profession": "مسير مدرسة طيران شراعي"
+   }
+  }
+ },
+ "882": {
+  "id": "PJ_CH_d126891b9d634a41",
+  "p": "N m39 dealer_suspect;C u reseller_and_witness;L.R m injured_reseller;others u contacts",
+  "note": "Restore dealer identity, hand traces and disputed C account. CHF 250 missing. Circumstances of fall onto awning unclear, no conclusion of push or suicide. C contests.",
+  "spans": [
+   [
+    519,
+    1212
+   ],
+   [
+    1278,
+    1519
+   ],
+   [
+    1676,
+    1716
+   ]
+  ],
+  "profile": {
+   "882.N": {
+    "birth_year": 1960
+   }
+  }
+ },
+ "887": {
+  "id": "PJ_CH_d4b0dc80223664ad",
+  "p": "Y.Z m father_suspect;X.Z f mother_suspect;A b13 reporting_son;B b12 second_son;C b9 third_son;D b5 youngest_son",
+  "note": "A reported Feb 10 2001. Restore mother acts, C tooth, three eldest confined 1996 once and placement sequence. D no specific assault inferred. Ages at report, use clinical summary. C appeals.",
+  "spans": [
+   [
+    17,
+    918
+   ],
+   [
+    2340,
+    4071
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "887.Y.Z": {
+    "marital_status_ar": "متزوج",
+    "children_count": 4
+   },
+   "887.X.Z": {
+    "marital_status_ar": "متزوجة",
+    "children_count": 4
+   },
+   "887.A": {
+    "birth_year": 1987
+   },
+   "887.B": {
+    "birth_year": 1988
+   },
+   "887.C": {
+    "birth_year": 1991
+   },
+   "887.D": {
+    "birth_year": 1995
+   }
+  },
+  "ages": {
+   "887.Y.Z": 43,
+   "887.X.Z": 39
+  }
+ },
+ "894": {
+  "id": "PJ_CH_db21754c9fc05c0b",
+  "p": "X m43 suspect;B m injured_participant;Y m injured_participant;dealer m separate_dealer",
+  "note": "Restore June 17 cutter incident and consumption. B left flank June 14, Y forehead then wrist and left flank June 17. X not identified as dealer. June 14 stop no continuous detention inferred. C challenge.",
+  "spans": [
+   [
+    2414,
+    4162
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "894.X": {
+    "birth_year": 1970,
+    "marital_status_ar": "منفصل عن زوجته",
+    "children_count": 1,
+    "profession": "دون عمل ثابت"
+   }
+  }
+ }
+}

@@ -1,0 +1,503 @@
+{
+ "160": {
+  "id": "SR_CH_36538861e665e33f",
+  "p": "A f injured_cyclist;other u car_driver",
+  "note": "Doctor was injured cyclist, not treating staff. Both knees, left thorax, traumatic brain injury. C benefits.",
+  "spans": [
+   [
+    255,
+    514
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "160.A": 39
+  },
+  "profile": {
+   "160.A": {
+    "profession": "طبيبة اختصاصية في الأمراض الجلدية والطب الداخلي"
+   }
+  }
+ },
+ "161": {
+  "id": "SR_CH_36895be220fcdbea",
+  "p": "A f38 injured_passenger;husband m driver;other u driver_from_right;S m treating_doctor",
+  "note": "Other car ran stop sign, hit front right of husband's vehicle. Same-day cervical sprain and right head contusion. C benefits.",
+  "spans": [
+   [
+    373,
+    809
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "161.A": {
+    "birth_year": 1960,
+    "profession": "مساعدة بدوام جزئي في دار للمسنين",
+    "marital_status_ar": "متزوجة"
+   }
+  },
+  "ages": {
+   "161.husband": 42
+  }
+ },
+ "162": {
+  "id": "SR_CH_36a342dd73fe16d2",
+  "p": "X m29 injured_scooter_rider;other u van_driver",
+  "note": "Right pass in bicycle lane, van swung left then turned right to park. Road width includes cycle lanes. Repeated road description removed. C remand.",
+  "spans": [
+   [
+    29,
+    887
+   ]
+  ],
+  "profile": {
+   "162.X": {
+    "birth_year": 1972
+   }
+  }
+ },
+ "163": {
+  "id": "SR_CH_36c0116c5c2e0c4c",
+  "p": "B m29 injured_driver",
+  "note": "Head, acetabular fractures and left hip injuries from 9 April. May report date. No crash mechanics or other vehicle stated. Later imprisonment unrelated. C insurance.",
+  "spans": [
+   [
+    4,
+    411
+   ]
+  ],
+  "cat": null,
+  "kind": "traffic_injury_unspecified_mechanism",
+  "profile": {
+   "163.B": {
+    "birth_year": 1963
+   }
+  }
+ },
+ "165": {
+  "id": "SR_CH_37d4117db22e131d",
+  "p": "A m injured_driver;B m passenger_vehicle_owner;other u other_driver",
+  "note": "Passenger grasped steering wheel before two impacts, purpose contested and possibly protective. Driver paraplegic. 20 August 2008 civil filing, no crash date given. C recusal only. Hold for absent event date.",
+  "spans": [
+   [
+    10,
+    418
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true
+ },
+ "166": {
+  "id": "SR_CH_39303f9cf19cee53",
+  "p": "X m27 police_officer_driver;pedestrian f injured_pedestrian",
+  "note": "Service car, gaze to left, pedestrian three quarters across from right, left front impact and slight injury. No emergency response indicated. C licence.",
+  "spans": [
+   [
+    4,
+    698
+   ]
+  ],
+  "profile": {
+   "166.X": {
+    "birth_year": 1970,
+    "profession": "شرطي مكلف بالأمن الدبلوماسي"
+   }
+  }
+ },
+ "168": {
+  "id": "SR_CH_3af307d4839cc684",
+  "p": "P f injured_driver;other u oncoming_driver;helper f passing_motorist;L m treating_doctor",
+  "note": "Snow, front left impact. Restore passing motorist transport rather than ambulance, diagnosis and same-day symptoms. C benefits.",
+  "spans": [
+   [
+    17,
+    335
+   ],
+   [
+    560,
+    1025
+   ]
+  ],
+  "profile": {
+   "168.P": {
+    "profession": "ممرضة ومساعدة اجتماعية"
+   }
+  }
+ },
+ "169": {
+  "id": "SR_CH_3b05ba9ced71c16e",
+  "p": "A m19 injured_pedestrian_complainant;B f driver_former_partner;C m owner_passenger",
+  "note": "Pedestrian ran into left side, over roof. B drove on. A alleged deliberate impact in November. Section C documents January countercomplaint, withdrawal and opposing account of intentional pedestrian contact. Do not assert intent or false reporting as established.",
+  "spans": [
+   [
+    10,
+    1008
+   ],
+   [
+    1012,
+    1331
+   ],
+   [
+    1742,
+    2130
+   ],
+   [
+    2748,
+    2817
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "traffic_injury_disputed_intent_and_departure",
+  "accident": true,
+  "ages": {
+   "169.B": 21
+  },
+  "profile": {
+   "169.A": {
+    "birth_year": 1992
+   }
+  }
+ },
+ "170": {
+  "id": "SR_CH_3b99019237a09461",
+  "p": "Z m deceased_forklift_operator;D v apprentice_counterweight;E u apprentice_guiding_load;A m alleged_supervisor;B m alleged_supervisor_brother",
+  "note": "Industrial site, 1525 kg, fatal crush. D on rear right, E guiding left. Brothers' oversight and training omissions disputed. C identifies widow and two children. Child Z distinct from deceased Z.",
+  "spans": [
+   [
+    29,
+    973
+   ],
+   [
+    1217,
+    1499
+   ]
+  ],
+  "cat": "PJ",
+  "kind": "fatal_workplace_accident",
+  "accident": false,
+  "ages": {
+   "170.Z": 42
+  },
+  "profile": {
+   "170.Z": {
+    "marital_status_ar": "متزوج",
+    "children_count": 2,
+    "profession": "عامل مكلف بقيادة رافعة شوكية"
+   },
+   "170.E": {
+    "gender": "male"
+   }
+  }
+ },
+ "171": {
+  "id": "SR_CH_3c6365470716a7d4",
+  "p": "X m driver",
+  "note": "Jeep skidded on acceleration lane into wildlife fence, ended on side. Speed unsuited to conditions cited without figure. C administrative.",
+  "spans": [
+   [
+    16,
+    291
+   ],
+   [
+    721,
+    774
+   ]
+  ]
+ },
+ "172": {
+  "id": "SR_CH_3c75ffa1ffc7f1d5",
+  "p": "A m driver;other u oncoming_driver",
+  "note": "Police estimate 70–80 km/h on wet right bend, slid to centre. C agricultural permit concerns unrelated, no farm vehicle assumed.",
+  "spans": [
+   [
+    11,
+    432
+   ]
+  ]
+ },
+ "173": {
+  "id": "SR_CH_3d73af480982f819",
+  "p": "A f31 injured_driver;C m treating_doctor",
+  "note": "Embankment then back on roof in road. Consultation February 8, MRI unremarkable despite cervical diagnosis. C benefits.",
+  "spans": [
+   [
+    213,
+    662
+   ]
+  ],
+  "profile": {
+   "173.A": {
+    "birth_year": 1978,
+    "profession": "مسيرة متجر"
+   }
+  }
+ },
+ "174": {
+  "id": "SR_CH_3dd7b9ba8880d72f",
+  "p": "X m driver",
+  "note": "Vehicle and divider damaged. Drove 1 km on shoulder to call breakdown service. Reporting omission mentioned twice, no intent to flee established. C licence.",
+  "spans": [
+   [
+    29,
+    675
+   ],
+   [
+    895,
+    955
+   ]
+  ]
+ },
+ "176": {
+  "id": "SR_CH_3f736e3477654532",
+  "p": "A f24 injured_driver",
+  "note": "Highway crash Jan 8, hand surgery same day, concussion, pelvic contusion, open finger wounds, possible fracture. Head contusion from Sep 2007 distinct. C insurance.",
+  "spans": [
+   [
+    298,
+    656
+   ]
+  ],
+  "cat": null,
+  "kind": "traffic_injury_unspecified_mechanism",
+  "profile": {
+   "176.A": {
+    "birth_year": 1983,
+    "profession": "بائعة"
+   }
+  }
+ },
+ "177": {
+  "id": "SR_CH_40a1d0bdc2e9063e",
+  "p": "X m60 driver;other u later_crash_driver",
+  "note": "X reports 80 km/h, rain confirmed, slippery substance alleged. Second driver admitted excess speed in separate event. C licence.",
+  "spans": [
+   [
+    17,
+    789
+   ]
+  ],
+  "profile": {
+   "177.X": {
+    "birth_year": 1943
+   }
+  }
+ },
+ "178": {
+  "id": "SR_CH_40e3e65842e63318",
+  "p": "X m driver;A f injured_cyclist",
+  "note": "Continued after seeing injured cyclist on road. Abrasions, bruises, concussion and bicycle damage. Signal and priority allegations disputed, unrelated charges excluded. C costs.",
+  "spans": [
+   [
+    16,
+    527
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "injured_cyclist_and_departure",
+  "accident": true
+ },
+ "179": {
+  "id": "SR_CH_40f726d6f8d4308e",
+  "p": "X f driver;A.A f seriously_injured_mother;A.B v3 deceased_daughter;A.C b1 son_in_pram",
+  "note": "Mother and daughter struck, son in pram missed. Daughter died following day. Dispute over pedestrian timing and avoidance, no definitive fault. C contests.",
+  "spans": [
+   [
+    16,
+    1175
+   ],
+   [
+    2573,
+    3019
+   ]
+  ],
+  "cat": null,
+  "kind": "fatal_pedestrian_collision",
+  "ages": {
+   "179.A.A": 31
+  },
+  "profile": {
+   "179.A.A": {
+    "children_minimum": 2
+   }
+  }
+ },
+ "180": {
+  "id": "SR_CH_4143fd05f51a4297",
+  "p": "D m47 injured_driver;other u honda_driver",
+  "note": "Honda hit Mitsubishi right side. Ended facing wrong way after rotation. Back pain predates collision. C combines claims for unrelated occupational injury.",
+  "spans": [
+   [
+    811,
+    1368
+   ]
+  ],
+  "profile": {
+   "180.D": {
+    "birth_year": 1955,
+    "profession": "نجار سابق"
+   }
+  }
+ },
+ "181": {
+  "id": "SR_CH_420a4831bdb68a4f",
+  "p": "Z m47 injured_driver;other u lead_driver;A f treating_doctor",
+  "note": "Mercedes hit lead car after sudden braking. Cervical contusion diagnosed four days later. Later brake tests without conclusion. C benefits.",
+  "spans": [
+   [
+    235,
+    631
+   ],
+   [
+    807,
+    996
+   ],
+   [
+    1099,
+    1283
+   ]
+  ],
+  "profile": {
+   "181.Z": {
+    "birth_year": 1956,
+    "profession": "شريك ومسير شركة يعمل سائقا"
+   }
+  }
+ },
+ "182": {
+  "id": "SR_CH_4211eb5ba7a4e394",
+  "p": "A m35 injured_driver;other u entering_driver;J m treating_doctor",
+  "note": "Dec 9 main road front-side impact and same-day outpatient treatment. Restore symptoms and whiplash, certificate explicitly corrected to Jan 4 2001. C benefits.",
+  "spans": [
+   [
+    255,
+    794
+   ]
+  ],
+  "profile": {
+   "182.A": {
+    "birth_year": 1964,
+    "profession": "صانع منصات تحميل"
+   }
+  }
+ },
+ "183": {
+  "id": "SR_CH_42601d6cb075ea00",
+  "p": "A m uphill_driver;I u overtaken_driver;C f downhill_driver;B m partner_front_passenger",
+  "note": "Double line, C crossed both uphill lanes after impact. B and C named in compensation, injury attribution and total unclear. C appeal. Hold pending reliable casualty count.",
+  "spans": [
+   [
+    1402,
+    2378
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true
+ },
+ "184": {
+  "id": "SR_CH_4369323a18946f96",
+  "p": "A m driver;B u van_driver;C m avoiding_driver;D u witness_driver",
+  "note": "A facing wrong way only after spins. D stopped, B impacted, C avoided and hit rail 80 m away. A’s unknown car explanation contradicted by D. C disputes evidentiary procedure.",
+  "spans": [
+   [
+    4,
+    680
+   ],
+   [
+    987,
+    1108
+   ],
+   [
+    2291,
+    2413
+   ]
+  ]
+ },
+ "185": {
+  "id": "SR_CH_43b610c33e90be49",
+  "p": "X m rear_driver;Y m middle_driver;Z u lead_driver",
+  "note": "100 km/h with X 20–25 m behind Y. X hit Y then Z. Glare self-report only. No injuries. C licence.",
+  "spans": [
+   [
+    16,
+    949
+   ]
+  ]
+ },
+ "186": {
+  "id": "SR_CH_43b9c548da80174c",
+  "p": "D m26 injured_driver",
+  "note": "Tyre blowout, L2 burst fracture and incomplete paraplegia. C insurance.",
+  "spans": [
+   [
+    179,
+    509
+   ]
+  ],
+  "profile": {
+   "186.D": {
+    "birth_year": 1978,
+    "profession": "سائق"
+   }
+  }
+ },
+ "189": {
+  "id": "SR_CH_453dae7d135ec38d",
+  "p": "X m suspected_shooter;A m deceased_passenger;C f partner_witness_threatened",
+  "note": "Restore alleged EUR 30000 drug debt. Threat and later shot, slope disposal, separate threat to C. Car is crime scene, no traffic incident. C disputes.",
+  "spans": [
+   [
+    488,
+    2067
+   ]
+  ],
+  "cat": "PJ",
+  "kind": "fatal_shooting_and_threats",
+  "accident": false
+ },
+ "190": {
+  "id": "SR_CH_45dd19fe4f1d505c",
+  "p": "X m driver;A m injured_cyclist;B u second_cyclist",
+  "note": "Spitting only perceived. Reversed toward both cyclists, struck A and damaged bicycle. C sentence, prior unrelated fire excluded.",
+  "spans": [
+   [
+    29,
+    671
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "vehicle_used_against_cyclists",
+  "accident": true
+ },
+ "191": {
+  "id": "SR_CH_45ef7cfcf4ed0cc3",
+  "p": "H m30 injured_driver;wife f pregnant_passenger;other u seat_driver;others u additional_passengers",
+  "note": "Seat made two contacts, Honda then hit parked van. Wife heavily pregnant, no injury specified for her. H hospitalised Feb 24–28 despite Feb 26 report date. C requests scans only.",
+  "spans": [
+   [
+    223,
+    369
+   ],
+   [
+    479,
+    1116
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "191.wife": 29
+  },
+  "profile": {
+   "191.H": {
+    "birth_year": 1973,
+    "profession": "مشغل آلات",
+    "marital_status_ar": "متزوج"
+   }
+  }
+ }
+}

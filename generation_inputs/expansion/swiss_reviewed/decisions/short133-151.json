@@ -1,0 +1,258 @@
+{
+ "368": {
+  "id": "SR_CH_b58f7d66229ed52a",
+  "p": "A m cyclist;B m motorcyclist;passenger f motorcycle_passenger",
+  "note": "Restore conflicting accounts and B passing on right. C disputes transcript and witness procedure. Three fell, injuries unspecified.",
+  "spans": [
+   [
+    4,
+    891
+   ],
+   [
+    1569,
+    1642
+   ],
+   [
+    2122,
+    2363
+   ]
+  ]
+ },
+ "380": {
+  "id": "SR_CH_be07af4a7b8a03aa",
+  "p": "A m18 speeding_driver;other m lightly_injured_driver;front f seriously_injured_passenger;B f deceased_rear_passenger",
+  "note": "Born Jan 1990, 18 in Nov 2008. Extreme urban speeding, no numerical speed or intent inferred. One death, two injured. C residency.",
+  "spans": [
+   [
+    202,
+    532
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "extreme_speed_fatal_collision",
+  "accident": true
+ },
+ "387": {
+  "id": "SR_CH_c179489c8a8e15bd",
+  "p": "X m injured_turning_driver;other m injured_oncoming_driver",
+  "note": "Left turn priority conflict, both drivers injured, severity unspecified. C penalty.",
+  "spans": [
+   [
+    203,
+    564
+   ]
+  ]
+ },
+ "429": {
+  "id": "SR_CH_da869725ef2a15c2",
+  "p": "X m scooter_rider;B b4 injured_child;C v9 accompanying_sister;A f mother",
+  "note": "4 years 11 months. Restore school journey with sister instead of mother, no training and speed limit 60. No attribution to diagnosis. C damages.",
+  "spans": [
+   [
+    11,
+    918
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "429.B": {
+    "additional_months": 11
+   },
+   "429.A": {
+    "children_minimum": 2
+   }
+  },
+  "ages": {
+   "429.A": 34
+  }
+ },
+ "470": {
+  "id": "SR_CH_f4457fe4870bce1d",
+  "p": "X m rear_driver;lead f first_driver;middle u middle_driver",
+  "note": "Sun glare first car, middle braked then pushed into first. No injuries. C submissions.",
+  "spans": [
+   [
+    29,
+    547
+   ]
+  ]
+ },
+ "575": {
+  "id": "PJ_CH_2bd5e62f034e6f96",
+  "p": "X m alleged_participant;others u co_packers",
+  "note": "C identifies disputed May 2003 lot of 7 kg. Do not add to >10 kg mixture, 2260 g pure. Two financial operations CHF 7000 total.",
+  "spans": [
+   [
+    16,
+    289
+   ],
+   [
+    457,
+    679
+   ],
+   [
+    1395,
+    1442
+   ]
+  ]
+ },
+ "613": {
+  "id": "PJ_CH_428427b4806f088b",
+  "p": "X m courier;A.A f directing_supplier;B.A m husband_handover;recipient u station_recipient;sender u unknown_sender",
+  "note": "Restore suitcase ≥600 g mix at 50%, CHF 40000 reverse handoff week later. Keep three absence periods and approximate benefits separate. No C.",
+  "spans": [
+   [
+    1019,
+    2193
+   ]
+  ]
+ },
+ "679": {
+  "id": "PJ_CH_65fbe71282bc0c7f",
+  "p": "X m suspect;A u co_participant;others u occasional_participants;victims m targeted_men",
+  "note": "Over 20 incidents four cities, some struck, codes and withdrawals, about 21000 CHF. Personal use interrupted. No C.",
+  "spans": [
+   [
+    29,
+    766
+   ]
+  ]
+ },
+ "686": {
+  "id": "PJ_CH_69a1bc2e715faccc",
+  "p": "X m reporting_party_suspect;partner f list_assistant;burglar u unknown_intruder",
+  "note": "Add two submissions 76 plus 16 lines, disputed camera and whisky, initially withheld payout and lower estimate. No partner complicity inferred. Separate suppressor allegation. C disputes fraud.",
+  "spans": [
+   [
+    16,
+    1504
+   ]
+  ],
+  "cat": null,
+  "kind": "alleged_inflated_burglary_claim"
+ },
+ "693": {
+  "id": "PJ_CH_6d967c2eac2d8571",
+  "p": "X m injured_suspect;A f victim;mother f threatened_relative;child n child_reference",
+  "note": "Restore Jan departure, threats and suspect's fractures descending after attack. Rifle left on balcony. Other driving matters unrelated. No C.",
+  "spans": [
+   [
+    1050,
+    1249
+   ],
+   [
+    1289,
+    1948
+   ]
+  ]
+ },
+ "729": {
+  "id": "PJ_CH_829a128f66a1eba0",
+  "p": "X f complainant_and_participant;Y m neighbor_and_participant;children n children_reference",
+  "note": "Boundary dispute. X tore plans, punched and bit. Both fell, Y restrained X. C allegations not established. No unsupported diagnoses.",
+  "spans": [
+   [
+    821,
+    1657
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "729.X": {
+    "children_minimum": 2
+   }
+  }
+ },
+ "809": {
+  "id": "PJ_CH_aba846f61db04970",
+  "p": "X.A m first_attacker;Y.A m brother_attacker;Z u co_attacker;B m injured_party;C f injured_partner;D m injured_intervener;E u helper",
+  "note": "Two attacks on B, separate blows to C by Z. D uninjured in headlock then facial fractures during pursuit. C competing claims, no inferred intent.",
+  "spans": [
+   [
+    16,
+    1637
+   ]
+  ]
+ },
+ "844": {
+  "id": "PJ_CH_ba335c0085e73a76",
+  "p": "X m suspect;D.Y m deceased_buyer",
+  "note": "CHF 900 for 120 g. Threat perception only. Restore search, items removed, fires in two places and autopsy 15 wounds with breathing ceased before fire exposure. C appeal.",
+  "spans": [
+   [
+    473,
+    1901
+   ]
+  ]
+ },
+ "862": {
+  "id": "PJ_CH_c1f268e5ea04df25",
+  "p": "A m suspect;B m friend_recipient;C f partner_address_holder;E u listed_addressee;buyers u buyers",
+  "note": "Restore three mail orders and payment in kind. First two delivered, MDMA intercepted Nov 11. Exclude national purity average. Separate personal supply and sale quantities. C disputes trafficking.",
+  "spans": [
+   [
+    592,
+    1426
+   ],
+   [
+    1584,
+    1900
+   ]
+  ]
+ },
+ "871": {
+  "id": "PJ_CH_c726b21dcd307314",
+  "p": "X m alleged_distributor;Y u supplier_arrested;Z u second_supplier;A u buyer;others u customers",
+  "note": "Restore Oct 2006 start. 150 g failed. 525 acquired vs 375 supplied. Keep subtotal groups separate from 950.5 gross. Approx 380 pure is later estimate only. C sentence.",
+  "spans": [
+   [
+    424,
+    1627
+   ]
+  ]
+ },
+ "925": {
+  "id": "PJ_CH_ef9b204512429c27",
+  "p": "X m suspect_neighbor;Y m injured_neighbor",
+  "note": "Keep Nov 2006 threat separate from Feb 4 2007 stabbing. Restore police call, flight, emergency care and ongoing effects. Feb 14 interest date unrelated. C appeal.",
+  "spans": [
+   [
+    500,
+    1199
+   ],
+   [
+    1262,
+    1996
+   ]
+  ],
+  "profile": {
+   "925.Y": {
+    "profession": "عامل بناء"
+   }
+  }
+ },
+ "927": {
+  "id": "PJ_CH_f011238b146ab707",
+  "p": "Y.Y u participant_punched;X m participant_both_fights;W u first_fight;Z.Y u second_fight;B m first_striker;A m later_participant;others u companions",
+  "note": "W listed first only. A and Z.Y joined second. B hit Y.Y first. B and A later targets, precise injuries not given. C contests severity.",
+  "spans": [
+   [
+    16,
+    759
+   ]
+  ]
+ },
+ "931": {
+  "id": "PJ_CH_f1942d12b8d8156f",
+  "p": "X m suspect;B m injured_resident;C m partial_witness;D m supervisor",
+  "note": "Sleeping B, scalp 0.7 cm and defensive left index 1 cm. C alerted D, avoid assigning ambiguous sighting. DNA on nearby knife. C appeal.",
+  "spans": [
+   [
+    1023,
+    2170
+   ]
+  ]
+ }
+}

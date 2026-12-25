@@ -1,0 +1,4499 @@
+{
+  "records": [
+    {
+      "id": "BOTH_000324",
+      "driver": "石某某",
+      "changed": true,
+      "notes": [],
+      "method": "full contextual read",
+      "dates": [
+        "2015年4月8日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000325",
+      "driver": "吴某",
+      "changed": true,
+      "notes": [],
+      "method": "full contextual read",
+      "dates": [
+        "2016年10月9日",
+        "2016年10月10日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000328",
+      "driver": "王某甲",
+      "changed": true,
+      "notes": [],
+      "method": "full contextual read",
+      "dates": [
+        "2015年3月6日",
+        "2015年3月6日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000329",
+      "driver": "曹某某",
+      "changed": true,
+      "notes": [],
+      "method": "full contextual read",
+      "dates": [
+        "2016年3月23日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000330",
+      "driver": "陈某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2015年9月17日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000335",
+      "driver": "温某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年3月25日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000336",
+      "driver": "张某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年9月6日",
+        "2014年9月23日",
+        "2014年9月6日",
+        "2014年9月10日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000338",
+      "driver": "王某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年10月4日",
+        "2016年10月4日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000341",
+      "driver": "蒋某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2017年3月12日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000342",
+      "driver": "孙某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2017年2月8日",
+        "2017年2月8日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000343",
+      "driver": "叶某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年6月7日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000346",
+      "driver": "金某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年11月7日",
+        "2014年11月7日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000350",
+      "driver": "张某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年7月21日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000351",
+      "driver": "刘1某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年5月14日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000354",
+      "driver": "曲某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年5月14日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000356",
+      "driver": "严某贵",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年9月13日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000363",
+      "driver": "郭某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年10月28日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000364",
+      "driver": "赵某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2017年7月11日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000365",
+      "driver": "芦某甲",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年9月4日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000366",
+      "driver": "范某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2015年5月28日",
+        "2015年5月28日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000368",
+      "driver": "陈1某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年12月11日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000370",
+      "driver": "洪某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2017年4月2日",
+        "2017年4月2日",
+        "4月3日",
+        "2017年4月2日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000371",
+      "driver": "董某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年10月6日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000375",
+      "driver": "潘某甲",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2015年3月30日",
+        "2015年5月15日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000377",
+      "driver": "王某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2017年1月3日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000382",
+      "driver": "李2某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年1月18日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000384",
+      "driver": "张某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2015年8月24日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000387",
+      "driver": "王×",
+      "changed": true,
+      "notes": [],
+      "method": "full contextual read",
+      "dates": [
+        "2014年4月8日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000389",
+      "driver": "李某甲",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2015年12月11日",
+        "2015年12月14日",
+        "2015年12月11日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000825",
+      "driver": "杜某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年7月31日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000392",
+      "driver": "卢某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2017年3月7日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000393",
+      "driver": "朱某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2017年3月22日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000398",
+      "driver": "鲁某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年10月3日",
+        "2014年10月9日",
+        "2014年10月17日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000400",
+      "driver": "刘某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年2月15日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000826",
+      "driver": "王2某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2011年1月4日",
+        "2014年5月20日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000827",
+      "driver": "任某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2013年12月2日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000405",
+      "driver": "郭某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2015年2月7日",
+        "2015年2月14日",
+        "2015年2月14日",
+        "2015年3月27日",
+        "2015年3月12日"
+      ],
+      "source_event_clauses": 8,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000406",
+      "driver": "刘某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2013年7月14日",
+        "2014年10月26日",
+        "2014年11月8日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000828",
+      "driver": "张2某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年10月27日",
+        "2016年11月7日",
+        "2016年9月20日",
+        "2016年11月2日",
+        "2017年2月24日",
+        "2017年3月6日",
+        "2017年3月12日",
+        "2017年3月19日",
+        "2017年3月19日",
+        "2017年3月20日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000829",
+      "driver": "孙1某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2015年6月4日",
+        "2014年4月6日",
+        "2015年2月4日",
+        "2015年8月30日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000830",
+      "driver": "姚某甲",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年12月5日",
+        "2014年11月2日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000831",
+      "driver": "宋某某",
+      "changed": true,
+      "notes": [
+        "20:00"
+      ],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年12月7日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000411",
+      "driver": "程××",
+      "changed": true,
+      "notes": [
+        "14:00"
+      ],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2015年2月9日",
+        "2015年4月11日",
+        "2015年4月19日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000412",
+      "driver": "余某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年11月25日",
+        "2014年11月29日",
+        "2014年12月17日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000413",
+      "driver": "周2某",
+      "changed": true,
+      "notes": [
+        "12:00"
+      ],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "1月7日",
+        "2016年1月8日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000832",
+      "driver": "孟某某",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing"
+      ],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2011年7月15日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000415",
+      "driver": "王1某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2013年8月18日",
+        "2013年8月21日",
+        "2015年3月10日",
+        "2015年3月10日",
+        "2015年3月27日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000417",
+      "driver": "白某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年11月26日",
+        "2016年12月29日",
+        "2017年1月4日",
+        "2017年1月5日",
+        "2017年1月5日",
+        "2017年1月9日",
+        "2016年10月1日",
+        "2016年10月1日",
+        "2016年10月2日"
+      ],
+      "source_event_clauses": 13,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000419",
+      "driver": "谢某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年12月22日",
+        "2017年1月3日",
+        "2017年1月4日",
+        "2017年2月18日",
+        "2016年4月22日",
+        "2016年4月22日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000420",
+      "driver": "潘某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年9月10日",
+        "2014年10月23日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000834",
+      "driver": "钟某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2012年5月21日",
+        "2012年6月26日",
+        "2017年2月26日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000835",
+      "driver": "林某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2015年2月8日",
+        "2014年12月18日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000426",
+      "driver": "赵2某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2016年4月14日",
+        "2015年9月18日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000427",
+      "driver": "黄某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2013年7月6日",
+        "2014年7月21日",
+        "2013年7月5日",
+        "7月6日"
+      ],
+      "source_event_clauses": 1,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000428",
+      "driver": "左某某",
+      "changed": true,
+      "notes": [],
+      "method": "Full Chinese packet read and compared with Arabic report and profiles. Police-stage scope.",
+      "dates": [
+        "2014年5月29日",
+        "2014年1月20日",
+        "2014年1月21日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000429",
+      "driver": "朴某某",
+      "changed": true,
+      "notes": [
+        "10:40"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年5月20日",
+        "2013年4月17日",
+        "2013年4月28日",
+        "2013年5月3日",
+        "2013年5月27日",
+        "2013年7月4日",
+        "7月16日",
+        "2013年10月9日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000434",
+      "driver": "李某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年6月22日",
+        "7月3日",
+        "2015年7月7日",
+        "2014年12月29日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000437",
+      "driver": "李某甲",
+      "changed": true,
+      "notes": [
+        "20:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年9月15日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000837",
+      "driver": "雷某甲",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年6月3日",
+        "2015年7月16日",
+        "2015年6月8日",
+        "2015年8月24日",
+        "2015年10月4日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000440",
+      "driver": "季某和",
+      "changed": true,
+      "notes": [
+        "15:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年10月3日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000441",
+      "driver": "杨某某",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing",
+        "21:35"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年12月14日",
+        "2014年4月9日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000442",
+      "driver": "夏某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年6月17日",
+        "2017年6月16日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000443",
+      "driver": "曹某",
+      "changed": true,
+      "notes": [
+        "00:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年4月18日",
+        "2015年5月13日",
+        "2014年5月14日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000444",
+      "driver": "陈2某",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing",
+        "15:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年8月11日",
+        "2013年8月13日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000446",
+      "driver": "郭某",
+      "changed": true,
+      "notes": [
+        "22:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年7月6日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000447",
+      "driver": "段某",
+      "changed": true,
+      "notes": [
+        "19:40"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年12月1日",
+        "2014年12月5日",
+        "2014年12月12日",
+        "2014年12月18日",
+        "2014年12月21日",
+        "2014年12月26日",
+        "2014年12月26日",
+        "2014年12月31日",
+        "2015年1月2日",
+        "2015年4月26日",
+        "2014年11月21日",
+        "2013年9月11日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000448",
+      "driver": "宋某甲",
+      "changed": true,
+      "notes": [
+        "14:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年5月17日",
+        "2015年8月24日",
+        "2015年8月24日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000449",
+      "driver": "刘某",
+      "changed": true,
+      "notes": [
+        "18:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年12月19日",
+        "2016年12月22日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000839",
+      "driver": "张2某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年1月22日",
+        "2013年1月26日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000452",
+      "driver": "张某",
+      "changed": true,
+      "notes": [
+        "05:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年5月25日",
+        "2017年7月18日",
+        "2017年7月21日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000840",
+      "driver": "廖某",
+      "changed": true,
+      "notes": [
+        "20:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年2月8日",
+        "2016年12月30日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000455",
+      "driver": "刘某某",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing",
+        "19:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年8月16日",
+        "2014年8月20日",
+        "2016年8月5日",
+        "2016年8月25日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000456",
+      "driver": "杨1某",
+      "changed": true,
+      "notes": [
+        "08:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年6月9日",
+        "2016年6月15日",
+        "2016年7月1日",
+        "2016年7月2日"
+      ],
+      "source_event_clauses": 9,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000458",
+      "driver": "李某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年7月20日",
+        "2016年7月19日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000842",
+      "driver": "张某甲",
+      "changed": true,
+      "notes": [
+        "13:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年10月26日",
+        "2013年7月10日",
+        "2014年11月17日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000461",
+      "driver": "解某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年4月21日",
+        "2015年10月28日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000463",
+      "driver": "王某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年3月31日",
+        "2012年4月6日",
+        "2012年4月7日",
+        "2012年4月14日",
+        "2012年4月18日",
+        "2012年4月23日",
+        "2012年5月1日",
+        "2012年5月10日",
+        "2012年5月22日",
+        "2012年6月3日",
+        "2012年6月10日",
+        "2012年2月29日",
+        "2012年3月14日",
+        "2012年5月3日",
+        "2012年5月24日",
+        "2012年6月9日",
+        "2012年7月5日",
+        "2012年7月24日",
+        "2012年7月25日",
+        "2014年12月17日"
+      ],
+      "source_event_clauses": 26,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000465",
+      "driver": "唐某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年12月9日",
+        "2015年11月4日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000466",
+      "driver": "叶某某",
+      "changed": true,
+      "notes": [
+        "22:15"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年10月25日",
+        "2016年6月11日"
+      ],
+      "source_event_clauses": 1,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000467",
+      "driver": "蔡某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年5月23日",
+        "2012年5月24日",
+        "2011年10月19日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000468",
+      "driver": "黄某1",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年1月20日",
+        "2016年10月17日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000469",
+      "driver": "李某甲",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年11月7日",
+        "2015年10月24日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000471",
+      "driver": "刘某甲",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年6月10日",
+        "2014年9月18日",
+        "2014年10月25日",
+        "2014年10月20日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000472",
+      "driver": "张某某",
+      "changed": true,
+      "notes": [
+        "21:25"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年11月6日",
+        "2015年11月22日",
+        "2015年12月30日",
+        "2014年6月23日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000475",
+      "driver": "谢某",
+      "changed": true,
+      "notes": [
+        "20:00",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年4月26日",
+        "2015年9月13日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000476",
+      "driver": "蒲某",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年10月22日",
+        "2013年12月20日",
+        "2014年1月14日",
+        "2014年1月14日",
+        "2014年2月15日",
+        "2012年10月22日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000477",
+      "driver": "白某某",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing",
+        "01:40"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年8月21日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000843",
+      "driver": "郑2某",
+      "changed": true,
+      "notes": [
+        "13:52"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年5月13日",
+        "9月2日",
+        "2015年5月13日",
+        "2015年9月2日",
+        "2015年9月2日",
+        "2015年9月2日",
+        "2015年4月4日",
+        "2015年9月8日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000479",
+      "driver": "陈某",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing",
+        "20:00",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年5月2日",
+        "2016年5月11日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000844",
+      "driver": "宋某某",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing",
+        "15:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年2月22日",
+        "2014年8月17日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000481",
+      "driver": "程1某",
+      "changed": true,
+      "notes": [
+        "18:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年7月25日",
+        "2013年10月1日",
+        "2013年11月26日",
+        "2013年12月17日",
+        "2013年12月17日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000483",
+      "driver": "王某",
+      "changed": true,
+      "notes": [
+        "11:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年10月21日",
+        "2017年3月18日",
+        "2017年3月25日",
+        "2017年4月30日",
+        "2017年4月30日",
+        "2017年5月1日",
+        "2017年5月1日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000484",
+      "driver": "姚某",
+      "changed": true,
+      "notes": [
+        "20:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年7月9日",
+        "2015年10月14日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000485",
+      "driver": "张某某",
+      "changed": true,
+      "notes": [
+        "17:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年12月31日",
+        "2014年1月1日",
+        "2014年1月3日",
+        "2012年11月9日",
+        "2014年1月4日",
+        "2014年1月25日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000487",
+      "driver": "杨某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年8月13日",
+        "2016年9月8日",
+        "2016年9月16日",
+        "2016年8月16日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000492",
+      "driver": "姜某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年11月4日",
+        "2015年11月17日",
+        "2015年4月12日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000495",
+      "driver": "高某",
+      "changed": true,
+      "notes": [
+        "03:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年8月12日",
+        "2015年3月9日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000496",
+      "driver": "王某某",
+      "changed": true,
+      "notes": [
+        "13:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年8月2日",
+        "2016年8月28日",
+        "2016年9月11日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000497",
+      "driver": "汤某",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing"
+      ],
+      "method": "full contextual read",
+      "dates": [
+        "2013年9月2日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000498",
+      "driver": "陈某某",
+      "changed": true,
+      "notes": [
+        "14:20"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年8月21日",
+        "2014年1月27日",
+        "2015年3月20日",
+        "2015年3月20日",
+        "2014年8月21日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000500",
+      "driver": "徐某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年8月5日",
+        "8月6日",
+        "2013年11月17日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000501",
+      "driver": "滕某隆",
+      "changed": true,
+      "notes": [
+        "01:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年8月18日",
+        "2015年12月7日",
+        "2015年4月17日",
+        "2015年5月28日",
+        "2015年6月7日",
+        "2015年6月8日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000502",
+      "driver": "吴某",
+      "changed": true,
+      "notes": [
+        "17:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年3月10日",
+        "2017年3月10日",
+        "2017年2月6日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000503",
+      "driver": "张3某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年1月18日",
+        "2017年2月22日",
+        "2016年7月23日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000505",
+      "driver": "于某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年9月14日",
+        "2016年11月4日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000507",
+      "driver": "付XX",
+      "changed": true,
+      "notes": [
+        "10:00"
+      ],
+      "method": "full contextual read",
+      "dates": [
+        "2015年1月13日",
+        "2015年1月30日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000509",
+      "driver": "刘某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年11月22日",
+        "2014年9月14日",
+        "2014年11月1日",
+        "2014年11月8日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000511",
+      "driver": "何某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年3月17日",
+        "2014年4月6日",
+        "2014年4月7日",
+        "2014年5月22日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000513",
+      "driver": "曹2某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年8月15日",
+        "2016年8月16日",
+        "2016年10月6日",
+        "2016年10月17日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000846",
+      "driver": "刘2某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年4月18日",
+        "2014年8月27日",
+        "2014年8月29日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000519",
+      "driver": "程某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年7月14日",
+        "2014年6月9日",
+        "2014年6月9日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000520",
+      "driver": "郑2某",
+      "changed": true,
+      "notes": [
+        "19:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年8月30日",
+        "2013年1月15日",
+        "2013年1月26日",
+        "2013年3月22日",
+        "2013年3月23日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000521",
+      "driver": "宋某甲",
+      "changed": true,
+      "notes": [
+        "08:42"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年5月29日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000522",
+      "driver": "潘某",
+      "changed": true,
+      "notes": [
+        "21:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年6月12日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000523",
+      "driver": "李某某",
+      "changed": true,
+      "notes": [
+        "20:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年7月20日",
+        "2016年7月21日",
+        "2016年10月10日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000524",
+      "driver": "陈某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年9月20日",
+        "2015年12月7日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000528",
+      "driver": "赵1某",
+      "changed": true,
+      "notes": [
+        "07:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2011年6月24日",
+        "2011年9月16日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000530",
+      "driver": "张X",
+      "changed": true,
+      "notes": [
+        "21:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年4月27日",
+        "2015年11月22日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000531",
+      "driver": "武某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年11月28日",
+        "2012年11月28日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000533",
+      "driver": "张某",
+      "changed": true,
+      "notes": [
+        "13:00",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年6月3日",
+        "2016年6月11日",
+        "2016年11月26日",
+        "2016年12月9日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000536",
+      "driver": "李某甲",
+      "changed": true,
+      "notes": [
+        "00:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2011年6月12日",
+        "2014年8月21日",
+        "2014年5月15日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000538",
+      "driver": "张某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年8月10日",
+        "2015年8月10日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000539",
+      "driver": "李某某",
+      "changed": true,
+      "notes": [
+        "18:00",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年2月18日",
+        "2016年2月28日",
+        "2016年3月8日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000541",
+      "driver": "李1某",
+      "changed": true,
+      "notes": [
+        "22:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年5月15日",
+        "2015年10月24日",
+        "2016年4月11日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000543",
+      "driver": "张某",
+      "changed": true,
+      "notes": [
+        "21:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年4月8日",
+        "2016年4月22日",
+        "2016年4月23日",
+        "2016年4月23日",
+        "2016年4月26日",
+        "2016年4月28日",
+        "2016年12月16日"
+      ],
+      "source_event_clauses": 10,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000544",
+      "driver": "李1某",
+      "changed": true,
+      "notes": [
+        "06:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2008年11月15日",
+        "2010年1月2日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000545",
+      "driver": "黄某",
+      "changed": true,
+      "notes": [
+        "22:00",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年4月18日",
+        "2016年4月20日",
+        "2016年5月22日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000546",
+      "driver": "吴某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年5月4日",
+        "2017年4月30日",
+        "2017年5月2日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000547",
+      "driver": "李某甲",
+      "changed": true,
+      "notes": [
+        "00:40",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年4月14日",
+        "2016年4月20日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000548",
+      "driver": "禹某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年2月16日",
+        "2015年2月16日",
+        "2015年2月16日",
+        "2015年2月20日",
+        "2015年3月19日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000549",
+      "driver": "赵某",
+      "changed": true,
+      "notes": [
+        "22:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年7月1日",
+        "2016年8月24日",
+        "2016年9月4日",
+        "2016年10月1日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000550",
+      "driver": "黄某林",
+      "changed": true,
+      "notes": [
+        "removed unsupported reversing",
+        "23:57",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年6月29日",
+        "2014年5月3日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000552",
+      "driver": "高1某",
+      "changed": true,
+      "notes": [
+        "20:25"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年1月2日",
+        "2016年9月20日",
+        "2014年8月17日",
+        "2017年1月7日",
+        "2016年11月15日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000553",
+      "driver": "张某甲",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年3月23日",
+        "2016年3月23日",
+        "2016年3月23日",
+        "2016年3月23日",
+        "2016年3月30日",
+        "2016年3月30日"
+      ],
+      "source_event_clauses": 10,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000554",
+      "driver": "蔡2某",
+      "changed": true,
+      "notes": [
+        "12:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年5月8日",
+        "2016年7月22日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000556",
+      "driver": "王1某",
+      "changed": true,
+      "notes": [
+        "21:00",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年5月11日",
+        "2016年1月19日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000558",
+      "driver": "杨某某",
+      "changed": true,
+      "notes": [
+        "23:30",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年5月18日",
+        "2014年5月18日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000560",
+      "driver": "赵某",
+      "changed": true,
+      "notes": [
+        "08:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年5月15日",
+        "2014年12月11日",
+        "2014年12月18日",
+        "2014年3月27日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000562",
+      "driver": "凡蒙蒙",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年9月22日",
+        "2015年10月12日",
+        "2016年5月27日",
+        "2016年6月30日",
+        "2016年10月2日",
+        "2017年6月13日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000563",
+      "driver": "李某",
+      "changed": true,
+      "notes": [
+        "13:20"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年12月16日",
+        "2015年3月4日",
+        "2015年4月27日",
+        "2015年5月24日",
+        "2015年5月31日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000566",
+      "driver": "董某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年8月15日",
+        "2016年8月23日",
+        "2016年9月15日",
+        "2015年9月25日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000849",
+      "driver": "陶某",
+      "changed": true,
+      "notes": [
+        "03:30",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年7月13日",
+        "2015年7月8日",
+        "2015年6月11日",
+        "2015年7月6日"
+      ],
+      "source_event_clauses": 8,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000568",
+      "driver": "朱某",
+      "changed": true,
+      "notes": [
+        "19:20",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年2月26日",
+        "2016年6月13日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000569",
+      "driver": "邬某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年11月5日",
+        "2015年10月21日",
+        "2015年10月22日",
+        "2015年11月23日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000570",
+      "driver": "熊某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年7月5日",
+        "2016年7月10日",
+        "2016年7月17日",
+        "2016年7月18日",
+        "2016年7月23日",
+        "2016年7月7日",
+        "2016年7月27日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000571",
+      "driver": "兰某某",
+      "changed": true,
+      "notes": [
+        "13:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年11月2日",
+        "2013年7月24日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000572",
+      "driver": "李某甲",
+      "changed": true,
+      "notes": [
+        "19:52"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年2月11日",
+        "2014年12月8日"
+      ],
+      "source_event_clauses": 1,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000573",
+      "driver": "盖某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年4月27日",
+        "2017年4月27日",
+        "5月14日",
+        "2017年5月6日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000577",
+      "driver": "孙某某",
+      "changed": true,
+      "notes": [
+        "13:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年3月11日",
+        "2014年3月19日",
+        "2014年3月31日",
+        "2014年4月13日",
+        "2015年12月12日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000578",
+      "driver": "刘2某",
+      "changed": true,
+      "notes": [
+        "driver corrected",
+        "19:00"
+      ],
+      "method": "full contextual read",
+      "dates": [
+        "2014年11月10日",
+        "2014年11月5日",
+        "2015年2月2日",
+        "2015年3月15日",
+        "2015年6月3日",
+        "2016年9月20日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000579",
+      "driver": "谢2某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "11月4日",
+        "2015年7月25日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000581",
+      "driver": "陈某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2011年12月28日",
+        "2011年12月28日",
+        "2013年10月9日",
+        "2013年10月9日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000582",
+      "driver": "郭XX",
+      "changed": true,
+      "notes": [
+        "16:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年3月25日",
+        "2014年6月14日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000586",
+      "driver": "张某",
+      "changed": true,
+      "notes": [
+        "14:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年2月5日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000587",
+      "driver": "李某",
+      "changed": true,
+      "notes": [
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年7月1日",
+        "2016年7月6日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000588",
+      "driver": "肖某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年7月4日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000589",
+      "driver": "解通",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年2月3日",
+        "2013年2月3日",
+        "2013年4月27日",
+        "2013年2月5日",
+        "2013年1月20日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000590",
+      "driver": "崔某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年5月23日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000592",
+      "driver": "孔2某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年2月16日",
+        "2014年4月5日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000593",
+      "driver": "陈某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年7月4日",
+        "2016年7月4日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000594",
+      "driver": "张某甲",
+      "changed": true,
+      "notes": [
+        "15:00",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2011年10月3日",
+        "2013年4月10日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000595",
+      "driver": "赵某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年3月5日"
+      ],
+      "source_event_clauses": 9,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000596",
+      "driver": "李3某",
+      "changed": true,
+      "notes": [
+        "20:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年7月1日"
+      ],
+      "source_event_clauses": 16,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000597",
+      "driver": "贾某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年5月23日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000598",
+      "driver": "黄3某",
+      "changed": true,
+      "notes": [
+        "fraud date replaced by collision date"
+      ],
+      "method": "full contextual read",
+      "dates": [
+        "2015年4月26日",
+        "6月9日",
+        "6月16日",
+        "7月6日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000599",
+      "driver": "朱某",
+      "changed": true,
+      "notes": [
+        "02:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年3月28日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000600",
+      "driver": "衡某某",
+      "changed": true,
+      "notes": [
+        "22:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年11月29日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000850",
+      "driver": "符某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年8月12日",
+        "2015年12月8日",
+        "2016年3月24日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000854",
+      "driver": "黄某",
+      "changed": true,
+      "notes": [
+        "23:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年4月2日",
+        "6月6日",
+        "7月16日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000856",
+      "driver": "刘某某",
+      "changed": true,
+      "notes": [
+        "23:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年7月21日",
+        "2016年7月22日",
+        "2016年11月2日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000857",
+      "driver": "贾某甲",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年8月25日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000859",
+      "driver": "雷某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年6月2日",
+        "2013年6月2日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000862",
+      "driver": "张1某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年9月6日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000863",
+      "driver": "贺某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年12月23日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000864",
+      "driver": "王某某",
+      "changed": true,
+      "notes": [
+        "14:10"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "3月29日",
+        "2013年7月29日"
+      ],
+      "source_event_clauses": 1,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000866",
+      "driver": "李某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年12月9日",
+        "2017年2月17日",
+        "4月6日",
+        "2017年4月6日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000867",
+      "driver": "李某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年5月22日",
+        "2016年5月24日",
+        "2016年5月22日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000868",
+      "driver": "潘某",
+      "changed": true,
+      "notes": [
+        "04:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年10月20日",
+        "2014年8月28日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000869",
+      "driver": "李某",
+      "changed": true,
+      "notes": [
+        "22:55"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年9月18日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000627",
+      "driver": "闫某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年8月30日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000630",
+      "driver": "薛某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年1月21日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000631",
+      "driver": "郑某",
+      "changed": true,
+      "notes": [
+        "01:10"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年6月5日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000873",
+      "driver": "谢某甲",
+      "changed": true,
+      "notes": [
+        "13:35"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年6月4日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000875",
+      "driver": "孙某",
+      "changed": true,
+      "notes": [
+        "19:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2011年12月24日",
+        "12月25日"
+      ],
+      "source_event_clauses": 9,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000876",
+      "driver": "张某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年9月13日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000877",
+      "driver": "曹某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年6月16日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000879",
+      "driver": "李某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年9月3日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000883",
+      "driver": "姚某",
+      "changed": true,
+      "notes": [
+        "13:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年6月12日"
+      ],
+      "source_event_clauses": 15,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000885",
+      "driver": "李某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年10月9日",
+        "2017年3月16日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000890",
+      "driver": "林某甲",
+      "changed": true,
+      "notes": [
+        "22:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年12月17日",
+        "2015年5月1日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000891",
+      "driver": "李某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年9月3日",
+        "2015年10月20日",
+        "2015年10月23日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000897",
+      "driver": "龙1某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年3月2日",
+        "2017年3月3日",
+        "2017年4月14日",
+        "2017年4月18日",
+        "2017年5月25日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000901",
+      "driver": "欧某甲",
+      "changed": true,
+      "notes": [
+        "16:40"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年7月11日",
+        "2015年11月11日",
+        "2015年11月18日",
+        "2015年11月11日",
+        "2015年11月18日",
+        "2016年1月18日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000902",
+      "driver": "李2某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年7月31日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000904",
+      "driver": "王某",
+      "changed": true,
+      "notes": [
+        "22:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年2月28日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000911",
+      "driver": "王某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年6月24日",
+        "2013年6月25日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000913",
+      "driver": "李2某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年3月22日",
+        "5月21日",
+        "5月23日"
+      ],
+      "source_event_clauses": 1,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000917",
+      "driver": "易某",
+      "changed": true,
+      "notes": [
+        "15:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年5月30日",
+        "6月2日",
+        "2015年5月27日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000919",
+      "driver": "张某某",
+      "changed": true,
+      "notes": [
+        "张某 treated as shortened 张某某 based on arrest, BAC and licence",
+        "22:00"
+      ],
+      "method": "full contextual read",
+      "dates": [
+        "2014年11月16日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_000921",
+      "driver": "蒲某",
+      "changed": true,
+      "notes": [
+        "16:40"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年5月9日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000685",
+      "driver": "陆某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年9月17日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000925",
+      "driver": "周某",
+      "changed": true,
+      "notes": [
+        "20:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年6月16日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000927",
+      "driver": "凡某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年10月12日",
+        "2014年10月12日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000696",
+      "driver": "梁1某",
+      "changed": true,
+      "notes": [
+        "16:18"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年12月1日",
+        "2013年9月12日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000933",
+      "driver": "陈某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年9月29日",
+        "2015年7月3日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000940",
+      "driver": "李某",
+      "changed": true,
+      "notes": [
+        "21:05"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年6月29日",
+        "2016年11月6日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000945",
+      "driver": "汪1某",
+      "changed": true,
+      "notes": [
+        "20:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年9月3日",
+        "2016年9月16日",
+        "2016年9月17日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000946",
+      "driver": "田某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年4月26日",
+        "2016年5月29日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000957",
+      "driver": "许某甲",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2011年6月25日",
+        "2014年7月2日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000960",
+      "driver": "何1某",
+      "changed": true,
+      "notes": [
+        "22:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年5月29日",
+        "2017年8月26日",
+        "2017年9月14日",
+        "2017年9月15日",
+        "2017年9月16日",
+        "2017年9月20日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000961",
+      "driver": "张某某",
+      "changed": true,
+      "notes": [
+        "15:55"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年9月9日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000965",
+      "driver": "于某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "10月29日",
+        "10月30日",
+        "2016年7月27日"
+      ],
+      "source_event_clauses": 10,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000967",
+      "driver": "武某甲",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年12月16日",
+        "2014年2月27日",
+        "2014年4月29日",
+        "2014年4月29日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000970",
+      "driver": "刘某",
+      "changed": true,
+      "notes": [
+        "15:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年12月2日",
+        "2014年12月1日",
+        "2014年12月14日",
+        "2015年7月4日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000972",
+      "driver": "罗某",
+      "changed": true,
+      "notes": [
+        "03:45"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2011年8月20日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000742",
+      "driver": "黄某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年7月25日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000974",
+      "driver": "李某某",
+      "changed": true,
+      "notes": [
+        "22:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年12月1日",
+        "2015年12月1日",
+        "2015年12月7日",
+        "2016年5月23日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000975",
+      "driver": "庞某甲",
+      "changed": true,
+      "notes": [
+        "14:30",
+        "licence"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年11月22日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000977",
+      "driver": "蔡某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2007年6月7日",
+        "2017年6月6日",
+        "2013年8月20日",
+        "2013年11月21日",
+        "2014年8月18日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000978",
+      "driver": "吴某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年3月29日",
+        "2012年2月10日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000981",
+      "driver": "李某甲",
+      "changed": true,
+      "notes": [
+        "08:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年12月28日",
+        "2014年7月9日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000982",
+      "driver": "申某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年5月27日",
+        "2015年8月31日",
+        "2015年9月2日",
+        "9月2日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000983",
+      "driver": "谭2某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "7月2日",
+        "2014年7月2日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000986",
+      "driver": "夏某某",
+      "changed": true,
+      "notes": [
+        "11:10"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年3月10日",
+        "2016年2月14日",
+        "2016年3月10日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000988",
+      "driver": "游某",
+      "changed": true,
+      "notes": [
+        "20:30"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年11月8日",
+        "2008年5月1日",
+        "2013年11月13日",
+        "2014年3月27日",
+        "2014年3月31日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000989",
+      "driver": "张某",
+      "changed": true,
+      "notes": [
+        "16:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2008年1月30日",
+        "2015年12月24日",
+        "12月27日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000990",
+      "driver": "金某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年8月1日",
+        "2014年8月6日",
+        "2014年12月3日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000992",
+      "driver": "汤某",
+      "changed": true,
+      "notes": [
+        "23:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年1月7日",
+        "2012年10月15日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000995",
+      "driver": "贾某甲",
+      "changed": true,
+      "notes": [
+        "21:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年3月12日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000999",
+      "driver": "杨某甲",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年5月25日",
+        "2015年5月25日",
+        "5月26日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001000",
+      "driver": "文某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年10月20日",
+        "2014年10月27日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001001",
+      "driver": "马某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2005年6月5日",
+        "2055年12月31日",
+        "2015年11月10日",
+        "2016年8月8日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001003",
+      "driver": "李1某",
+      "changed": true,
+      "notes": [
+        "23:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年12月1日",
+        "2015年12月2日",
+        "2016年5月5日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001005",
+      "driver": "黄某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年2月23日",
+        "3月2日",
+        "2012年2月28日",
+        "3月10日",
+        "6月10日",
+        "2012年3月9日",
+        "5月31日",
+        "2012年3月3日",
+        "6月19日",
+        "2012年10月9日",
+        "2013年12月25日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000777",
+      "driver": "罗某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2011年7月27日",
+        "2014年11月25日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001007",
+      "driver": "陈某",
+      "changed": true,
+      "notes": [
+        "18:45"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "9月15日",
+        "9月21日",
+        "10月3日",
+        "12月5日",
+        "12月8日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001009",
+      "driver": "张某",
+      "changed": true,
+      "notes": [
+        "21:50"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年3月8日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001011",
+      "driver": "黄某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年8月1日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001012",
+      "driver": "熊某",
+      "changed": true,
+      "notes": [
+        "driver corrected",
+        "23:09"
+      ],
+      "method": "full contextual read",
+      "dates": [
+        "12月30日",
+        "2012年12月30日",
+        "2012年3月19日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": false
+    },
+    {
+      "id": "BOTH_001013",
+      "driver": "范某",
+      "changed": true,
+      "notes": [
+        "01:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2015年1月1日",
+        "2015年6月27日",
+        "7月10日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001017",
+      "driver": "王某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2012年11月6日",
+        "2013年9月2日",
+        "9月5日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001018",
+      "driver": "李某某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年5月26日",
+        "2013年5月25日",
+        "2013年5月30日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001020",
+      "driver": "马2某",
+      "changed": true,
+      "notes": [
+        "15:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年8月23日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001023",
+      "driver": "宋某",
+      "changed": true,
+      "notes": [
+        "15:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年3月3日",
+        "2016年10月17日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_001024",
+      "driver": "董某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年4月10日",
+        "2017年4月26日",
+        "2016年12月24日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000024",
+      "driver": "杨某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2013年5月23日",
+        "2014年3月17日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000090",
+      "driver": "王1某",
+      "changed": true,
+      "notes": [
+        "16:28"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年2月13日",
+        "2013年8月19日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000206",
+      "driver": "邢某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2014年6月28日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000239",
+      "driver": "王某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年6月15日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000245",
+      "driver": "赵某1",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年10月20日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000248",
+      "driver": "张某甲",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年1月6日",
+        "2016年1月7日",
+        "2016年1月6日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000249",
+      "driver": "张某",
+      "changed": true,
+      "notes": [
+        "01:05"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年6月1日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000250",
+      "driver": "孙某",
+      "changed": true,
+      "notes": [
+        "15:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年11月4日"
+      ],
+      "source_event_clauses": 6,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000251",
+      "driver": "张某",
+      "changed": true,
+      "notes": [
+        "03:18"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年8月18日"
+      ],
+      "source_event_clauses": 5,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000281",
+      "driver": "王某",
+      "changed": true,
+      "notes": [
+        "21:25"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2018年2月2日",
+        "2018年4月24日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000294",
+      "driver": "张某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2018年3月20日",
+        "2018年3月21日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000401",
+      "driver": "李1某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年4月12日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000408",
+      "driver": "高某",
+      "changed": true,
+      "notes": [
+        "18:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年5月23日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000416",
+      "driver": "任某",
+      "changed": true,
+      "notes": [
+        "08:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年7月14日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000423",
+      "driver": "韩某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2018年3月24日"
+      ],
+      "source_event_clauses": 3,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000425",
+      "driver": "邓某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2018年4月10日"
+      ],
+      "source_event_clauses": 1,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000438",
+      "driver": "范某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年11月23日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000445",
+      "driver": "王某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年6月1日",
+        "6月6日"
+      ],
+      "source_event_clauses": 1,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000450",
+      "driver": "张某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年2月27日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000453",
+      "driver": "吕××",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年4月19日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000459",
+      "driver": "王2某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年4月14日"
+      ],
+      "source_event_clauses": 4,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000480",
+      "driver": "王某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年4月20日",
+        "2017年4月27日",
+        "2017年6月7日"
+      ],
+      "source_event_clauses": 7,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000494",
+      "driver": "苏某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2016年9月1日"
+      ],
+      "source_event_clauses": 2,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000647",
+      "driver": "魏某1",
+      "changed": true,
+      "notes": [
+        "21:00"
+      ],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年3月4日"
+      ],
+      "source_event_clauses": 1,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    },
+    {
+      "id": "BOTH_000659",
+      "driver": "王1某",
+      "changed": false,
+      "notes": [],
+      "method": "automated full-text screening only",
+      "dates": [
+        "2017年2月16日",
+        "2017年2月17日",
+        "2017年2月16日",
+        "2017年2月24日"
+      ],
+      "source_event_clauses": 1,
+      "driver_profile_in_report": true,
+      "possible_omitted_licence": false,
+      "needs_full_read": true
+    }
+  ]
+}

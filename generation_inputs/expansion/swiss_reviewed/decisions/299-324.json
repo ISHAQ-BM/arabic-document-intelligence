@@ -1,0 +1,334 @@
+{
+ "299": {
+  "id": "SR_CH_8cc18bad001de5c5",
+  "p": "X m turning_driver;A m injured_cyclist",
+  "note": "Cyclist green first, driver green later. Collision on tram tracks. Left knee slow recovery. B/C procedural dates inconsistent, omit both.",
+  "spans": [
+   [
+    16,
+    1069
+   ]
+  ],
+  "profile": {
+   "299.A": {
+    "profession": "عامل توصيل بالدراجة"
+   }
+  }
+ },
+ "300": {
+  "id": "SR_CH_8cd6d364c7c7fea2",
+  "p": "S f31 injured_driver;L m treating_doctor",
+  "note": "Night of 8–9 Dec, C identifies 9 Dec. Left barrier contact, no head strike. Repeated relapse paragraph is not a second incident.",
+  "spans": [
+   [
+    401,
+    1081
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "300.S": {
+    "birth_year": 1969,
+    "profession": "عازفة كمان",
+    "marital_status_ar": "متزوجة",
+    "children_count": 2
+   }
+  }
+ },
+ "301": {
+  "id": "SR_CH_8cedd31ece81cf87",
+  "p": "A m driver;other u lead_driver",
+  "note": "Tunnel rear-end at 14:05. No casualty or damage information. C suspension only.",
+  "spans": [
+   [
+    16,
+    184
+   ]
+  ]
+ },
+ "303": {
+  "id": "SR_CH_8d3d8356beba53d9",
+  "p": "K m48 treated_driver;passenger m injured_passenger",
+  "note": "100–110 on wet motorway, two rolls in ditch. Left knee fracture belongs to inpatient passenger, driver outpatient. Pre-existing work incapacity. C disputes percentage.",
+  "spans": [
+   [
+    300,
+    872
+   ]
+  ],
+  "profile": {
+   "303.K": {
+    "birth_year": 1953
+   }
+  }
+ },
+ "304": {
+  "id": "SR_CH_8dbd7ffc57b9afc0",
+  "p": "S f38 injured_driver;A m examining_doctor",
+  "note": "Unexplained drift, 100 m then roll and ejection. Epilepsy only a hypothesis. C benefits.",
+  "spans": [
+   [
+    315,
+    1162
+   ]
+  ],
+  "profile": {
+   "304.S": {
+    "birth_year": 1958,
+    "profession": "موظفة ميدانية ومسيرة مزرعة"
+   }
+  }
+ },
+ "305": {
+  "id": "SR_CH_8dfb7034577a5ba5",
+  "p": "A m driver;other u oncoming_driver",
+  "note": "Sideswipe. B separately mentions breach of accident duties without specifics. Do not infer flight. C licence.",
+  "spans": [
+   [
+    16,
+    207
+   ]
+  ]
+ },
+ "306": {
+  "id": "SR_CH_8e53cc3babe4214e",
+  "p": "R f injured_driver;other u overtaking_driver",
+  "note": "Oncoming car overtook. R unbelted, struck windscreen. Add emergency care and nasal and knee treatment. Later shoulder link disputed. C expertise.",
+  "spans": [
+   [
+    10,
+    491
+   ],
+   [
+    736,
+    1110
+   ]
+  ],
+  "profile": {
+   "306.R": {
+    "profession": "تقنية إضاءة"
+   }
+  }
+ },
+ "307": {
+  "id": "SR_CH_8e6e0057c74981f7",
+  "p": "W f25 injured_driver;other u other_driver",
+  "note": "1998 rear-end as driver. November 2000 passenger side-impact and shoulder injury are separate. C concerns later benefits.",
+  "spans": [
+   [
+    177,
+    443
+   ]
+  ],
+  "profile": {
+   "307.W": {
+    "birth_year": 1972,
+    "profession": "موظفة"
+   }
+  }
+ },
+ "308": {
+  "id": "SR_CH_8e86defdd5f17907",
+  "p": "X m departing_driver;owner u affected_party;Y u potential_witness",
+  "note": "Two walls then parked car. Left without notice, unreachable until Feb 23 15:30. Blood sampling evasion contested in C. No BAC or testimony established.",
+  "spans": [
+   [
+    864,
+    1535
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "collision_departure_and_possible_test_evasion",
+  "accident": true
+ },
+ "309": {
+  "id": "SR_CH_8eabacf06688d9fe",
+  "p": "A f37 injured_driver;G u certifying_doctor",
+  "note": "Distinct crashes 4 Sep 1996 and 5 Sep 1997. Age range at first only. No mechanics to separate reliably for generation. C benefits.",
+  "spans": [
+   [
+    1065,
+    1529
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true,
+  "profile": {
+   "309.A": {
+    "birth_year": 1958,
+    "profession": "طالبة دكتوراه",
+    "marital_status_ar": "متزوجة",
+    "children_count": 2
+   }
+  }
+ },
+ "311": {
+  "id": "SR_CH_8f2cf392ee1f958a",
+  "p": "W m58 injured_cyclist;other u entering_driver;doctor m treating_doctor",
+  "note": "Restore date. Side road, car to yield. Left ribs, joint and two teeth. Tinnitus subsequent, causation disputed. C further evidence.",
+  "spans": [
+   [
+    206,
+    1079
+   ]
+  ],
+  "profile": {
+   "311.W": {
+    "birth_year": 1949,
+    "profession": "مدير استغلال"
+   }
+  }
+ },
+ "312": {
+  "id": "SR_CH_8f5828ff7db719d6",
+  "p": "S f25 injured_cyclist;other m turning_driver",
+  "note": "Dec 2002 left-turn priority incident. Left clavicle and right thumb, concussion and cervical sprain. Smell loss from June 1999 only. C insurance.",
+  "spans": [
+   [
+    941,
+    1298
+   ]
+  ],
+  "profile": {
+   "312.S": {
+    "birth_year": 1976,
+    "profession": "تقنية استنساخ وطباعة"
+   }
+  }
+ },
+ "314": {
+  "id": "SR_CH_900fd8ba941976bb",
+  "p": "X m overtaking_driver;lead u overtaken_driver;other f oncoming_reporting_driver",
+  "note": "95 past 60 in 80 zone. Entering opposing path forced emergency evasive action. No crash. Plate noted and reported. C disputes seriousness. Avoid culpability wording.",
+  "spans": [
+   [
+    846,
+    1580
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "dangerous_overtaking_imminent_head_on_collision",
+  "accident": false
+ },
+ "315": {
+  "id": "SR_CH_90ed14fb74beebb4",
+  "p": "A.A m injured_driver;C.A f daughter_owner",
+  "note": "Father drove daughter's car. Presence of daughter unreported. Partial incapacity only. No crash mechanism. C civil claim.",
+  "spans": [
+   [
+    10,
+    186
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true,
+  "ages": {
+   "315.A.A": 53,
+   "315.C.A": 28
+  }
+ },
+ "316": {
+  "id": "SR_CH_927a4147a9f2ec7a",
+  "p": "X m48 seriously_injured_taxi_driver;A m following_driver",
+  "note": "Mercedes 110, Golf estimated 140–150. Restore destroyed car, operation, hospital dates and right leg and spine injuries. C death in 2009 is 22 years later, no fatality attribution.",
+  "spans": [
+   [
+    404,
+    750
+   ],
+   [
+    813,
+    1318
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "316.X": {
+    "birth_date": "17/11/1938",
+    "profession": "سائق سيارة أجرة لحسابه الخاص"
+   }
+  }
+ },
+ "318": {
+  "id": "SR_CH_95405c8587bd0f9b",
+  "p": "X m49 driver",
+  "note": "Remove prior licence history. Restore original statement about probable drowsiness, three breaks and police fatigue finding. Later denial. C licence.",
+  "spans": [
+   [
+    175,
+    824
+   ]
+  ],
+  "profile": {
+   "318.X": {
+    "birth_year": 1955
+   }
+  }
+ },
+ "320": {
+  "id": "SR_CH_967b7d2e6ddb1e74",
+  "p": "X f driver;B f passenger;C u passing_road_user;D u approaching_road_user;E m deceased_cyclist",
+  "note": "Hedge and pause. Cyclist passes right on pavement. Preserve 11.8 m, 3.2–4 seconds, bicycle dragged 3 m, rider 6 m. Death in hospital. C contests fault.",
+  "spans": [
+   [
+    701,
+    2274
+   ]
+  ]
+ },
+ "322": {
+  "id": "SR_CH_975e6ff968e2b846",
+  "p": "X m injured_overtaking_driver;wife f passenger_of_X;child1 n passenger_of_X;child2 n passenger_of_X;Y m overtaken_driver;A m oncoming_driver;passenger f injured_passenger_of_A;other u second_overtaken_driver",
+  "note": "Two manoeuvres. Y accelerated on right first. X collided with A on second. Sternum fracture A's passenger, whiplash X. B investigation of Y for suspected test evasion. C does not establish intentional harm or intoxication.",
+  "spans": [
+   [
+    16,
+    961
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "dangerous_overtaking_and_suspected_test_evasion",
+  "accident": true,
+  "profile": {
+   "322.X": {
+    "children_count": 2,
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "323": {
+  "id": "SR_CH_97c6cc85201e3090",
+  "p": "A m37 injured_motorcyclist;other u oncoming_driver",
+  "note": "Fast oncoming car drifted exiting bend. Left leg mid-thigh amputation, loss of left arm function. No deliberate wrong-way travel shown. C prosthesis.",
+  "spans": [
+   [
+    11,
+    432
+   ]
+  ],
+  "profile": {
+   "323.A": {
+    "birth_year": 1963,
+    "profession": "ميكانيكي كهربائي"
+   }
+  }
+ },
+ "324": {
+  "id": "SR_CH_98679480ef182103",
+  "p": "X m braking_driver;Y m van_driver",
+  "note": "Failure to yield, tailgating and retaliatory braking. Y avoided impact via opposing lane. Remove judicial preface. No C.",
+  "spans": [
+   [
+    279,
+    836
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "deliberate_brake_check",
+  "accident": false
+ }
+}

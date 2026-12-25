@@ -1,0 +1,352 @@
+{
+ "225": {
+  "id": "SR_CH_5d05ac1b2c2589c1",
+  "p": "T m52 injured_driver;other f exiting_motorist;doctor f examining_doctor",
+  "note": "30–40 km/h. Head against side window. Restore negative bone and concussion findings. C insurance.",
+  "spans": [
+   [
+    16,
+    719
+   ]
+  ],
+  "profile": {
+   "225.T": {
+    "birth_year": 1952
+   }
+  }
+ },
+ "226": {
+  "id": "SR_CH_5d7951c7ae5d94ea",
+  "p": "X m overtaking_driver;A u golf_driver",
+  "note": "Allegedly intentional side impact. Both regained control. No injuries. Golf approx CHF 3000 vs Renault 600. No conclusion on homicidal intent. C disputes.",
+  "spans": [
+   [
+    16,
+    811
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "deliberate_vehicle_contact",
+  "accident": true
+ },
+ "227": {
+  "id": "SR_CH_5dd9b070b49aea82",
+  "p": "A m departing_driver;B m other_driver",
+  "note": "About 2 dl wine, no BAC. Near miss in tunnel then actual contact with open door at lights. Restore departure. C contest.",
+  "spans": [
+   [
+    197,
+    1630
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "departure_and_test_evasion_inquiry",
+  "accident": true
+ },
+ "228": {
+  "id": "SR_CH_5e953d9a584ca00c",
+  "p": "A f30 injured_passenger;husband m driver;rear u following_driver",
+  "note": "One son born by Dec 2007. Second born in 2010. No children stated in car. Husband drove. Cervical sprain. C benefits.",
+  "spans": [
+   [
+    248,
+    513
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "228.husband": 34
+  },
+  "profile": {
+   "228.A": {
+    "birth_year": 1976,
+    "marital_status_ar": "متزوجة",
+    "children_count": 1,
+    "profession": "طباخة وبائعة"
+   }
+  }
+ },
+ "229": {
+  "id": "SR_CH_60baa03c56b2e7fb",
+  "p": "A f driver;child1 n child_present;child2 n child_present;helpers u helpers_group;B m examining_doctor",
+  "note": "Police reported verbal and physical violence against rescuers. Children outside upon arrival, no injuries stated. Refusal of assistance and exam, later fitness doubts are not diagnosis. No C.",
+  "spans": [
+   [
+    10,
+    901
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "crash_and_alleged_assault_on_rescuers",
+  "accident": true,
+  "ages": {
+   "229.A": 28
+  },
+  "profile": {
+   "229.A": {
+    "children_minimum": 2
+   }
+  }
+ },
+ "230": {
+  "id": "SR_CH_60ce3aa4eb2de366",
+  "p": "X m driver;Y u other_driver;Z u witness",
+  "note": "Police could not locate impact precisely on damp road. Witness answered press appeal. X approach speed disputed, no figure. C contests.",
+  "spans": [
+   [
+    17,
+    685
+   ],
+   [
+    1694,
+    1780
+   ]
+  ]
+ },
+ "231": {
+  "id": "SR_CH_6184732d9f0759e9",
+  "p": "Z f32 injured_third_row_passenger;ford m van_driver;nissan u lead_driver;other u lane_changing_driver;officer m traffic_officer",
+  "note": "Restore Oct 19 date. Police directing traffic for earlier accident. Third row lacked belts. Cervical and trapezius injuries, left shoulder and ankle findings later. C benefits.",
+  "spans": [
+   [
+    180,
+    1461
+   ]
+  ],
+  "profile": {
+   "231.Z": {
+    "birth_year": 1970,
+    "profession": "عاملة خدمات بدوام جزئي"
+   }
+  }
+ },
+ "232": {
+  "id": "SR_CH_61aa383f658c1b5c",
+  "p": "K m reporting_driver;friend f passenger_witness;R m other_driver",
+  "note": "K reported about 130 km/h, close following and right pass. Passenger corroborates. R confirms presence but denies pass. No crash. C dispute.",
+  "spans": [
+   [
+    29,
+    1289
+   ]
+  ],
+  "cat": null,
+  "kind": "disputed_motorway_overtaking",
+  "accident": false
+ },
+ "233": {
+  "id": "SR_CH_6346a736e35d9a1c",
+  "p": "X m truck_driver;A.Y m deceased_van_driver_then_pedestrian",
+  "note": "Both uninjured in sideswipe. A.Y moved to guide reversing truck. Lost eye contact, two jolts, right rear wheels ran over A.Y fatally. One death, no repeated episode. C compensation.",
+  "spans": [
+   [
+    29,
+    1521
+   ]
+  ],
+  "cat": null,
+  "kind": "fatal_reversing_after_sideswipe",
+  "profile": {
+   "233.A.Y": {
+    "marital_status_ar": "متزوج",
+    "children_minimum": 2
+   }
+  }
+ },
+ "234": {
+  "id": "SR_CH_652797129cdd0e94",
+  "p": "G.J m deceased_snowboarder;F m snow_groomer_operator;F.J f widow;T m deputy_supervisor;H m rescue_manager",
+  "note": "Restore time and terrain. Ice struck seated person, not machine. Empty 2000 litre tank. Died later in hospital. Widow requested wider inquiry, no blame assigned. C procedural.",
+  "spans": [
+   [
+    163,
+    1833
+   ]
+  ],
+  "cat": "PJ",
+  "kind": "fatal_ski_slope_incident",
+  "accident": false,
+  "profile": {
+   "234.G.J": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "235": {
+  "id": "SR_CH_655f859bc979800b",
+  "p": "M f44 injured_driver;other u volvo_driver;doctor f treating_doctor",
+  "note": "Volvo rear impact, head and limb injuries, initial incapacity. 2002 relapse disputed, C benefits.",
+  "spans": [
+   [
+    206,
+    574
+   ]
+  ],
+  "profile": {
+   "235.M": {
+    "birth_year": 1955,
+    "profession": "صاحبة محل للتنظيف الجاف"
+   }
+  }
+ },
+ "236": {
+  "id": "SR_CH_6578bd817f7c92b7",
+  "p": "A m62 audi_driver;other m injured_lead_driver",
+  "note": "Sept 2010 collision, lead car slowed with hazards. Earlier 129 km/h unrelated. C licence.",
+  "spans": [
+   [
+    325,
+    790
+   ]
+  ],
+  "profile": {
+   "236.A": {
+    "birth_year": 1947
+   }
+  }
+ },
+ "238": {
+  "id": "SR_CH_67240254b7c4bdb8",
+  "p": "A f lane_changing_driver;other u avoiding_driver",
+  "note": "Restore 09:45 and street from A. Alleged left move led other car onto marked area before sideswipe. C contests facts.",
+  "spans": [
+   [
+    175,
+    261
+   ],
+   [
+    685,
+    1033
+   ]
+  ]
+ },
+ "239": {
+  "id": "SR_CH_6808a0e0d82db341",
+  "p": "A u truck_driver;X m injured_pedestrian",
+  "note": "Construction worker struck near crossing, thrown forward. Moderate brain injury and head/shoulder injuries. C liability disputed.",
+  "spans": [
+   [
+    16,
+    454
+   ]
+  ],
+  "profile": {
+   "239.X": {
+    "profession": "عامل بناء"
+   }
+  }
+ },
+ "240": {
+  "id": "SR_CH_68d7282081028b56",
+  "p": "A f injured_driver;B u fiat_driver;C u fiat_keeper;D f treating_doctor",
+  "note": "B drove C’s Fiat. Restore drive home, hospital same day, cervical sprain and four days bed rest. Later admission for increasing pain. C damages.",
+  "spans": [
+   [
+    16,
+    287
+   ],
+   [
+    449,
+    1144
+   ]
+  ]
+ },
+ "241": {
+  "id": "SR_CH_6a170c0a73577fbf",
+  "p": "B m smart_driver;A m passat_driver;passenger f smart_passenger_witness",
+  "note": "Restore passenger police call and Passat driver's response. B says 700 m, A says about 500 m. Opposing accounts of braking, phone and threat. No collision. Both under inquiry. C licence.",
+  "spans": [
+   [
+    16,
+    3253
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "road_rage_threat_phone_seizure",
+  "accident": false
+ },
+ "242": {
+  "id": "SR_CH_6a7e7cfe853c0cb8",
+  "p": "Y m injured_scooter_rider;X m car_driver",
+  "note": "Car slowed to park. Scooter right side met car left front. Severe injuries unspecified. C appeal.",
+  "spans": [
+   [
+    10,
+    464
+   ]
+  ]
+ },
+ "243": {
+  "id": "SR_CH_6b257a4cdbcf6f50",
+  "p": "W f44 injured_driver;other u other_driver",
+  "note": "Wheel detached from vehicle being passed, rollover onto roof. 1997 cervical, shoulder and thigh contusions. Separate 1999 bike collision. C benefits.",
+  "spans": [
+   [
+    272,
+    645
+   ]
+  ],
+  "profile": {
+   "243.W": {
+    "birth_year": 1952,
+    "profession": "موظفة بدوام جزئي"
+   }
+  }
+ },
+ "244": {
+  "id": "SR_CH_6b8ea0c4fef0d37b",
+  "p": "A m driver",
+  "note": "Slush, right sidewalk and fence then three metre drop to lakeshore. Unhurt, front, left and roof damaged. 80 limit only. C licence.",
+  "spans": [
+   [
+    16,
+    612
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "244.A": 22
+  }
+ },
+ "245": {
+  "id": "SR_CH_6c8c8f0fd7c9e566",
+  "p": "A m driver",
+  "note": "Sleet and slush, multiple divider impacts. Police noted poor right rear tread, no speed value. C procedural.",
+  "spans": [
+   [
+    16,
+    531
+   ]
+  ]
+ },
+ "246": {
+  "id": "SR_CH_6ce432ba5420cfba",
+  "p": "S m45 injured_driver;van u turning_driver;A m treating_doctor",
+  "note": "Turning van. Head-neck acceleration trauma, pre-existing pain, left triceps contusion, right lower back pain. C benefits.",
+  "spans": [
+   [
+    208,
+    651
+   ]
+  ],
+  "profile": {
+   "246.S": {
+    "birth_year": 1960,
+    "profession": "عامل بناء"
+   }
+  }
+ },
+ "249": {
+  "id": "SR_CH_70a117283232d93c",
+  "p": "A m car_driver;B m van_driver",
+  "note": "A saw van too late, B braked and steered left. Front to right side. Fence and concrete parapet damaged. C licence.",
+  "spans": [
+   [
+    10,
+    961
+   ]
+  ]
+ }
+}

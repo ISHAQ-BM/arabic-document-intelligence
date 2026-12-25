@@ -1,0 +1,325 @@
+{
+ "158": {
+  "id": "SR_CH_35eecb051fa9fbd0",
+  "p": "X m rally_driver;A m co_driver;B f police_officer_passenger;C m police_assistant_driver",
+  "note": "Reconnaissance May 25 at 70 km/h. June 2 race separate. Police braked avoiding impact. No C.",
+  "spans": [
+   [
+    667,
+    1419
+   ]
+  ],
+  "cat": null,
+  "kind": "near_miss_on_bend",
+  "accident": false,
+  "profile": {
+   "158.X": {
+    "profession": "سائق راليات"
+   }
+  }
+ },
+ "159": {
+  "id": "SR_CH_363f54b9f9c62bca",
+  "p": "X m truck_driver;C b14 deceased_moped_rider;front u lead_driver",
+  "note": "C passed on pavement during red and stopped across truck front. Run over on green, died at scene. C section contests liability.",
+  "spans": [
+   [
+    16,
+    875
+   ]
+  ],
+  "profile": {
+   "159.C": {
+    "birth_year": 1995
+   }
+  }
+ },
+ "164": {
+  "id": "SR_CH_37114af43bc2553d",
+  "p": "X f injured_cyclist;A m injured_motorcyclist",
+  "note": "X left turn, open left lower leg fracture. A overtaking, contusions and abrasions. C and D contested.",
+  "spans": [
+   [
+    16,
+    592
+   ]
+  ]
+ },
+ "325": {
+  "id": "SR_CH_987fafcca8772208",
+  "p": "X m injured_driver;A u tractor_driver",
+  "note": "Same tractor collision as index 443. Same day, right bend, jurisdiction and CHF 800. Restore open fractures and X complaint as companion. C seeks inquiry into A.",
+  "spans": [
+   [
+    16,
+    429
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true,
+  "duplicate_of": "SR_CH_e3eee4fc0ef10f2e"
+ },
+ "373": {
+  "id": "SR_CH_b8f7a95ab8691ffc",
+  "p": "A m injured_driver;B m cousin_vehicle_keeper",
+  "note": "Sharp wet left bend, right ditch. Cousin is keeper only. Wife and two child benefits mentioned later. C insurance recovery.",
+  "spans": [
+   [
+    64,
+    461
+   ],
+   [
+    630,
+    695
+   ]
+  ]
+ },
+ "406": {
+  "id": "SR_CH_cdb22a73412f8fd1",
+  "p": "Y m taxi_driver;X m injured_cyclist",
+  "note": "Riding across crossing, hit car right side, shoulder and lower leg fractures. Complaint July 4. C requests expert review, no performed expertise.",
+  "spans": [
+   [
+    16,
+    685
+   ],
+   [
+    689,
+    781
+   ]
+  ],
+  "profile": {
+   "406.Y": {
+    "profession": "سائق سيارة أجرة"
+   }
+  }
+ },
+ "413": {
+  "id": "SR_CH_cffb85b1d0659f11",
+  "p": "X f turning_driver;A f other_driver",
+  "note": "Same one-way approach to two-lane road. C rejects improper positioning, no attribution.",
+  "spans": [
+   [
+    16,
+    545
+   ]
+  ]
+ },
+ "435": {
+  "id": "SR_CH_de255e11be698dc9",
+  "p": "X m van_driver;B m deceased_scooter_rider",
+  "note": "Van already stopped, rider fell against left front wheel. Spinal injury and paralysis then death July 13. Wife mentioned in B, not present. C contests.",
+  "spans": [
+   [
+    16,
+    866
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "435.B": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "452": {
+  "id": "SR_CH_e952e936097d6ed6",
+  "p": "X m54 tram_driver;A m police_officer_driver",
+  "note": "Left flank of tram into stopped unmarked police car left rear. Police mission unrelated to crash. B.a confirms single and no children. C disputes.",
+  "spans": [
+   [
+    577,
+    1206
+   ]
+  ],
+  "cat": null,
+  "kind": "tram_collision",
+  "profile": {
+   "452.X": {
+    "birth_year": 1960,
+    "marital_status_ar": "أعزب",
+    "children_count": 0,
+    "profession": "سائق ترامواي"
+   }
+  }
+ },
+ "455": {
+  "id": "SR_CH_e9d5aed7e844392c",
+  "p": "A m motorcyclist;other u minibus_driver",
+  "note": "No injuries, both vehicles damaged. Visor, oncoming car and cornfield attributed to rider. No C.",
+  "spans": [
+   [
+    16,
+    573
+   ]
+  ]
+ },
+ "472": {
+  "id": "SR_CH_f4c7b67d14990b5a",
+  "p": "X m turning_driver;cyclist f fallen_cyclist",
+  "note": "Car stopped before cycle path. Cyclist braked and fell without contact. B mentions crossing marking. C contests.",
+  "spans": [
+   [
+    16,
+    500
+   ]
+  ],
+  "cat": null,
+  "kind": "non_contact_fall"
+ },
+ "474": {
+  "id": "SR_CH_f524471411d01c82",
+  "p": "X m taxi_driver;A f injured_wheelchair_passenger;cyclist u cyclist",
+  "note": "Wheelchair secured, occupant allegedly not belted. Emergency braking, no impact with cyclist. Driver took her to hospital then allegedly left without details. C contests.",
+  "spans": [
+   [
+    16,
+    591
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "injury_and_alleged_failure_to_identify",
+  "accident": true,
+  "profile": {
+   "474.X": {
+    "profession": "سائق سيارة أجرة"
+   }
+  }
+ },
+ "608": {
+  "id": "PJ_CH_41865200c55c6a04",
+  "p": "X m suspect;worker f social_worker",
+  "note": "Two appointments. Claimed list with two or three digits in count, no confirmed targets or weapon. C disputes public alarm.",
+  "spans": [
+   [
+    151,
+    841
+   ]
+  ],
+  "cat": null,
+  "kind": "threats"
+ },
+ "611": {
+  "id": "PJ_CH_4252f9c4371adb0f",
+  "p": "X m alleged_facilitator;group u robbers_group;others u custodians_group",
+  "note": "CHF 53 million overall. X alleged support and handling only. Keep parking vs intention alternatives. No road incident. C sentence.",
+  "spans": [
+   [
+    22,
+    720
+   ]
+  ],
+  "cat": null,
+  "kind": "robbery_and_proceeds"
+ },
+ "651": {
+  "id": "PJ_CH_552f0909274e53ae",
+  "p": "X m suspect;nurse m injured_nurse",
+  "note": "Three separate events. 2004 hospital kick with disputed target and Jan 2005 complaint. Weekly use Feb 2005–Jan 2006. Jan 2006 parked scooter destroyed by fire. C contests.",
+  "spans": [
+   [
+    498,
+    592
+   ],
+   [
+    597,
+    854
+   ],
+   [
+    855,
+    1205
+   ]
+  ],
+  "cat": null,
+  "kind": "assault_drug_use_and_arson"
+ },
+ "657": {
+  "id": "PJ_CH_5bcc0e9233c7eb58",
+  "p": "X m driver_courier;Y f companion;A u contact_arrested;Z m supplier;other u intended_contact;lender u lender",
+  "note": "Restore Sept 16 heroin 1.611 kg gross plus 462.6 g cutting agent, three arrests, vehicle and handbag search. No roadside control stated. Cash from previous day and earlier loan distinct. C sentence.",
+  "spans": [
+   [
+    14,
+    668
+   ],
+   [
+    673,
+    1088
+   ]
+  ],
+  "cat": null,
+  "kind": "drug_transport_and_proceeds"
+ },
+ "659": {
+  "id": "PJ_CH_5c8d4badd23ebeb6",
+  "p": "X m shooter;A.Y m injured_brother;B.Y m deceased_brother",
+  "note": "One shot each. A.Y groin, B.Y fatal. C distinguishes counts, preserve self-defence dispute.",
+  "spans": [
+   [
+    16,
+    239
+   ]
+  ],
+  "cat": null,
+  "kind": "shooting_two_brothers"
+ },
+ "673": {
+  "id": "PJ_CH_629377892e8779fd",
+  "p": "A.X m alleged_reseller;Y m supplier;third u prospective_recipient",
+  "note": "Restore A.X identification. 400 g then 500 g of which 200 g reportedly sold. 10 g requested only. Partial acquittal in B, contested in C.",
+  "spans": [
+   [
+    16,
+    503
+   ]
+  ]
+ },
+ "759": {
+  "id": "PJ_CH_93ed1c9ff4ad9ecf",
+  "p": "Y m organiser;X m intermediary;A f partner;B m buyer;C m courier",
+  "note": "500 g CHF 25000 with CHF 1500 fee. Separate 2 kg carried in C’s car, EUR 1500 for C. Observation near apartment, no traffic stop. C appeal.",
+  "spans": [
+   [
+    425,
+    1437
+   ]
+  ]
+ },
+ "818": {
+  "id": "PJ_CH_aef5c6a1cdf81bdc",
+  "p": "R m suspect;A m first_deceased;E m second_deceased",
+  "note": "Two separate admissions. June 1999 CHF 50 vs 300 and stabbing. January 2000 suffocation before postmortem stabbing. C sentence.",
+  "spans": [
+   [
+    336,
+    916
+   ]
+  ],
+  "cat": null,
+  "kind": "two_homicides"
+ },
+ "827": {
+  "id": "PJ_CH_b2ee95698b764f51",
+  "p": "X m suspect;C m injured_person",
+  "note": "A bar B place. Beer bottle head blow caused 4 cm gaping wound. C contests qualification. Remove generic unrelated charges.",
+  "spans": [
+   [
+    16,
+    266
+   ]
+  ]
+ },
+ "915": {
+  "id": "PJ_CH_ea3a4fb7930fdb57",
+  "p": "X m courier;Y u organiser;Z m principal",
+  "note": "Restore 2004 transport of proceeds, 2006 recruitment, two 2007 shipments 2 and 5.872 kg. USD 5000 received vs 10000 expected. C contests facts.",
+  "spans": [
+   [
+    442,
+    1314
+   ]
+  ]
+ }
+}

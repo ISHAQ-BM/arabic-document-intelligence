@@ -1,0 +1,189 @@
+{
+ "338": {
+  "id": "SR_CH_a204754e4b4547ec",
+  "p": "X f turning_driver;C b12 injured_kick_scooter_rider",
+  "note": "Restore B.b emergency surgery, life-threatening cervical injury, fractures, later operations and sequelae as follow-up. Child on kick scooter, dragged 4.9 m. No fault assignment. C contests.",
+  "spans": [
+   [
+    1311,
+    3772
+   ]
+  ]
+ },
+ "388": {
+  "id": "SR_CH_c21b0cc03a0de388",
+  "p": "H f27 injured_driver;front u lead_driver;O u treating_doctor;T m eye_doctor",
+  "note": "H struck lead vehicle. Certificate date corrected by source to Jan 15 2002. Add work absence and eye care separately. Exclude 2000 back injury. C benefits.",
+  "spans": [
+   [
+    782,
+    1117
+   ],
+   [
+    1187,
+    1253
+   ],
+   [
+    1304,
+    1555
+   ]
+  ],
+  "profile": {
+   "388.H": {
+    "birth_year": 1973
+   }
+  }
+ },
+ "418": {
+  "id": "SR_CH_d58159a80f676ca2",
+  "p": "X m claimant;rear u following_driver;partner f companion;friends u friends",
+  "note": "Restore alleged insurance fraud following actual collision. Distinguish injury claim from observation, SUVA payout vs second insurer none. C contests, EUR 36000 seized later not established proceeds.",
+  "spans": [
+   [
+    20,
+    2983
+   ],
+   [
+    4079,
+    4202
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "collision_and_suspected_insurance_fraud",
+  "accident": true
+ },
+ "537": {
+  "id": "PJ_CH_16c9201ea53c8a3a",
+  "p": "X m20 suspect;A m first_taxi_driver;B m second_taxi_driver;C m reported_phone_seller;D m original_phone_owner",
+  "note": "Restore Dec 18 ride. Knife claimed only. Dec 24 strap and pepper spray. Nokia from July theft distinct from A phone. C appeal.",
+  "spans": [
+   [
+    976,
+    2594
+   ]
+  ],
+  "profile": {
+   "537.X": {
+    "birth_year": 1981
+   },
+   "537.A": {
+    "profession": "سائق سيارة أجرة"
+   },
+   "537.B": {
+    "profession": "سائق سيارة أجرة"
+   }
+  }
+ },
+ "591": {
+  "id": "PJ_CH_36b4d40f6e344919",
+  "p": "A m initiator;B m accomplice;C.C m deceased_husband;D.C f injured_wife;police u responders",
+  "note": "Restore wife call 06:42, response under 20 min, failed resuscitation, death confirmed 07:30. Shorter attacker unspecified. EUR 200 count once. C disputes murder.",
+  "spans": [
+   [
+    774,
+    3288
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "591.C.C": {
+    "marital_status_ar": "متزوج"
+   },
+   "591.D.C": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "676": {
+  "id": "PJ_CH_64a99b5c6c3a89a3",
+  "p": "X m shooter;A m injured_brother;B m deceased_brother;E m third_brother;C m companion;driver m friend_driver;wife f wife_of_X;son b6 son_of_X;father m father_in_law;nephew m nephew;step m stepbrother;mediator m mediator",
+  "note": "Retain earlier family clashes and failed mediation. Warning then shot at A then fatal shot at B once. A gun recovered ~10 m away. C appeal.",
+  "spans": [
+   [
+    29,
+    2874
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "676.X": 38,
+   "676.wife": 35
+  },
+  "profile": {
+   "676.X": {
+    "marital_status_ar": "متزوج",
+    "son_age": 6
+   }
+  }
+ },
+ "704": {
+  "id": "PJ_CH_7021f93a764b7994",
+  "p": "Y m driver_and_suspected_stabber;X m disputed_restrainer;A m injured_victim;taxi u taxi_driver",
+  "note": "Followed taxi then assault at destination. No evidence of traffic offence or driver impairment. X role contested. Aug 29 report on six wounds and urgent heart surgery. C appeals.",
+  "spans": [
+   [
+    1988,
+    2800
+   ]
+  ]
+ },
+ "705": {
+  "id": "PJ_CH_71057eb31955be23",
+  "p": "X m45 suspect;B f partner;friends u two_acquaintances;others u recipients",
+  "note": "675–810 g purchases. March 12 unpaid acquisition for others, March 16 alone half intended for B. Preserve 15.13 g source estimate without recomputing from rounded figures. C contests gravity.",
+  "spans": [
+   [
+    2802,
+    3747
+   ]
+  ],
+  "profile": {
+   "705.X": {
+    "birth_year": 1971
+   }
+  }
+ },
+ "796": {
+  "id": "PJ_CH_a611118e4f167bfe",
+  "p": "X m37 shop_operator;buyer m shop_buyer;supplier m video_supplier",
+  "note": "Restore financial records never shared, inflated separate burglary inventory, July 15 explosion injured X, no loss claim filed. Distinguish 23 seized tapes from two in 2003 order. Unrelated speeding excluded. Age at fire. C sentence.",
+  "spans": [
+   [
+    1158,
+    1709
+   ],
+   [
+    1789,
+    2012
+   ],
+   [
+    2060,
+    2642
+   ],
+   [
+    2773,
+    3191
+   ]
+  ],
+  "profile": {
+   "796.X": {
+    "birth_year": 1962,
+    "profession": "تاجر"
+   }
+  }
+ },
+ "857": {
+  "id": "PJ_CH_bec25cd04fe41342",
+  "p": "X m alleged_attacker;Y m injured_resident;others u companions;residents u helpers;guard m intervening_guard;doctor m forensic_doctor",
+  "note": "Restore shared residence and whole assault after apparent de-escalation. Left flank and thigh, pursuit, blade detached, guard intervened, survived surgery. Road on foot only. C qualification.",
+  "spans": [
+   [
+    363,
+    3423
+   ]
+  ],
+  "kind": "assault_in_shared_residence"
+ }
+}

@@ -1,0 +1,53 @@
+{
+  "records": 949,
+  "roles": 3189,
+  "enriched_adults": 1768,
+  "unchanged_roles": 1421,
+  "profiles_by_field": {
+    "birth_commune": 1048,
+    "birth_wilaya": 1048,
+    "profession": 505,
+    "residence_commune": 579,
+    "marital_status_ar": 256,
+    "children_count": 166,
+    "residence_wilaya": 579
+  },
+  "source_actions_in_plans": 5,
+  "synthetic_actions": 2477,
+  "plan_sizes": {
+    "1": 15,
+    "2": 488,
+    "3": 310,
+    "4": 120,
+    "5": 15,
+    "6": 1
+  },
+  "by_class": {
+    "BOTH": 149,
+    "SR": 370,
+    "PJ": 430
+  },
+  "records_without_added_personal_details": [
+    "BOTH_CH_5aeb474f2fe69d49",
+    "SR_CH_39303f9cf19cee53",
+    "SR_CH_def96cbeaa84fed0",
+    "SR_CH_c36fe4894e62079e",
+    "SR_CH_d64860612a23be59",
+    "SR_CH_b16c735f08b905ca",
+    "SR_CH_b2b22d0f29e05401",
+    "SR_CH_fd43a30a143aa5b1",
+    "PJ_CH_4b1b31720633374a",
+    "PJ_CH_738a6766ad6892e2",
+    "PJ_CH_0d0f2ddd4911bc0e",
+    "PJ_CH_1d31d2b4846c7257",
+    "PJ_CH_a9b5361566166efb",
+    "PJ_CH_de683f698875dd0f",
+    "PJ_CH_1464dc2cb6a53122",
+    "PJ_CH_e13424fbc96e5dfc"
+  ],
+  "review_required": true,
+  "distinct_procedure_plans": 786,
+  "most_repeated_plan": 8,
+  "reviewed_snapshot_sha256": "edbd437971b6b0c5dcde805d86dfaf2be75890007350ae37cee263aac03ca0d5",
+  "bank_version": "4.5-controlled-synthetic-enrichment"
+}

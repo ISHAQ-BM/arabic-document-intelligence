@@ -1,0 +1,336 @@
+{
+ "252": {
+  "id": "SR_CH_711d1518c1908fbc",
+  "p": "X f driver;A f40 injured_pedestrian",
+  "note": "Dusk, visible at 100 m, entered at 30 m, 45 km/h. Crossing without stopping at island, left mirror contact. C disputes.",
+  "spans": [
+   [
+    33,
+    780
+   ]
+  ],
+  "profile": {
+   "252.A": {
+    "birth_year": 1959
+   }
+  }
+ },
+ "253": {
+  "id": "SR_CH_73ae7bf5bf699cb0",
+  "p": "L f25 injured_driver;other m ford_driver",
+  "note": "Fiat looking for parking, oncoming Ford after left turn. Cervical sprain, lumbar contusion, no bone injury. Later psychiatric history excluded. C benefits.",
+  "spans": [
+   [
+    205,
+    720
+   ]
+  ],
+  "profile": {
+   "253.L": {
+    "birth_year": 1975,
+    "profession": "ممرضة"
+   }
+  }
+ },
+ "254": {
+  "id": "SR_CH_73dbd7750d262c1f",
+  "p": "H m19 injured_driver;bus u bus_driver",
+  "note": "Restore May 15 incident from preceding sentence. Peugeot into bus side. Hospital report May 27, discharge May 30. Multiple trauma details separate from later psychiatric care. C benefits.",
+  "spans": [
+   [
+    198,
+    1020
+   ]
+  ],
+  "profile": {
+   "254.H": {
+    "birth_year": 1985,
+    "profession": "متربص في ميكانيك السيارات"
+   }
+  }
+ },
+ "255": {
+  "id": "SR_CH_73eacf17ec8cd833",
+  "p": "M m56 injured_driver",
+  "note": "Total loss, right C7 transverse fracture and grade I head trauma. Suspected sleep apnoea and hypertension not attributed to crash. C benefits.",
+  "spans": [
+   [
+    272,
+    753
+   ]
+  ],
+  "profile": {
+   "255.M": {
+    "birth_year": 1950,
+    "profession": "عامل بناء"
+   }
+  }
+ },
+ "257": {
+  "id": "SR_CH_7576a067ffdb6fdf",
+  "p": "A f38 injured_driver;other u following_driver;C m treating_doctor",
+  "note": "Stopped at light. Next day cervical diagnosis, predicted two weeks incapacity. C benefits.",
+  "spans": [
+   [
+    241,
+    565
+   ]
+  ],
+  "profile": {
+   "257.A": {
+    "birth_year": 1957,
+    "profession": "بائعة"
+   }
+  }
+ },
+ "259": {
+  "id": "SR_CH_75ddc6ed7dc83fcb",
+  "p": "A m55 injured_driver;E m treating_doctor",
+  "note": "Telephone pole then multiple rolls. Restore admission and next-morning discharge, later documented cervical, left shoulder and left rib injuries. C contests long-term causation.",
+  "spans": [
+   [
+    226,
+    955
+   ]
+  ],
+  "profile": {
+   "259.A": {
+    "birth_year": 1954,
+    "profession": "عامل خدمات"
+   }
+  }
+ },
+ "260": {
+  "id": "SR_CH_764c94cc813abc20",
+  "p": "A m injured_driver;C f emergency_doctor;D f treating_doctor",
+  "note": "Estimated 45–50 km/h. Ice slide, left guard, field right. Neck pain after 90 minutes. Restore incapacity, no neurological deficit. C expert request.",
+  "spans": [
+   [
+    245,
+    1088
+   ]
+  ],
+  "profile": {
+   "260.A": {
+    "profession": "بدون عمل"
+   }
+  }
+ },
+ "261": {
+  "id": "SR_CH_770b426b3fcf5c1a",
+  "p": "S f18 injured_passenger;mother f driver;other u other_driver;H m treating_doctor",
+  "note": "Mother driving from work. Offset head-on, sternum fracture, forehead wound and thigh contusion, no amnesia or blackout. C later back causation disputed.",
+  "spans": [
+   [
+    273,
+    1107
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "261.mother": 46
+  },
+  "profile": {
+   "261.S": {
+    "birth_year": 1971,
+    "profession": "بائعة عطور بدوام جزئي"
+   }
+  }
+ },
+ "262": {
+  "id": "SR_CH_7814a68d5646fa59",
+  "p": "B m audi_driver;A m injured_motorcyclist",
+  "note": "Audi turning left, following rider struck left rear, fell and suffered concussion. C confirms conflicting accounts about checks and following distance. Remove repeated paragraph.",
+  "spans": [
+   [
+    17,
+    918
+   ],
+   [
+    2919,
+    3312
+   ]
+  ]
+ },
+ "263": {
+  "id": "SR_CH_783f55b02223eec1",
+  "p": "A m19 driver",
+  "note": "Probationary licence. Divider graze, stopped and inspected from distance, reported around 30 min later. Evasion rejected, no damage seen by driver. C procedural.",
+  "spans": [
+   [
+    16,
+    708
+   ]
+  ],
+  "profile": {
+   "263.A": {
+    "birth_year": 1997
+   }
+  }
+ },
+ "264": {
+  "id": "SR_CH_78a6a3b41e9f0a45",
+  "p": "E m22 injured_driver;other u coach_driver",
+  "note": "Coach into Corsa rear. Restore cervical and lumbar sprains from parentheses. C benefits.",
+  "spans": [
+   [
+    170,
+    248
+   ],
+   [
+    334,
+    376
+   ]
+  ],
+  "profile": {
+   "264.E": {
+    "birth_year": 1982,
+    "profession": "مساعد ميكانيكي"
+   }
+  }
+ },
+ "266": {
+  "id": "SR_CH_796767f1b9be0845",
+  "p": "X m driver;woman f elderly_pedestrian;police u patrol_witnesses",
+  "note": "20–30 km/h, woman stopped on fourth or fifth stripe to avoid impact. B also notes missing belt. C licence.",
+  "spans": [
+   [
+    173,
+    1449
+   ],
+   [
+    1561,
+    1614
+   ]
+  ],
+  "cat": null,
+  "kind": "pedestrian_near_miss",
+  "accident": false
+ },
+ "267": {
+  "id": "SR_CH_79f891f73abe60dd",
+  "p": "A m84 driver",
+  "note": "Rapid reverse, tree then lamp post. Immediate licence seizure, fitness exam proposed, no established illness. No C.",
+  "spans": [
+   [
+    16,
+    661
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "267.A": {
+    "birth_date": "25/11/1933"
+   }
+  }
+ },
+ "269": {
+  "id": "SR_CH_7af4e031355ae5c8",
+  "p": "A m33 injured_driver;other m reversing_driver;C m treating_doctor;D f chiropractor",
+  "note": "A stationary, reversing car hit rear right side. Restore Feb 24 trapezius finding, March 2 incapacity and negative x-ray. C relapse disputed.",
+  "spans": [
+   [
+    11,
+    808
+   ]
+  ],
+  "profile": {
+   "269.A": {
+    "birth_year": 1982,
+    "profession": "مشغل"
+   }
+  }
+ },
+ "270": {
+  "id": "SR_CH_7b5dac756b2890ea",
+  "p": "A f injured_cyclist;B m driver",
+  "note": "Rear wheel hit in leftmost lane. Keep police interviews separate, June report contested in September. Add confrontation and physical evidence. C contests cause.",
+  "spans": [
+   [
+    10,
+    924
+   ],
+   [
+    1871,
+    2002
+   ],
+   [
+    2176,
+    2222
+   ]
+  ]
+ },
+ "271": {
+  "id": "SR_CH_7bcbc8a9e44fd247",
+  "p": "X m driver",
+  "note": "Rain and wet road 60–76 below 80 limit. Loss before barrier. Restore B once, no oncoming traffic. C disputes severity.",
+  "spans": [
+   [
+    17,
+    653
+   ],
+   [
+    1772,
+    2063
+   ],
+   [
+    2505,
+    2563
+   ]
+  ]
+ },
+ "272": {
+  "id": "SR_CH_7c378c0651fce9be",
+  "p": "X m driver",
+  "note": "Water bottle distraction, right marker then left hedge, embankment and stream. No C.",
+  "spans": [
+   [
+    10,
+    690
+   ]
+  ]
+ },
+ "273": {
+  "id": "SR_CH_7dfd5c93399ea2c4",
+  "p": "X m driver;A f87 deceased_pedestrian",
+  "note": "Left turn around tram island. On or adjacent to crossing unclear. Fatal injuries, time of death unspecified. C licence.",
+  "spans": [
+   [
+    16,
+    481
+   ]
+  ],
+  "profile": {
+   "273.A": {
+    "birth_year": 1919
+   }
+  }
+ },
+ "274": {
+  "id": "SR_CH_7e1561b8cd87d3e6",
+  "p": "A m jeep_driver;B m motorcyclist",
+  "note": "Restore rider’s statement once. Driver says 50 and turn signal, rider reports 40 and obstruction. Injuries reported without explicit identity or total. C appeal. Hold.",
+  "spans": [
+   [
+    17,
+    1507
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true
+ },
+ "275": {
+  "id": "SR_CH_7fa8b8e7bfe3b605",
+  "p": "X m driver;A m29 injured_cyclist;other u lead_driver",
+  "note": "Sharp right to avoid lead car. Restore rider age, multiple fractures, operations, prolonged hospital stay and incapacity. C damages.",
+  "spans": [
+   [
+    10,
+    589
+   ]
+  ]
+ }
+}

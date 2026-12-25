@@ -1,0 +1,264 @@
+{
+ "333": {
+  "id": "SR_CH_9ea354f33c6b2f52",
+  "p": "K m42 injured_driver;other u rear_driver;C m treating_doctor",
+  "note": "Stopped before junction. Same-day neck symptoms and whiplash, March hospital follow-up. C benefits.",
+  "spans": [
+   [
+    240,
+    778
+   ]
+  ],
+  "profile": {
+   "333.K": {
+    "birth_year": 1953,
+    "profession": "مسير مكتب خدمات ائتمانية"
+   }
+  }
+ },
+ "440": {
+  "id": "SR_CH_e21a924955f81d77",
+  "p": "B m36 injured_motorist;rear f following_driver;front u turning_driver;doctor m treating_doctor",
+  "note": "Restore Oct 5 whiplash and work incapacity. Oct 4 crash, Oct 24 notice. No third impact. C benefits.",
+  "spans": [
+   [
+    422,
+    837
+   ]
+  ],
+  "profile": {
+   "440.B": {
+    "birth_year": 1960,
+    "profession": "رئيس قسم بعيادة للطب النفسي"
+   }
+  }
+ },
+ "482": {
+  "id": "SR_CH_fb0c4c56250b591a",
+  "p": "X m following_driver;other m merging_driver",
+  "note": "Deliberate closing of gap to prevent merge followed by sideswipe. Average 78, usually under 13 m. No intent to collide inferred. C costs only.",
+  "spans": [
+   [
+    16,
+    892
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "deliberate_merge_obstruction_collision",
+  "accident": true
+ },
+ "485": {
+  "id": "SR_CH_fbcf1524ac420f39",
+  "p": "V f30 injured_driver;other f intoxicated_rear_driver;M m treating_doctor",
+  "note": "Red light, other driver intoxicated. 24 h observation without bone injury, later concussion and cervical diagnoses. Exclude unrelated patient assault July 2. C insurance.",
+  "spans": [
+   [
+    239,
+    927
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "intoxicated_rear_driver_collision",
+  "accident": true,
+  "profile": {
+   "485.V": {
+    "birth_date": "05/10/1965",
+    "profession": "ممرضة في قسم الطب النفسي"
+   }
+  }
+ },
+ "520": {
+  "id": "PJ_CH_10344137b7e931c1",
+  "p": "X m26 lookout;B m26 armed_twin;C f threatened_driver",
+  "note": "Restore separate cannabis use. Twins same birth year. X right arm disability since prior crash, B wielded pistol. Vehicle only target location, no theft completed. C expulsion.",
+  "spans": [
+   [
+    2347,
+    2493
+   ],
+   [
+    2499,
+    3183
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "520.X": {
+    "birth_year": 1990,
+    "qualification": "تكوين في الطبخ",
+    "marital_status_ar": "متزوج",
+    "children_count": 1,
+    "relation": "twin of B._"
+   },
+   "520.B": {
+    "birth_year": 1990,
+    "relation": "twin of X._"
+   }
+  }
+ },
+ "604": {
+  "id": "PJ_CH_3f7254ea38ebb9ac",
+  "p": "X m suspect;Y u may_card_owner;merchant m reporting_merchant;Z u september_card_owner;A m purchaser_and_witness",
+  "note": "Restore May 16 alleged theft, merchant refund, calls, eight attempts and workplace alibi. September figures CHF vs FF. A later recanted. C appeals.",
+  "spans": [
+   [
+    921,
+    2558
+   ],
+   [
+    2651,
+    2776
+   ]
+  ]
+ },
+ "612": {
+  "id": "PJ_CH_427a9ed9795b656d",
+  "p": "A m first_robber;B m accomplice;X m accomplice;taxi1 m february_target;taxi2 m march_eighth_victim;taxi3 m march_thirtieth_victim",
+  "note": "Restore Feb 2 A alone, full March series. X called taxi on 8th, A struck with baton. X received 400 from company burglary. X only on chalet return, absent last taxi attack. No assumption drivers identical. No C.",
+  "spans": [
+   [
+    732,
+    3369
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "612.A": 22,
+   "612.B": 21,
+   "612.X": 22
+  }
+ },
+ "669": {
+  "id": "PJ_CH_61fac9340fe4ed99",
+  "p": "X m suspect;accomplice m march_accomplice;seller m robbery_victim;Y m may_assault_victim;friend f accompanying_woman",
+  "note": "Separate March robbery and May assault, nine punches then kick. Tram track location only. Y not identified as March accomplice. C expulsion.",
+  "spans": [
+   [
+    16,
+    538
+   ],
+   [
+    569,
+    1135
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "669.X": 23,
+   "669.Y": 24
+  }
+ },
+ "678": {
+  "id": "PJ_CH_659612b6ab99b1c2",
+  "p": "X m36 courier;others u recipients",
+  "note": "Seven journeys, no transport mode. 732.5 g net undelivered part of 1521.3 g, 642.49 pure total. CHF 1000 minimum reported payment. Earlier driving history unrelated. C expulsion.",
+  "spans": [
+   [
+    2497,
+    3025
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "678.X": {
+    "birth_year": 1980,
+    "children_count": 2,
+    "relation": "separated in 2015, divorce date unspecified"
+   }
+  }
+ },
+ "748": {
+  "id": "PJ_CH_8e920081679cd1f2",
+  "p": "A m injured_husband;B f wife_witness;X m identified_suspect;Y m identified_suspect;Z m disputed_identification;witness m intervening_bystander",
+  "note": "Three approached, two struck. B identified three later, no mapping to individual blows. Z involvement unconfirmed. Add alleged time and C injury account only as reported. MDMA B only.",
+  "spans": [
+   [
+    16,
+    1536
+   ],
+   [
+    1639,
+    1667
+   ],
+   [
+    2666,
+    2727
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "748.A": {
+    "marital_status_ar": "متزوج"
+   },
+   "748.B": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "859": {
+  "id": "PJ_CH_c016a4e7911bca29",
+  "p": "A m suspected_assailant;B f injured_host",
+  "note": "July 31 10–21 h. Suspicion only of missing cocaine. Include sustained violence, threats, coercion and sexual assault clinically. Two fractured teeth. No linked driving incident. C contests.",
+  "spans": [
+   [
+    1643,
+    3236
+   ]
+  ]
+ },
+ "889": {
+  "id": "PJ_CH_d66b2955398df504",
+  "p": "X m suspect_and_fleeing_driver;A m deceased_driver;B f later_victim;police u police;witnesses u witnesses",
+  "note": "March 5 and 16 separate. Failed robbery, three shots then vehicle and CHF 500 taken. Dangerous evasion, no crash. Restore 2000 separate assault, arrest and witness link. C appeal.",
+  "spans": [
+   [
+    29,
+    1094
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "homicide_and_dangerous_police_evasion",
+  "accident": false
+ },
+ "916": {
+  "id": "PJ_CH_ea7eb58a81355fef",
+  "p": "X m31 suspect;Y f first_victim;A.Z m absent_husband;B.Z f second_victim;dealers u suppliers",
+  "note": "Restore May test, two separate assaults on Y, single Dec 25 assault on B.Z after husband left, threat and CHF 290–300 theft. No transmission reported. 157 g distributed incl free. C appeal.",
+  "spans": [
+   [
+    953,
+    1167
+   ],
+   [
+    1363,
+    1609
+   ],
+   [
+    1689,
+    1992
+   ],
+   [
+    2139,
+    2593
+   ]
+  ],
+  "cat": null,
+  "kind": "sexual_assaults_and_drug_sales",
+  "profile": {
+   "916.X": {
+    "birth_year": 1970
+   },
+   "916.A.Z": {
+    "marital_status_ar": "متزوج"
+   },
+   "916.B.Z": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ }
+}

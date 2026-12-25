@@ -1,0 +1,260 @@
+{
+ "359": {
+  "id": "SR_CH_afdf9c6e01047df7",
+  "p": "M f turning_driver;N f other_driver",
+  "note": "Material damage only. M cut left turn, N incoming. Restore hedges, two mirrors and road geometry. N husband separate. C disputes priority.",
+  "spans": [
+   [
+    4,
+    565
+   ],
+   [
+    1689,
+    2019
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "359.N": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "377": {
+  "id": "SR_CH_bc42d817f2ac4f9a",
+  "p": "A m bmw_driver;D m alfa_driver;A.B m stopped_peugeot_driver",
+  "note": "D hit Peugeot first then A hit D. Add opposing lane and engine revving. Aug 13 in B.a, 2013 conflicts with earlier trial, omit year. C gravity disputed.",
+  "spans": [
+   [
+    518,
+    1715
+   ],
+   [
+    2008,
+    2159
+   ],
+   [
+    2500,
+    2607
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "dangerous_duel_and_wrong_way_collision",
+  "accident": true
+ },
+ "399": {
+  "id": "SR_CH_ca08851972fdfd38",
+  "p": "X m driver;son m assisting_son;Y f property_owner;worker m tow_worker;police m officer",
+  "note": "Son X junior distinct. Scrapes from later fall on foot. Departure and delay after reported alcohol consumption, no measured level or proven intent. Restore sequence of calls via full A. C contests test obstruction.",
+  "spans": [
+   [
+    16,
+    2576
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "crash_delayed_notification_after_drinking",
+  "accident": true,
+  "ages": {
+   "399.X": 61,
+   "399.son": 31
+  }
+ },
+ "401": {
+  "id": "SR_CH_cb75e6303a91a50a",
+  "p": "A m deceased_wrong_way_driver;B f seriously_injured_companion;other u oncoming_driver",
+  "note": "Restore severe injury and later incapacity to B. Scotland drives on left, wrong side explicitly right. Use opposing lane in localization. One death and one known injury. C civil.",
+  "spans": [
+   [
+    16,
+    421
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "wrong_way_fatal_crash",
+  "accident": true
+ },
+ "538": {
+  "id": "PJ_CH_16cabb97714618af",
+  "p": "Y m alleged_attacker;X m injured_resident;other m companion",
+  "note": "Y used tear gas, restraint and blows. Companion present only. Masked birth year and sport. C no established wage loss link. Exclude other offences.",
+  "spans": [
+   [
+    29,
+    469
+   ]
+  ]
+ },
+ "552": {
+  "id": "PJ_CH_1d70e8a4d8796c83",
+  "p": "B m injured_victim;attacker u unidentified_attacker;A m disputed_witness;D u witness;C u person_under_investigation",
+  "note": "04:30 fight, jaw fracture and torn eardrum. No positive attacker ID. C rejects inference A necessarily saw assault or C. Preserve denial as later testimony.",
+  "spans": [
+   [
+    14,
+    389
+   ],
+   [
+    769,
+    1016
+   ]
+  ]
+ },
+ "603": {
+  "id": "PJ_CH_3f2268106d21c8d6",
+  "p": "A m distributor;C u principal;D u first_batch_distributor;E m first_batch_recipient;F u supplier;G u second_batch_recipient;buyers u unknown_buyers",
+  "note": "Restore no additional events. Separate 48 g sales, home lab result and July shipments of 165 then 261 units. 15.84 and 2343 g estimated from averages, 16.1 g tested. C sentence.",
+  "spans": [
+   [
+    1035,
+    2927
+   ]
+  ]
+ },
+ "606": {
+  "id": "PJ_CH_40bc3325ab2e5150",
+  "p": "A m38 suspect;B f partner_and_informant;C f deceased_victim",
+  "note": "Restore relationship, threats, cleanup and single June 2003 report. Ages at 1979 event. B angry comment not order. Anchor or chain uncertain. No recovery stated. C challenges.",
+  "spans": [
+   [
+    553,
+    2802
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "606.A": {
+    "birth_year": 1940
+   },
+   "606.C": {
+    "children_minimum": 2
+   }
+  },
+  "ages": {
+   "606.C": 29,
+   "606.B": 31
+  }
+ },
+ "636": {
+  "id": "PJ_CH_4fa30b4b675f3aa7",
+  "p": "X m shipment_monitor;Y u commissioning_party;Z u coordinator;A u first_vehicle_occupant;B u first_vehicle_occupant;D u second_vehicle_occupant;E u second_vehicle_occupant",
+  "note": "Oct 14 contact, Oct 15 Italian plate control negative, all five released. Z phone clue led to Greek vehicle Oct 16, 4.887 kg 51.5%. X arrested in Italy Oct 17. C disputes involvement.",
+  "spans": [
+   [
+    1014,
+    2716
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "vehicle_check_and_drug_transport",
+  "accident": false
+ },
+ "674": {
+  "id": "PJ_CH_6312d6ef878db442",
+  "p": "X m suspected_dealer;A u buyer;B u buyer;C u buyer",
+  "note": "Reported birth date unverified. Approx 24–25 during sales. 7 g, 57.6 g and unknown amount. 30.5 g pure as reported, avoid reconstructing C amount. Restore stay and entry restrictions, disputed in C.",
+  "spans": [
+   [
+    654,
+    759
+   ],
+   [
+    1114,
+    1330
+   ],
+   [
+    1554,
+    1846
+   ],
+   [
+    1887,
+    2281
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "674.X": {
+    "age": null,
+    "age_basis": "unverified_source",
+    "reported_birth_date": "01/01/1981",
+    "possible_ages": [
+     24,
+     25
+    ]
+   }
+  }
+ },
+ "735": {
+  "id": "PJ_CH_8509a8016217d495",
+  "p": "X m officer_suspect;superior m supervisor;patrol u two_colleagues;lead m operation_leader;team u testing_officers",
+  "note": "CHF 1700 staged public money. Three denials, glove, bin and private car. Earlier 5900 suspicions excluded. C challenge.",
+  "spans": [
+   [
+    465,
+    2178
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "735.X": {
+    "profession": "شرطي"
+   }
+  }
+ },
+ "758": {
+  "id": "PJ_CH_92f69fdf5af3dc80",
+  "p": "X m suspect;woman f deceased_victim;passerby m injured_victim",
+  "note": "Dec 1998 two distinct incidents. Fatal stabbing followed by abuse, timing of death not medically fixed. Separate failed robbery once, no cash. C procedural.",
+  "spans": [
+   [
+    29,
+    1120
+   ]
+  ]
+ },
+ "766": {
+  "id": "PJ_CH_96df6aaf51681832",
+  "p": "A.X m54 husband_suspect;B.X f26 separated_wife;C m23 deceased_cook;D f business_partner;father m intervening_father",
+  "note": "Restore night 25–26 March, letters and March 31 arrest. Father intervened earlier. Three shots in air separate from eight at C. Alcohol consumption, no driving impairment established. C sentence.",
+  "spans": [
+   [
+    533,
+    2941
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "766.A.X": {
+    "birth_date": "11/03/1957",
+    "marital_status_ar": "متزوج",
+    "children_minimum": 2,
+    "profession": "صاحب مطعم"
+   },
+   "766.B.X": {
+    "birth_date": "15/06/1984",
+    "marital_status_ar": "متزوجة",
+    "children_minimum": 2
+   },
+   "766.C": {
+    "birth_date": "21/08/1987",
+    "profession": "طباخ"
+   }
+  }
+ },
+ "823": {
+  "id": "PJ_CH_b11bc7f55e444f27",
+  "p": "X m suspect;owner u scooter_owner;friends u intended_co_users;source u cannabis_supplier",
+  "note": "Scooter only theft location. Nov 5 mixture 50 g incl 38.5 pure plus 1.9 g cannabis. Earlier purchases 40–80 g separate. Intended shared use, no sale. C sentence.",
+  "spans": [
+   [
+    16,
+    756
+   ]
+  ]
+ }
+}

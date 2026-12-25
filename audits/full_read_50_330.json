@@ -1,0 +1,840 @@
+{
+  "scope": "Full packets compared to police narratives. Court findings of liability, sentencing, settlements and evidence lists excluded. Synthetic identities and DZD localization retained. Raw inconsistent lab units held in audit.",
+  "records": [
+    {
+      "id": "BOTH_000330",
+      "packet": "BOTH_000330",
+      "driver": "陈某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 444
+    },
+    {
+      "id": "BOTH_000335",
+      "packet": "BOTH_000335",
+      "driver": "温某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 530
+    },
+    {
+      "id": "BOTH_000336",
+      "packet": "BOTH_000336",
+      "driver": "张某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 421
+    },
+    {
+      "id": "BOTH_000338",
+      "packet": "BOTH_000338",
+      "driver": "王某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 419
+    },
+    {
+      "id": "BOTH_000341",
+      "packet": "BOTH_000341",
+      "driver": "蒋某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 451
+    },
+    {
+      "id": "BOTH_000342",
+      "packet": "BOTH_000342",
+      "driver": "孙某某",
+      "profile_change": true,
+      "notes": [
+        "Source notation not normalized: 144.624克/100毫升"
+      ],
+      "amounts": [],
+      "source_length": 468
+    },
+    {
+      "id": "BOTH_000343",
+      "packet": "BOTH_000343",
+      "driver": "叶某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 396
+    },
+    {
+      "id": "BOTH_000346",
+      "packet": "BOTH_000346",
+      "driver": "金某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 665
+    },
+    {
+      "id": "BOTH_000350",
+      "packet": "BOTH_000350",
+      "driver": "张某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 456
+    },
+    {
+      "id": "BOTH_000351",
+      "packet": "BOTH_000351",
+      "driver": "刘1某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 400
+    },
+    {
+      "id": "BOTH_000354",
+      "packet": "BOTH_000354",
+      "driver": "曲某",
+      "profile_change": true,
+      "notes": [
+        "韩某 and 韩某某 not counted as two injured officers"
+      ],
+      "amounts": [],
+      "source_length": 447
+    },
+    {
+      "id": "BOTH_000356",
+      "packet": "BOTH_000356",
+      "driver": "严某贵",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 463
+    },
+    {
+      "id": "BOTH_000363",
+      "packet": "BOTH_000363",
+      "driver": "郭某某",
+      "profile_change": true,
+      "notes": [
+        "Source notation not normalized: 235.4ml/100ml"
+      ],
+      "amounts": [],
+      "source_length": 438
+    },
+    {
+      "id": "BOTH_000364",
+      "packet": "BOTH_000364",
+      "driver": "赵某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 559
+    },
+    {
+      "id": "BOTH_000365",
+      "packet": "BOTH_000365",
+      "driver": "芦某甲",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 401
+    },
+    {
+      "id": "BOTH_000366",
+      "packet": "BOTH_000366",
+      "driver": "范某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 481
+    },
+    {
+      "id": "BOTH_000368",
+      "packet": "BOTH_000368",
+      "driver": "陈1某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 475
+    },
+    {
+      "id": "BOTH_000370",
+      "packet": "BOTH_000370",
+      "driver": "洪某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 533
+    },
+    {
+      "id": "BOTH_000371",
+      "packet": "BOTH_000371",
+      "driver": "董某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 610
+    },
+    {
+      "id": "BOTH_000375",
+      "packet": "BOTH_000375",
+      "driver": "潘某甲",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 421
+    },
+    {
+      "id": "BOTH_000377",
+      "packet": "BOTH_000377",
+      "driver": "王某某",
+      "profile_change": true,
+      "notes": [
+        "Source notation not normalized: 132.0mg/100mg"
+      ],
+      "amounts": [],
+      "source_length": 373
+    },
+    {
+      "id": "BOTH_000382",
+      "packet": "BOTH_000382",
+      "driver": "李2某",
+      "profile_change": true,
+      "notes": [
+        "Second kick recipient masked as 张. Kept role only.",
+        "Source notation not normalized: 189.8mg/100mg"
+      ],
+      "amounts": [],
+      "source_length": 416
+    },
+    {
+      "id": "BOTH_000384",
+      "packet": "BOTH_000384",
+      "driver": "张某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 569
+    },
+    {
+      "id": "BOTH_000389",
+      "packet": "BOTH_000389",
+      "driver": "李某甲",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 803
+    },
+    {
+      "id": "BOTH_000825",
+      "packet": "BOTH_000391",
+      "driver": "杜某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 594
+    },
+    {
+      "id": "BOTH_000392",
+      "packet": "BOTH_000392",
+      "driver": "卢某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 395
+    },
+    {
+      "id": "BOTH_000393",
+      "packet": "BOTH_000393",
+      "driver": "朱某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "35264",
+          732818,
+          "profile"
+        ]
+      ],
+      "source_length": 378
+    },
+    {
+      "id": "BOTH_000398",
+      "packet": "BOTH_000398",
+      "driver": "鲁某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 473
+    },
+    {
+      "id": "BOTH_000400",
+      "packet": "BOTH_000400",
+      "driver": "刘某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [],
+      "source_length": 554
+    },
+    {
+      "id": "BOTH_000826",
+      "packet": "BOTH_000401",
+      "driver": "王2某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "72900",
+          1514928,
+          "profile"
+        ]
+      ],
+      "source_length": 519
+    },
+    {
+      "id": "BOTH_000827",
+      "packet": "BOTH_000403",
+      "driver": "任某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "34125",
+          709148,
+          "profile"
+        ]
+      ],
+      "source_length": 466
+    },
+    {
+      "id": "BOTH_000405",
+      "packet": "BOTH_000405",
+      "driver": "郭某某",
+      "profile_change": true,
+      "notes": [
+        "Source notation not normalized: l84mg／100ml (first breath test)"
+      ],
+      "amounts": [
+        [
+          "700",
+          14547,
+          "profile"
+        ],
+        [
+          "1300",
+          27015,
+          "profile"
+        ],
+        [
+          "45",
+          935,
+          "profile"
+        ]
+      ],
+      "source_length": 739
+    },
+    {
+      "id": "BOTH_000406",
+      "packet": "BOTH_000406",
+      "driver": "刘某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "546",
+          11346,
+          "profile"
+        ],
+        [
+          "40000",
+          831236,
+          "profile"
+        ],
+        [
+          "1000",
+          20781,
+          "profile"
+        ],
+        [
+          "468",
+          9725,
+          "profile"
+        ]
+      ],
+      "source_length": 567
+    },
+    {
+      "id": "BOTH_000828",
+      "packet": "BOTH_000407",
+      "driver": "张2某",
+      "profile_change": true,
+      "notes": [
+        "Corrected spouse gender and both marital profiles"
+      ],
+      "amounts": [
+        [
+          "900",
+          18703,
+          "profile"
+        ],
+        [
+          "34000",
+          706551,
+          "profile"
+        ],
+        [
+          "4900",
+          101826,
+          "profile"
+        ],
+        [
+          "3058.68",
+          63562,
+          "profile"
+        ],
+        [
+          "3300",
+          68577,
+          "profile"
+        ],
+        [
+          "1600",
+          33249,
+          "profile"
+        ],
+        [
+          "10500",
+          218199,
+          "profile"
+        ],
+        [
+          "800",
+          16625,
+          "profile"
+        ],
+        [
+          "1396",
+          29010,
+          "profile"
+        ],
+        [
+          "14638",
+          304191,
+          "profile"
+        ],
+        [
+          "3547",
+          73710,
+          "profile"
+        ],
+        [
+          "4250",
+          88319,
+          "profile"
+        ]
+      ],
+      "source_length": 1164
+    },
+    {
+      "id": "BOTH_000829",
+      "packet": "BOTH_000408",
+      "driver": "孙1某",
+      "profile_change": true,
+      "notes": [
+        "One injury location masked. No guessed anatomy."
+      ],
+      "amounts": [
+        [
+          "2859.69",
+          59427,
+          "profile"
+        ]
+      ],
+      "source_length": 1095
+    },
+    {
+      "id": "BOTH_000830",
+      "packet": "BOTH_000409",
+      "driver": "姚某甲",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "1280",
+          26600,
+          "profile"
+        ],
+        [
+          "950",
+          19742,
+          "profile"
+        ]
+      ],
+      "source_length": 489
+    },
+    {
+      "id": "BOTH_000831",
+      "packet": "BOTH_000410",
+      "driver": "宋某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "2793",
+          58041,
+          "profile"
+        ]
+      ],
+      "source_length": 448
+    },
+    {
+      "id": "BOTH_000411",
+      "packet": "BOTH_000411",
+      "driver": "程××",
+      "profile_change": true,
+      "notes": [
+        "4月18时19时 interpreted as 18 April at 19:00"
+      ],
+      "amounts": [
+        [
+          "500",
+          10390,
+          "profile"
+        ],
+        [
+          "30",
+          623,
+          "profile"
+        ],
+        [
+          "600",
+          12469,
+          "profile"
+        ],
+        [
+          "23",
+          478,
+          "profile"
+        ]
+      ],
+      "source_length": 710
+    },
+    {
+      "id": "BOTH_000412",
+      "packet": "BOTH_000412",
+      "driver": "余某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "5000",
+          103905,
+          "profile"
+        ],
+        [
+          "2500",
+          51952,
+          "profile"
+        ],
+        [
+          "7000",
+          145466,
+          "profile"
+        ]
+      ],
+      "source_length": 405
+    },
+    {
+      "id": "BOTH_000413",
+      "packet": "BOTH_000413",
+      "driver": "周2某",
+      "profile_change": true,
+      "notes": [
+        "Masked vehicle price omitted. Alias is not a second participant."
+      ],
+      "amounts": [],
+      "source_length": 472
+    },
+    {
+      "id": "BOTH_000832",
+      "packet": "BOTH_000414",
+      "driver": "孟某某",
+      "profile_change": true,
+      "notes": [
+        "Source notation not normalized: 191ML／100ML"
+      ],
+      "amounts": [
+        [
+          "2350",
+          48835,
+          "profile"
+        ]
+      ],
+      "source_length": 408
+    },
+    {
+      "id": "BOTH_000415",
+      "packet": "BOTH_000415",
+      "driver": "王1某",
+      "profile_change": true,
+      "notes": [
+        "Source notation not normalized: 136.52mg／100"
+      ],
+      "amounts": [
+        [
+          "500",
+          10390,
+          "profile"
+        ],
+        [
+          "200",
+          4156,
+          "profile"
+        ],
+        [
+          "100",
+          2078,
+          "profile"
+        ],
+        [
+          "600",
+          12469,
+          "profile"
+        ],
+        [
+          "400",
+          8312,
+          "profile"
+        ],
+        [
+          "200",
+          4156,
+          "profile"
+        ],
+        [
+          "6600",
+          137154,
+          "profile"
+        ]
+      ],
+      "source_length": 924
+    },
+    {
+      "id": "BOTH_000417",
+      "packet": "BOTH_000417",
+      "driver": "白某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "11098",
+          230626,
+          "profile"
+        ],
+        [
+          "1500",
+          31171,
+          "profile"
+        ],
+        [
+          "13320",
+          276802,
+          "profile"
+        ],
+        [
+          "9000",
+          187028,
+          "profile"
+        ],
+        [
+          "225",
+          4676,
+          "profile"
+        ],
+        [
+          "11250",
+          233785,
+          "profile"
+        ],
+        [
+          "4277",
+          88880,
+          "profile"
+        ],
+        [
+          "2945",
+          61200,
+          "profile"
+        ]
+      ],
+      "source_length": 1811
+    },
+    {
+      "id": "BOTH_000419",
+      "packet": "BOTH_000419",
+      "driver": "谢某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "235",
+          4884,
+          "profile"
+        ],
+        [
+          "844",
+          17539,
+          "profile"
+        ],
+        [
+          "2806",
+          58311,
+          "profile"
+        ]
+      ],
+      "source_length": 839
+    },
+    {
+      "id": "BOTH_000420",
+      "packet": "BOTH_000420",
+      "driver": "潘某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "5000",
+          103905,
+          "profile"
+        ]
+      ],
+      "source_length": 365
+    },
+    {
+      "id": "BOTH_000834",
+      "packet": "BOTH_000423",
+      "driver": "钟某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "39460",
+          820014,
+          "profile"
+        ],
+        [
+          "25260",
+          524926,
+          "profile"
+        ],
+        [
+          "2000",
+          41562,
+          "profile"
+        ],
+        [
+          "3700",
+          76889,
+          "profile"
+        ],
+        [
+          "1800",
+          37406,
+          "profile"
+        ],
+        [
+          "10500",
+          218199,
+          "profile"
+        ],
+        [
+          "2000",
+          41562,
+          "profile"
+        ]
+      ],
+      "source_length": 797
+    },
+    {
+      "id": "BOTH_000835",
+      "packet": "BOTH_000425",
+      "driver": "林某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "300",
+          6234,
+          "profile"
+        ],
+        [
+          "500",
+          10390,
+          "profile"
+        ]
+      ],
+      "source_length": 571
+    },
+    {
+      "id": "BOTH_000426",
+      "packet": "BOTH_000426",
+      "driver": "赵2某",
+      "profile_change": true,
+      "notes": [
+        "Synthetic parent-child age correction. Injuries belong to 张某 and 高某, not 赵2某."
+      ],
+      "amounts": [
+        [
+          "109000",
+          2265118,
+          "profile"
+        ],
+        [
+          "70000",
+          1454663,
+          "profile"
+        ],
+        [
+          "179000",
+          3719781,
+          "profile"
+        ]
+      ],
+      "source_length": 518
+    },
+    {
+      "id": "BOTH_000427",
+      "packet": "BOTH_000427",
+      "driver": "黄某",
+      "profile_change": true,
+      "notes": [
+        "Added synthetic profile for 海某. Separate diesel incidents at 光明 and 庄行."
+      ],
+      "amounts": [
+        [
+          "2272.3",
+          47220,
+          "profile"
+        ]
+      ],
+      "source_length": 397
+    },
+    {
+      "id": "BOTH_000428",
+      "packet": "BOTH_000428",
+      "driver": "左某某",
+      "profile_change": true,
+      "notes": [],
+      "amounts": [
+        [
+          "5000",
+          103905,
+          "profile"
+        ]
+      ],
+      "source_length": 631
+    }
+  ]
+}

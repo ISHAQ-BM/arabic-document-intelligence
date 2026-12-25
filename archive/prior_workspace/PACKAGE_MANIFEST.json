@@ -1,0 +1,341 @@
+{
+  "package_name": "Arabic_Judicial_Reports_CAIL2018",
+  "version": "12.0",
+  "created_on": "2026-12-07",
+  "layout": "Flat workspace. The files list covers core package files and report exports.",
+  "production_records": 2400,
+  "pilot_records": 15,
+  "production_category_distribution": {
+    "SR": 789,
+    "PJ": 809,
+    "BOTH": 802
+  },
+  "pilot_category_distribution": {
+    "SR": 5,
+    "PJ": 5,
+    "BOTH": 5
+  },
+  "files": [
+    "GENERATION_PROMPT_SINGLE_RECORD.txt",
+    "PACKAGE_MANIFEST.json",
+    "README.md",
+    "SHA256SUMS.txt",
+    "generated_report_schema.json",
+    "generation_input.jsonl",
+    "pilot_generation_input.jsonl",
+    "qa/dataset_profile.json",
+    "qa/input_integrity.txt",
+    "reports.json",
+    "reports_pj.json",
+    "reports_pj_final.json",
+    "rejected_pj.json"
+  ],
+  "subdirectories": [
+    "qa",
+    "data",
+    "audits",
+    "archive"
+  ],
+  "excluded_from_package": [
+    "standalone per-record JSON files",
+    "generated model outputs",
+    "scripts",
+    "DOCX reference templates",
+    "additional audit subfolders"
+  ],
+  "checksums": "SHA256SUMS.txt covers every package file except itself.",
+  "input_mode": "single JSON object or multi-record JSONL batch",
+  "jsonl_batch_contract": {
+    "input": "one complete JSON object per non-empty physical line",
+    "processing": "each line independently, in order; no cross-record context or one-record-per-request requirement",
+    "output": "one schema-valid JSON object per input line, in the same order, as JSONL without an outer array",
+    "preflight": "reject malformed/truncated lines before report generation; do not reconstruct missing fields"
+  },
+  "prompt_self_contained": true,
+  "embedded_output_schema": "Complete V12 output JSON Schema embedded once at the end of GENERATION_PROMPT_SINGLE_RECORD.txt; parsed structure matches generated_report_schema.json.",
+  "generation_runtime_dependencies": [],
+  "standalone_schema_file_role": "Reference and offline validation; the one complete V12 schema is embedded in the generation prompt.",
+  "category_review_policy": "SR requires substantive road/traffic/vehicle/transport/infrastructure relevance; incidental location or transport alone is insufficient. BOTH requires material SR and PJ components.",
+  "v5_changes": [
+    "corrected seven source-supported SR-to-PJ category false positives",
+    "replaced one pilot item to preserve five records per category",
+    "added proposition-level event-ledger requirements",
+    "added distinct-entity audit coverage requirements",
+    "added focused excerpt and cross-reference rules",
+    "added Arabic synthetic-gender grammatical agreement rules",
+    "added category-consistency flagging rules"
+  ],
+  "changes_from_v5": [
+    "added actor-code identity preflight cross-checking actor_identity_lock against source_actor_code_map",
+    "clarified that source_gender and synthetic_gender are distinct and that only synthetic_gender controls Arabic agreement for the synthetic name",
+    "replaced generic name-by-name proofreading with a mandatory actor-by-actor audit of verbs, pronouns, adjectives, role nouns, relationship phrases, and Arabic ledger fields",
+    "made model_self_check.completed_arabic_proofread contingent on completing the actor-by-actor pass",
+    "corrected README and QA descriptions to reflect the actual V5 production class distribution and 13 cumulative category corrections"
+  ],
+  "changes_from_v6": [
+    "Rebuilt all-category fictional birth dates with varied day/month and age-at-event consistency; normalized profession and marital/children phrasing by synthetic gender.",
+    "Corrected SRPJ_000201 husband/wife source relationship using the already preassigned male identity option.",
+    "Removed false person lock 桂某 from SRPJ_000603 and preserved 桂某村 / 桂某店子 as places.",
+    "Added synthetic vehicle owner/model/registration locks to SR and BOTH inputs, with explicit distinction between source-stated owners and synthetic contextual owners.",
+    "Added fictional Algerian geographic route/place locks and prohibited Chinese geography/route IDs in report body.",
+    "Added source ambiguity and entity decomposition guards for SRPJ_000601, SRPJ_000603, and BOTH_000401.",
+    "Added synthetic_vehicle_ledger to the output schema and embedded prompt.",
+    "Refined vehicle-reference grouping and driver/owner attribution; added separate source-explicit actual-owner fields when both registered and actual owner are stated."
+  ],
+  "synthetic_vehicle_profile_count": 2327,
+  "synthetic_geographic_localization_records": 2400,
+  "vehicle_profile_count": 2327,
+  "synthetic_registration_count": 2327,
+  "vehicle_owner_assignment_distribution": {
+    "SYNTHETIC_CONTEXTUAL_OWNER": 1376,
+    "SYNTHETIC_DRIVER_IS_OWNER": 454,
+    "NO_OWNER_PROFILE": 454,
+    "SOURCE_EXPLICIT_OWNER": 43
+  },
+  "source_registration_state_distribution": {
+    "SOURCE_PLATE_PRESENT": 1222,
+    "SOURCE_PLATE_NOT_STATED": 870,
+    "SOURCE_EXPLICITLY_UNREGISTERED": 223
+  },
+  "registration_format": "SERIAL5-YEAR2_CLASS1-WILAYA2",
+  "changes_from_v6_3": [
+    "Compared the RADA_Juris_V24_PJ700_Balanced profile builder: retained deterministic preassignment, source-age/event-date consistency, and gender-aligned profession/family wording as the profile-design reference; RADA V24 itself builds full SR identity profiles only and has no vehicle-owner registration profile builder.",
+    "Assigned a non-null fictional Algerian-format registration number to all 2,315 profiled motor vehicles, including 223 whose Chinese source explicitly says unregistered/no plate; the original source registration state remains separately preserved in source_registration_status and audit fields.",
+    "Replaced the former blanket contextual-owner assignment with varied deterministic owner modes: source-explicit owner, contextual synthetic owner, driver-as-owner, or no owner profile.",
+    "Kept source driver identity links separate from owner profiles; driver-as-owner mode reuses the exact locked source driver without creating a duplicate person.",
+    "Updated the output synthetic_vehicle_ledger schema to require the non-null Algerian registration and source registration status while allowing owner_profile to be null when no owner is assigned.",
+    "Kept production raw_facts_text, source hashes, record IDs, categories, subtypes, and geographic localization locks unchanged."
+  ],
+  "vehicle_associated_person_profile_distribution": {
+    "OWNER_AND_DRIVER": 394,
+    "DRIVER_ONLY": 908,
+    "OWNER_ONLY": 1025
+  },
+  "no_vehicle_without_owner_or_driver_profile": true,
+  "rada_entity_bank_import": {
+    "source_archive": "RADA_Juris_V24_PJ700_Balanced.zip",
+    "source_member": "RADA_Juris_V24_PJ700/generation_input_v24.jsonl",
+    "source_records": 803,
+    "source_category_distribution": {
+      "SR": 82,
+      "PJ": 700,
+      "BOTH": 21
+    },
+    "unique_location_profiles": 643,
+    "unique_communes": 631,
+    "unique_wilayas": 65,
+    "unique_person_profiles": 2793,
+    "complete_person_profile_pool": 2595,
+    "eligible_person_profile_pool_after_collision_exclusion": 2527,
+    "owner_profiles_assigned": 1388,
+    "institution_setting_profiles": 643,
+    "external_entity_bank_json_included_in_rada_archive": false,
+    "external_bank_note": "RADA inputs reference entity_bank_v4_5_used.json#/vehicle_taxonomy and /vehicle_registration_identifiers, but that JSON is not present in the supplied RADA ZIP. V8 therefore imports materialized per-record values from the RADA generation JSONL and retains the V7 vehicle make/model assignments."
+  },
+  "changes_from_v7": [
+    "Every SR/BOTH vehicle is guaranteed to have at least one named associated person profile: owner, driver, or a single person serving as both; there are no vehicles with both owner and driver absent.",
+    "Replaced all 624 existing synthetic contextual-owner profiles and assigned 764 new owner profiles to the vehicles that previously had neither an owner nor a locked driver. The remaining 430 NO_OWNER_PROFILE vehicles are driver-only and all driver references resolve to complete actor identity locks.",
+    "Imported 643 materialized RADA V24 fictional locality profiles, 631 unique communes, 65 wilayas, and 643 matching fictional institution-label profiles; applied locality assignments in a balanced deterministic cycle across all 2,400 records.",
+    "Imported 2,595 complete materialized RADA identity profile candidates; selected 1,388 unique male/female profiles with age, profession, birthplace, and residence for contextual vehicle owners, excluding names colliding with existing V7 source actors or source-explicit owners.",
+    "Preserved the V7 vehicle make/model assignments because the RADA archive references but does not include its external entity_bank_v4_5_used.json vehicle catalogue.",
+    "Updated every vehicle registration wilaya code to the record’s assigned RADA locality, regenerated globally unique Algerian-format registration numbers, and preserved the source registration status in audit fields.",
+    "Added input and output-schema invariants: a null owner profile is permitted only when a complete locked driver profile is supplied; output cannot contain a vehicle with neither owner nor driver.",
+    "Synchronized all 15 Pilot records to the updated production records by exact record_id; source facts, record ids, categories, subtypes, and source hashes remain unchanged."
+  ],
+  "changes_from_v8_0": [
+    "Fixed the Prompt/Input contract mismatch that caused INPUT_ERROR: source_ambiguity_lock, source_entity_hint_lock, and source_owner_reference_lock are now present as arrays in every production and Pilot record; empty arrays explicitly mean no upstream annotation, not missing input. The prompt performs source-level review when arrays are empty and no longer treats them as unavailable required locks."
+  ],
+  "preprocessing_annotation_lock_coverage": {
+    "keys_present_in_every_record": [
+      "source_ambiguity_lock",
+      "source_entity_hint_lock",
+      "source_owner_reference_lock"
+    ],
+    "production": {
+      "records": 2400,
+      "nonempty": {
+        "source_ambiguity_lock": 1,
+        "source_entity_hint_lock": 3,
+        "source_owner_reference_lock": 2
+      },
+      "unique_record_ids": 2400
+    },
+    "pilot": {
+      "records": 15,
+      "nonempty": {
+        "source_ambiguity_lock": 1,
+        "source_entity_hint_lock": 3,
+        "source_owner_reference_lock": 1
+      },
+      "unique_record_ids": 15
+    },
+    "empty_array_semantics": "No upstream annotation for that record; the model must still inspect the complete raw_facts_text for source ambiguity, entities, and source ownership."
+  },
+  "all_vehicle_records_have_associated_person_profile": true,
+  "changes_from_v8_1": [
+    "Full-set 2,400-record source-context audit for source DOB/year/age/minor status; explicit source demographics now override synthetic profiles and synthetic DOBs are suppressed when the source gives age/minor status only.",
+    "Added role-marked source persons missing from identity locks and synchronized actor map, identity lock, relation seed, and named-text replacements.",
+    "Added material motor-vehicle profiles omitted from earlier SR/BOTH records, with unique Algerian-format registrations and at least one linked named person.",
+    "Added financial transaction source-entity hints across the production set.",
+    "Prompt now forbids generation/provenance leakage in document_text and mandates natural rendering of assigned registration/locality.",
+    "Removed arbitrary event-ledger truncation; summaries and excerpts must be complete and excerpt text must be an exact document_text substring.",
+    "Required meaningful rendered_label_ar for ABSTRACTED entities and explicit FINANCIAL_TRANSACTION coverage.",
+    "Changed body identity rendering to role-based selective details; full identity profiles remain in actor_relation_ledger."
+  ],
+  "v9_full_audit_summary": {
+    "records_scanned": 2400,
+    "source_fact_hashes_preserved": true,
+    "category_distribution": {
+      "SR": 789,
+      "PJ": 809,
+      "BOTH": 802
+    },
+    "source_demographic_facts_applied": {
+      "AGE_AT_DEATH": 14,
+      "explicit_dob": 33,
+      "SOURCE_EXPLICIT_AGE": 34,
+      "DOB_derived_minor_status": 14,
+      "DOB_with_source_age_at_death": 1,
+      "minor_status": 18,
+      "AGE_UPPER_BOUND": 1
+    },
+    "source_demographic_fact_records": 72,
+    "new_actor_profiles_added_from_role_marked_source_mentions": 35,
+    "new_actor_profiles_by_category": {
+      "SR": 13,
+      "PJ": 5,
+      "BOTH": 17
+    },
+    "new_material_vehicle_profiles_added": 38,
+    "new_vehicle_profiles_by_category": {
+      "SR": 21,
+      "BOTH": 17
+    },
+    "financial_transaction_source_hints_added": 2472,
+    "geographic_lock_items_scanned": 9366,
+    "geographic_lock_suspicious_labels_found": 0,
+    "notes": [
+      "Full production set was scanned programmatically for explicit demographic evidence, role-marked source actors, missing material motor-vehicle profiles, transaction cues, and malformed geographic labels. Candidate corrections were applied only where source association was high-confidence; ambiguous source DOB/age references remain flagged rather than guessed.",
+      "This is a full-dataset automated audit with rule-based source-context checks, not a claim that 2,400 Chinese legal narratives were each manually adjudicated line-by-line by a human reviewer."
+    ]
+  },
+  "changes_from_v9": [
+    "Restored 97 pre-existing synthetic identity profiles from the V8.1 baseline where V9 had overwritten the synthetic DOB/age fields with source demographics; source DOB/age/minor facts are now in separate source fields only.",
+    "Added per-actor source demographic rendering suppression locks so conflicting synthetic DOB/age values remain immutable in audit metadata but do not leak into document_text.",
+    "Repaired inconsistent married-status/children wording using the numeric locked children_count as the canonical synthetic profile value.",
+    "Added a vehicle creation firewall: no generation-time vehicle model, profile ID, owner, driver or Algerian registration may be invented; unprofiled source vehicles are represented separately and generically.",
+    "Removed unsupported V9-added vehicle profiles including the generic BOTH_000201 vehicle; only input-preassigned profiles may populate synthetic_vehicle_ledger.",
+    "Added a source-specific apprehension attribution lock for BOTH_000201: only 刘2某 is source-confirmed as apprehended; 刘1某 must not be described as arrested.",
+    "Corrected source vehicle subtype labels and exact quote spans where the source clearly supports a subtype; synchronized vehicle locks with grounded_algerian_entities.",
+    "Added proposition-level event group semantics: related facts share event_group_id, every proposition retains a unique fact_id, and each Arabic excerpt is focused rather than reusing a whole-report passage.",
+    "Prohibited source-meta phrases and removed the PJ/BOTH «افتتاحية:» heading; reports must begin with a natural narrative paragraph after the title.",
+    "Unified prompt/schema contract: removed stale duplicate schema and embedded the V10 schema once, matching generated_report_schema.json."
+  ],
+  "v10_audit_summary": {
+    "records_scanned_programmatically": 2400,
+    "record_ids_and_order_preserved": true,
+    "source_facts_hashes_lengths_and_categories_preserved": true,
+    "raw_facts_text_named_preserved_exactly_from_v9_input": true,
+    "category_distribution": {
+      "SR": 789,
+      "PJ": 809,
+      "BOTH": 802
+    },
+    "source_demographic_fact_entries": 100,
+    "source_demographic_fact_types": {
+      "AGE_AT_DEATH": 14,
+      "SOURCE_EXPLICIT_BIRTH_DATE": 33,
+      "SOURCE_EXPLICIT_AGE": 34,
+      "SOURCE_MINOR_STATUS": 18,
+      "AGE_UPPER_BOUND": 1
+    },
+    "source_demographic_records": 72,
+    "distinct_actors_with_source_birth_date": 33,
+    "preexisting_synthetic_profiles_restored_from_v8_1": 97,
+    "source_dob_new_profiles_nullified_where_misclassified_as_synthetic": 2,
+    "family_children_phrasing_corrections": 22,
+    "locked_synthetic_dob_age_internal_inconsistencies_detected_and_suppressed_not_mutated": 22,
+    "demographic_actor_entries_without_identity_lock": 0,
+    "synthetic_vehicle_profiles_remaining": 2327,
+    "vehicle_profiles_removed_as_unsupported_or_unbound": 26,
+    "vehicle_profiles_type_anchored_or_exact_quote_refreshed": 46,
+    "vehicle_source_quote_repairs": 48,
+    "new_vehicle_registration_year_metadata_fixes": 29,
+    "unprofiled_source_vehicle_mentions": 26,
+    "vehicle_source_quotes_exact": true,
+    "vehicle_profile_ids_synchronized": true,
+    "vehicle_registration_format_and_uniqueness_valid": true,
+    "all_remaining_vehicle_profiles_have_linked_owner_or_driver": true,
+    "source_demographic_and_synthetic_profile_fields_separate": true,
+    "generation_time_vehicle_creation_prohibited": true,
+    "event_ledger_grouping_and_excerpt_precision_policy_added": true,
+    "natural_report_style_policy_added": true,
+    "source_meta_phrases_and_opening_heading_prohibited": true,
+    "both_000201_arrest_attribution_lock_added": true,
+    "schema_embedded_once_and_matches_standalone": true,
+    "manual_review_note": "This is a full 2,400-record programmatic consistency audit with source-context rules and targeted corrections. It is not a claim that all 2,400 Chinese judgments were manually adjudicated line by line. Semantic generation quality still requires a fresh V10 model pilot and human review."
+  },
+  "package_version": "12.0",
+  "v11_changes": {
+    "records_scanned": 2400,
+    "source_birth_date_actor_locks": 33,
+    "source_exact_age_actor_locks": 53,
+    "source_minor_actor_locks": 46,
+    "source_demographic_fact_lock_rows": 109,
+    "minor_actor_findings_added_or_confirmed": 29,
+    "unmapped_or_ambiguous_minor_evidence_count": 2,
+    "temporal_capture_then_next_day_actor_references": 1,
+    "minor_identity_profile_render_suppression_locks": 46,
+    "report_scope_locks": 2400,
+    "source_procedural_translation_locks": 2400,
+    "source_texts_unchanged": true,
+    "event_excerpt_character_limit": "NONE",
+    "courtroom_content_policy": "EXCLUDE_FROM_POLICE_REPORT_BODY_AND_EVENT_LEDGER"
+  },
+  "v12_temporal_scope_changes": {
+    "production_records_scanned": 2400,
+    "records_with_court_stage_quote_candidates": 1316,
+    "exact_court_stage_quote_candidates": 1691,
+    "appeal_quote_candidates": 7,
+    "records_with_compensation_timing_candidates": 595,
+    "compensation_timing_candidates": 887,
+    "explicit_pretrial_completed_compensation_candidates": 5,
+    "court_or_posttrial_compensation_candidates": 146,
+    "unresolved_compensation_timing_or_completion_candidates": 734,
+    "records_with_judicial_narrative_framing_markers": 1012,
+    "policy": "HARD_CUTOFF_AT_START_OF_FIRST_TRIAL_HEARING",
+    "compensation_body_inclusion": "EXPLICIT_COMPLETED_PAYMENT_AND_EXPLICIT_PRETRIAL_TIMING_REQUIRED",
+    "unresolved_compensation": "OMIT_FROM_DOCUMENT_TEXT_AND_FLAG_FOR_HUMAN_REVIEW",
+    "source_texts_unchanged": true,
+    "record_ids_order_categories_hashes_unchanged": true,
+    "synthetic_identity_profiles_unchanged": true,
+    "synthetic_vehicle_profiles_unchanged": true,
+    "scope_scan_limitation": "Automated phrase/context candidate scan, not human line-by-line adjudication or semantic validation of future model outputs."
+  },
+  "changes_from_v11": [
+    "Replaced the generic V11 police-report scope paragraph with a highest-priority hard temporal cutoff at the start of the first trial hearing.",
+    "Removed the V11 contradiction allowing completed compensation/restitution paid before or during proceedings; only explicitly completed payments with explicitly pretrial timing may be rendered.",
+    "Added per-record exact-source candidate locks for court-stage statements, pleas, objections, evidence presentation/examination, civil proceedings, appeals, and post-hearing content.",
+    "Added per-record compensation/restitution timing and completion classifications: PRETRIAL_EXPLICIT, COURT_OR_POSTTRIAL, or TIMING_UNRESOLVED.",
+    "Clarified that 经审理查明 / 另查明 are judicial framing, not reportable events; underlying pretrial facts remain eligible without judgment-meta wording.",
+    "Clarified that 公诉机关当庭提交 / 公诉人当庭出示 / 当庭举证 / 当庭质证 describe courtroom evidence presentation, not police investigation.",
+    "Expanded exact-quote audit instructions using existing OTHER_JUDICIAL_CONTENT and APPEAL enums.",
+    "Updated output schema descriptions and embedded schema so V12 prompt/schema remain identical.",
+    "Preserved all original source text, hashes, IDs/order, category assignments, synthetic identity profiles, and synthetic vehicle profiles."
+  ],
+  "validator_policy": {
+    "independent_semantic_validator_included_in_zip": false,
+    "separate_scope_validator_delivered": true,
+    "deterministic_checks": [
+      "schema",
+      "record ordering/IDs/hashes",
+      "exact source quote provenance",
+      "required court-stage exclusion quotes",
+      "excluded-event absence from source_event_ledger",
+      "ambiguous compensation not included in document amount ledger"
+    ],
+    "semantic_limit": "Arabic paraphrase-level detection of court-stage content still requires human review; deterministic checks do not prove semantic absence from document_text.",
+    "separate_scope_validator_filename": "validate_v12_scope.py",
+    "separate_scope_validator_delivery": "Delivered as a separate companion script outside the nine-file ZIP package."
+  }
+}

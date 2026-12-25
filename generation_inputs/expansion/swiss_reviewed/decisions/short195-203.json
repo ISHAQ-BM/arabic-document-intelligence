@@ -1,0 +1,127 @@
+{
+ "355": {
+  "id": "SR_CH_add3b9607b587c7f",
+  "p": "X m departing_driver;A f oncoming_driver;B u overtaken_driver;others u overtaken_traffic",
+  "note": "May 7 speed 110/80 separate from May 31 blind curve overtake across line. A left road. X hit marker and continued. No car-to-car contact. C disputed.",
+  "spans": [
+   [
+    763,
+    2217
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "dangerous_overtake_and_departure",
+  "accident": true
+ },
+ "402": {
+  "id": "SR_CH_cb89dbd59842f992",
+  "p": "A m overtaking_driver;B u following_driver",
+  "note": "B struck left marker while overtaking. A states already moving back right, admitted delay. No impact between cars established. C contests.",
+  "spans": [
+   [
+    230,
+    654
+   ],
+   [
+    870,
+    1110
+   ]
+  ]
+ },
+ "426": {
+  "id": "SR_CH_d87909cf37593ced",
+  "p": "X m22 racing_driver;other m deceased_second_racing_driver;passenger u deceased_passenger_of_second_driver;third m deceased_oncoming_driver",
+  "note": "Restore account of side-by-side racing. Three deaths. Separate 127/80 event May 2006 and daughter born 2005 excluded. C residency.",
+  "spans": [
+   [
+    344,
+    578
+   ],
+   [
+    711,
+    820
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "fatal_road_race",
+  "accident": true,
+  "profile": {
+   "426.X": {
+    "birth_year": 1981,
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "550": {
+  "id": "PJ_CH_1cf51d24f72afb30",
+  "p": "A m30 coordinator;supplier u supplier;recipient u accomplice;others u transport_associates;customers u recipients",
+  "note": "Restore Oct 2015 2 kg separate from Dec 2016 onward 33.5 kg trade and 474 kg seized. Age at first, family details later. Prior driving unrelated. C expulsion.",
+  "spans": [
+   [
+    1367,
+    2493
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "550.A": {
+    "birth_year": 1984,
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "579": {
+  "id": "PJ_CH_2ee237983e9f6f38",
+  "p": "X m seller_suspect;A.Y m injured_buyer;C m prospective_customer",
+  "note": "Restore agreed materials price CHF 5250 vs prospective resale 7500. 5000 paid, 250 sought. Knife attack after exiting car. C denial.",
+  "spans": [
+   [
+    1078,
+    2469
+   ]
+  ]
+ },
+ "724": {
+  "id": "PJ_CH_8117a0d3ae08df04",
+  "p": "X m suspect;A u permit_alias_reference;D u intended_recipient;seller m unidentified_seller",
+  "note": "Add two ticket purchases with unrecovered permit and July exchange. E invented sender. CHF 70000 and EUR 21700 in mail. C references further EUR 600 without link to parcel.",
+  "spans": [
+   [
+    658,
+    2213
+   ]
+  ]
+ },
+ "734": {
+  "id": "PJ_CH_842d97f9d10c35f8",
+  "p": "X m suspect_driver;Y f former_partner_victim;A u pass_identity;B m owner_licence_holder",
+  "note": "Restore July 7 assault before July 15 attack and two later road checks with different documents. No intoxication assigned to either. Separate unrelated cases before drafting. C denial.",
+  "spans": [
+   [
+    1049,
+    1952
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "domestic_assault_and_separate_traffic_identity_misuse",
+  "hold": true,
+  "accident": false
+ },
+ "910": {
+  "id": "PJ_CH_e7414822780202f9",
+  "p": "X m20 suspect;accomplice m theft_participant;victim m taxi_driver_over_70;employee m station_employee;officers u responding_officers;workers f two_station_employees",
+  "note": "Age at 2005 benefits. Restore June false stabbing call and response, October resistance, January 2008 abuse. Taxi job and permit C do not establish traffic event. C sentence.",
+  "spans": [
+   [
+    1214,
+    2518
+   ]
+  ],
+  "profile": {
+   "910.X": {
+    "birth_year": 1984
+   }
+  }
+ }
+}

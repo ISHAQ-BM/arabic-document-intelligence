@@ -1,0 +1,225 @@
+{
+ "207": {
+  "id": "SR_CH_52333d1ba47636bd",
+  "p": "A f20 injured_driver;other u other_driver",
+  "note": "Sept 7 2000 front-side impact only. 2003 and 2006 separate accidents. Cook at incident, retrained later. C insurers' cost sharing.",
+  "spans": [
+   [
+    176,
+    449
+   ]
+  ],
+  "profile": {
+   "207.A": {
+    "birth_year": 1979,
+    "profession": "طباخة بدار المسنين"
+   }
+  }
+ },
+ "208": {
+  "id": "SR_CH_52b48623c93561a5",
+  "p": "K m56 injured_driver;A u treating_doctor",
+  "note": "January 4 2004 frontal crash. Jan 7 renewed cervical sprain without fresh bone injuries. 2002 workplace fall separate. C benefits.",
+  "spans": [
+   [
+    1464,
+    1787
+   ]
+  ],
+  "profile": {
+   "208.K": {
+    "birth_year": 1947,
+    "profession": "طباخ متوقف عن العمل"
+   }
+  }
+ },
+ "209": {
+  "id": "SR_CH_52b5edf6d8b95dc2",
+  "p": "N m37 injured_driver;rear u following_driver;third u passing_driver;F m treating_doctor",
+  "note": "Heavy snow. Rear vehicle about 80 km/h, then barrier and sideswipe. Nov 6 examination, January report. C benefits.",
+  "spans": [
+   [
+    168,
+    780
+   ]
+  ],
+  "profile": {
+   "209.N": {
+    "birth_year": 1957,
+    "profession": "مسير شركة"
+   }
+  }
+ },
+ "211": {
+  "id": "SR_CH_535f4af90021db80",
+  "p": "A m28 injured_rental_car_driver;other u bus_driver;D m treating_doctor",
+  "note": "Bus hit driver side abroad, multiple fractures. Hospital to Sep 9, regular repatriation flight Sep 18. Keep foreign context. C benefits.",
+  "spans": [
+   [
+    261,
+    668
+   ]
+  ],
+  "profile": {
+   "211.A": {
+    "birth_year": 1982,
+    "profession": "مهندس برمجيات"
+   }
+  }
+ },
+ "213": {
+  "id": "SR_CH_5668b7343dd53ee3",
+  "p": "A m injured_motorcyclist;B m dog_keeper",
+  "note": "1989 dog ran onto road. Skull, brain and right wrist injuries. Separate August 1991 crash with car, do not mix injuries. C damages.",
+  "spans": [
+   [
+    45,
+    356
+   ]
+  ],
+  "cat": null,
+  "kind": "motorcycle_animal_collision"
+ },
+ "214": {
+  "id": "SR_CH_5761c3aff9684eb4",
+  "p": "H f turning_driver;first m overtaking_motorcyclist;second m following_motorcyclist;coach u coach_driver",
+  "note": "Car and overtaking bike collided, second hit fallen bike. Injury charge without reliable count or names. C licence. Hold.",
+  "spans": [
+   [
+    29,
+    906
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true
+ },
+ "216": {
+  "id": "SR_CH_57cbc352d2c1e329",
+  "p": "A m passing_driver;red u overtaken_red_car_driver;grey u overtaken_grey_car_driver",
+  "note": "Right lane change without signal, red then grey passed. No impact. C procedural.",
+  "spans": [
+   [
+    16,
+    642
+   ]
+  ],
+  "cat": null,
+  "kind": "motorway_overtaking",
+  "accident": false
+ },
+ "218": {
+  "id": "SR_CH_57fc28d5419c25a5",
+  "p": "X f51 departing_driver;Y f avoiding_driver;other u lead_driver",
+  "note": "Y at 100. Tailgating, right pass and braking, then alleged obstruction before Y overturned. X left. Duplicate removed. C 120 km/h from separate prior incident.",
+  "spans": [
+   [
+    17,
+    1274
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "alleged_obstruction_and_departure",
+  "accident": true,
+  "profile": {
+   "218.X": {
+    "birth_year": 1951
+   }
+  }
+ },
+ "219": {
+  "id": "SR_CH_5837e5ee8c80e47c",
+  "p": "A m44 taxi_driver",
+  "note": "Reading newspaper on passenger seat, rain, front left hit plane tree uprooting it. Taxi inverted. Prior offences excluded. C requests assessment only.",
+  "spans": [
+   [
+    844,
+    1315
+   ]
+  ],
+  "profile": {
+   "219.A": {
+    "birth_year": 1965,
+    "profession": "سائق سيارة أجرة"
+   }
+  }
+ },
+ "220": {
+  "id": "SR_CH_595e0c08ff1bc25c",
+  "p": "A m33 injured_departing_driver",
+  "note": "Fog, 70–80, off road over 80 m, tree impact, thrown 4 m, final distance over 37 m. Left shoulder. Locked car and left. C contests obstruction. No impairment established.",
+  "spans": [
+   [
+    1049,
+    1644
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "crash_departure_and_test_dispute",
+  "accident": true,
+  "profile": {
+   "220.A": {
+    "birth_year": 1984
+   }
+  }
+ },
+ "221": {
+  "id": "SR_CH_5be755550b9d980a",
+  "p": "X m18 injured_driver;A v deceased_passenger_partner;B u deceased_oncoming_driver;saab u unidentified_driver",
+  "note": "Driver 18½. Warnings, pursuit 128–138 km/h and two possible drift explanations. Two deaths and X moderately injured. C separates March race and 2008 fatigue. Intent disputed.",
+  "spans": [
+   [
+    16,
+    1595
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "high_speed_pursuit_fatal_crash",
+  "accident": true,
+  "profile": {
+   "221.X": {
+    "age_months_additional": 6,
+    "profession": "متربص في ميكانيك السيارات"
+   }
+  }
+ },
+ "222": {
+  "id": "SR_CH_5c0d05527b10a7c2",
+  "p": "X m bus_driver;Y m seriously_injured_motorcyclist",
+  "note": "July only. Half metre incursion due to road geometry. Horn at tunnels, no direct contact, 10 m braking then rock. C alleges rider position, disputed.",
+  "spans": [
+   [
+    17,
+    1156
+   ],
+   [
+    2282,
+    2389
+   ]
+  ],
+  "cat": null,
+  "kind": "avoidance_crash",
+  "profile": {
+   "222.X": {
+    "profession": "سائق حافلة"
+   }
+  }
+ },
+ "223": {
+  "id": "SR_CH_5c845aa4b6b52230",
+  "p": "G f60 injured_motorist;other u articulated_truck_driver",
+  "note": "Truck on left, centre barrier then side barrier. Hospital: lower back, above left eye and left ankle. C insurance.",
+  "spans": [
+   [
+    167,
+    702
+   ]
+  ],
+  "profile": {
+   "223.G": {
+    "birth_year": 1935,
+    "profession": "بائعة"
+   }
+  }
+ }
+}

@@ -1,0 +1,479 @@
+{
+  "18": {
+    "id": "BOTH_CH_56d8278dc9e6f98a",
+    "action": "release",
+    "note": "Use 19 March 2014 around 21:30 for the crash as dated in A. Loss of control, right-side sign impact, departure without notice, identification from the plate and police contact at home that evening. Preserve all four breath values, the 00:35 blood range and the distinct retrospective minimum of 2.01 per mille. Police seized the licence. A says immediately but C dates seizure 19 December 2014. Omit its timing. Do not infer a second crash or intoxication from later hair tests.",
+    "accident": true,
+    "limits": [
+      "licence_seizure_time_unknown"
+    ]
+  },
+  "76": {
+    "id": "SR_CH_04e5723ec433a919",
+    "action": "release",
+    "note": "28 July at about 08:30 is the event. The police report is dated 25 August. X thought the light was green in the glare. Z stopped in the central lane at red, sounded the horn and confirmed the glare. Y came from the right. Only the two cars collided. Injuries are reported without a toll or named casualties.",
+    "limits": [
+      "injury_count_and_identity_unknown"
+    ]
+  },
+  "116": {
+    "id": "SR_CH_1872d51f19c018df",
+    "action": "merge",
+    "note": "Same driver, three passengers, route, time, passing sequence and fatality on 21 June 2009 as candidate 13. Map A to Y. Use the second account for the driver's birth year and the manoeuvres before impact. Cannabis is reported in the primary account. No seizure is described."
+  },
+  "139": {
+    "id": "SR_CH_28322fb918ce542e",
+    "action": "exclude",
+    "note": "Organized motorcycle practice on a closed sports circuit on 30 March 2009. The third following rider hit the fallen rider. No public traffic incident or independent criminal allegation is described."
+  },
+  "165": {
+    "id": "SR_CH_37d4117db22e131d",
+    "action": "release",
+    "note": "Omit the event date. 20 August 2008 dates the civil filing. B owned the car and was the passenger. B grasped the steering wheel just before the car hit another vehicle then the left barrier. Accounts of loss of control differ. Neither a protective purpose nor deliberate harm is established. A was left paraplegic.",
+    "p": "A m injured_driver;B m passenger_vehicle_owner",
+    "limits": [
+      "event_date_unknown"
+    ]
+  },
+  "183": {
+    "id": "SR_CH_42601d6cb075ea00",
+    "action": "release",
+    "note": "A moved into the uphill passing lane to pass I. A double line separated it from the downhill lane. C drove downhill with partner B in front. The vehicles collided on the uphill side of the tunnel. A spun halfway round and stopped facing downhill. C crossed both uphill lanes after impact and struck the tunnel wall. Do not assign pre-impact line crossing. Injury is referenced without reliable count or identity. Awards to B and C cannot establish either.",
+    "spans": [
+      [
+        237,
+        264
+      ],
+      [
+        1402,
+        2378
+      ]
+    ],
+    "limits": [
+      "injury_count_and_identity_unknown"
+    ],
+    "profile": {
+      "183.B": {
+        "relation": "partner of C._"
+      },
+      "183.C": {
+        "relation": "partner of B._"
+      }
+    }
+  },
+  "214": {
+    "id": "SR_CH_5761c3aff9684eb4",
+    "action": "release",
+    "note": "The column travelled at about 70 km/h. H signalled about 200 m before turning left, slowed, checked the mirror and saw the coach. The first rider overtook the column, collided with the turning car and fell. The second hit the fallen motorcycle and fell. The repeated injury reference gives neither count nor identities. No contact with the coach is stated.",
+    "spans": [
+      [
+        29,
+        906
+      ],
+      [
+        999,
+        1015
+      ]
+    ],
+    "limits": [
+      "injury_count_and_identity_unknown"
+    ],
+    "p": "H f turning_driver;first m overtaking_motorcyclist;second m following_motorcyclist"
+  },
+  "274": {
+    "id": "SR_CH_7e1561b8cd87d3e6",
+    "action": "release",
+    "note": "7 April 2005 at 09:30. Attribute about 50 km/h, left signal and seeing no oncoming vehicle to A. B reports about 40 km/h, an obstructed lane, wheel lock and sliding. Front of motorcycle against right rear of Jeep, rider underneath. Give each account once. The report mentions injury without a confirmed count or identity.",
+    "limits": [
+      "injury_count_and_identity_unknown"
+    ]
+  },
+  "309": {
+    "id": "SR_CH_8eabacf06688d9fe",
+    "action": "split",
+    "note": "The same driver had two road collisions a year apart. The text shares the diagnosis and medical history across both. Use one date and only its own consequences per brief.",
+    "limits": [
+      "brief_only",
+      "mechanism_unknown"
+    ],
+    "parts": [
+      {
+        "spans": [
+          [
+            1065,
+            1101
+          ],
+          [
+            1146,
+            1458
+          ]
+        ],
+        "note": "4 September 1996 only. A was driving a car and sustained a cervical sprain. G subsequently certified complete incapacity for work through 1996, then 50 percent from 1 January 1997 until the next crash. No mechanism, counterparty or fault is given."
+      },
+      {
+        "spans": [
+          [
+            1108,
+            1295
+          ],
+          [
+            1296,
+            1529
+          ]
+        ],
+        "p": "A f38 injured_driver;G u certifying_doctor",
+        "profile": {
+          "309.A": {
+            "birth_year": 1958,
+            "profession": "تعمل لحسابها الخاص",
+            "marital_status_ar": "متزوجة",
+            "children_count": 2
+          }
+        },
+        "note": "5 September 1997 only. A was driving a car and again sustained a cervical sprain. Work incapacity went from 50 percent back to 100 percent following this collision. The first half of the certificate describes prior history. No mechanism, counterparty or fault is given."
+      }
+    ]
+  },
+  "313": {
+    "id": "SR_CH_8fd6838ba8c0a2a3",
+    "action": "release",
+    "note": "X stopped in a queue and intended to proceed straight. A approached from the right and crossed the pedestrian crossing after two women had stepped onto it. Only the cars are reported to collide. Serious bodily injury is referenced in B. Do not identify the injured party, count casualties or imply the pedestrians were struck.",
+    "spans": [
+      [
+        16,
+        522
+      ],
+      [
+        742,
+        767
+      ]
+    ],
+    "limits": [
+      "injury_count_and_identity_unknown"
+    ]
+  },
+  "315": {
+    "id": "SR_CH_90ed14fb74beebb4",
+    "action": "release",
+    "note": "Brief incident only. On 20 August 1999 A.A was driving his daughter's car when he caused a road accident. Partial incapacity for work followed. No passenger status for C.A, other vehicle, physical diagnosis, impact mechanism or specific fault is given. The later disability percentages are administrative.",
+    "p": "A.A m driver_with_partial_work_incapacity;C.A f daughter_vehicle_owner",
+    "kind": "road_accident_unspecified",
+    "profile": {
+      "315.A.A": {
+        "relation": "father of C.A._"
+      },
+      "315.C.A": {
+        "relation": "daughter of A.A._"
+      }
+    },
+    "limits": [
+      "brief_only",
+      "mechanism_unknown",
+      "casualty_count_unknown"
+    ]
+  },
+  "325": {
+    "id": "SR_CH_987fafcca8772208",
+    "action": "merge",
+    "note": "Same 11 August 2012 tractor crash, curve, proceedings and driver as candidate 443. Attach the injuries and complaint once. A here is the tractor driver, distinct from the road label in the primary text. Keep this test and validation pair out of training."
+  },
+  "380": {
+    "id": "SR_CH_be07af4a7b8a03aa",
+    "action": "update_primary",
+    "note": "Born Jan 1990, 18 in Nov 2008. Extreme urban speeding, no numerical speed or intent inferred. One death, two injured. C residency. Same crash as BOTH_CH_00ac03b4516edaae. Use only this record for validation.",
+    "split_policy": {
+      "event_group_id": "CH_Schoenenwerd_20081108_0140",
+      "source_splits": [
+        "val"
+      ],
+      "effective_split": "val",
+      "exclude_from_training": true,
+      "exclude_from_evaluation": false
+    }
+  },
+  "381": {
+    "id": "SR_CH_be0fbb66fd2f2db1",
+    "action": "split",
+    "note": "D was an inline skater in 2000 and a car driver in 2004. Use age and occupation at each event. Later left knee complaints are disputed and cannot be attributed to either.",
+    "parts": [
+      {
+        "spans": [
+          [
+            16,
+            345
+          ]
+        ],
+        "p": "D m25 injured_inline_skater;first u car_driver",
+        "kind": "car_and_inline_skater",
+        "note": "18 June 2000 only. A car hit D while he was inline skating. The 10 July report describes a comminuted right tibial shaft fracture and injuries to the left thumb, forearm and skull. Exclude both knee histories."
+      },
+      {
+        "spans": [
+          [
+            346,
+            695
+          ]
+        ],
+        "p": "D m29 injured_driver;second u oncoming_driver",
+        "profile": {
+          "381.D": {
+            "birth_year": 1974,
+            "profession": "مساعد عامل طلاء"
+          }
+        },
+        "note": "13 January 2004 only. An oncoming motor vehicle collided with D's car. The next day's report describes left shoulder and right knee contusions and a forehead abrasion. Exclude the prior fracture and later disputed left knee complaint."
+      }
+    ]
+  },
+  "414": {
+    "id": "SR_CH_cffc5b0b98e799ae",
+    "action": "exclude",
+    "note": "The child struck the steering wheel of a fairground bumper car. His father appears as legal representative only. Dental care and a coverage dispute provide no road or criminal event."
+  },
+  "439": {
+    "id": "SR_CH_e0340471f8e8957e",
+    "action": "update_primary",
+    "note": "Restore alleged racing sequence, stage speeds and following distances. Only X impact 101–116. One death, two injuries. C contests Z causation. Exclude separate Oct event. Same crash as BOTH_CH_be07af4a7b8a03aa. Reference only. Exclude from training and evaluation.",
+    "split_policy": {
+      "event_group_id": "CH_Schoenenwerd_20081108_0140",
+      "source_splits": [
+        "train"
+      ],
+      "effective_split": "reference_only",
+      "exclude_from_training": true,
+      "exclude_from_evaluation": true
+    }
+  },
+  "493": {
+    "id": "SR_CH_ffbda86947426bc1",
+    "action": "merge",
+    "note": "Same 12 March 1996 rear impact, year of birth, physician, diagnoses and later insurance history as candidate 128. Z is W. The stop was before an intersection. The visit was that day and the certificate is dated 3 April."
+  },
+  "499": {
+    "id": "PJ_CH_01c14ea0fbfc4b35",
+    "action": "release",
+    "note": "18 June 2005 group fight. Several youths inflicted knife wounds on Y. Attribute to X only the blow severing the femoral artery and vein. A doctor present intervened immediately. Arrest on 22 June. Registration and earlier assessment conflict with claimed age and passport evidence discussed in C. Keep X anonymous without stating age, date of birth or minority as fact.",
+    "spans": [
+      [
+        1979,
+        2425
+      ],
+      [
+        2426,
+        2466
+      ]
+    ],
+    "p": "X b participant_age_disputed;others u other_youths_in_group;Y u injured_person;doctor m intervening_doctor",
+    "limits": [
+      "disputed_age_protected"
+    ]
+  },
+  "616": {
+    "id": "PJ_CH_43c57c2b03c41271",
+    "action": "release",
+    "note": "At about 23:00 on 1 April 2010 the waiter accepted a last pizza order. The cook threw a towel that missed, hurled a plate into the sink and approached to about 60 cm. X felt threatened and struck once upwards with a pizza knife with a 15 cm blade, then continued serving. Preserve the left fourth intercostal wound, shock, effusion, right ventricle and left internal mammary artery injuries and need for emergency surgery. The fatal wording at the end of B conflicts with A. The full judgment 6B_257/2012, section 4.3, explicitly confirms a 3 cm deep wound and survival due to rapid rescue and emergency surgery. Do not infer recovery or discharge.",
+    "spans": [
+      [
+        558,
+        1600
+      ]
+    ],
+    "supplemental_evidence": {
+      "decision": "6B_257/2012",
+      "date": "2013-04-22",
+      "section": "4.3",
+      "url": "https://www.servat.unibe.ch/tools/DfrInfo?Command=BGerGet&FileName=130422_6B_257-2012.html&Format=Cache",
+      "finding": "The cook survived the stabbing thanks to rapid rescue and emergency surgery. The wound was 3 cm deep, the blade 15 cm long."
+    }
+  },
+  "683": {
+    "id": "PJ_CH_69095fef2641674f",
+    "action": "release",
+    "note": "From early morning until evening on 24 December 1998 X threatened and mistreated his then girlfriend, continuing despite her injuries and endangering her life. No apparent motive. Keep a brief account. No specific injury, means, weapon, location, theft link, diagnosis or police action is described for this episode.",
+    "kind": "partner_violence_and_threats",
+    "p": "X m suspect;partner f injured_girlfriend",
+    "limits": [
+      "brief_only"
+    ]
+  },
+  "728": {
+    "id": "PJ_CH_8282dde1ee01c59b",
+    "action": "update_primary",
+    "note": "B.X coordinated from prison by phone. The proposed debt trip failed. Count the March 2005 shipment of 4.850 kg only once. Keep the estimates of 3–4 kg extra and 7–8 kg available distinct from the 10–12 kg plan. A.X's ten 500 g packages on 1 July are the same 5 kg stored at a third party's address and recovered. The summer import was attempted. Include the three failed deals in 2003, the separate CHF 10,000 remittance, later sales and attic find. The April driving episode has its own input. C disputes the factual account."
+  },
+  "734": {
+    "id": "PJ_CH_842d97f9d10c35f8",
+    "action": "split",
+    "note": "Separate the two linked July allegations involving Y from the two subsequent traffic identity incidents. The list of charges does not assign alcohol to either check.",
+    "parts": [
+      {
+        "cat": "PJ",
+        "kind": "partner_assault",
+        "accident": false,
+        "p": "X m alleged_assailant;Y f former_partner_victim",
+        "spans": [
+          [
+            977,
+            1518
+          ]
+        ],
+        "note": "Allegations contested in C. Keep both the 7 July 2007 blow during a dispute at the end of cohabitation and the 15 July allegation of repeated sexual assault after a party. Include insults, blows, strangulation and obstruction of breathing with near loss of consciousness in restrained terms. No road incident belongs here."
+      },
+      {
+        "cat": "BOTH",
+        "kind": "traffic_checks_identity_misuse",
+        "accident": false,
+        "p": "X m stopped_driver;A u name_on_rail_pass;B m car_owner_and_licence_holder",
+        "spans": [
+          [
+            1519,
+            1952
+          ]
+        ],
+        "note": "Two checks involving alleged misuse of different identities. On 28 February 2008 about 02:15, headlights off, X said he had left both documents at home and claimed A's identity using a half-fare rail pass. On 5 March 2008 about 00:05 he drove B's car and showed B's driving licence. No forgery method, intoxication, crash or participation by A or B established. No domestic allegations."
+      }
+    ]
+  },
+  "767": {
+    "id": "PJ_CH_977fcee95a3edf99",
+    "action": "release",
+    "note": "Preserve both consignments. On 25 February Z carried two bags from Cotonou weighing 952.3 and 974 grams gross. On 26 February Y brought two bags in two suitcases and X met him at the airport. The printed 1'067 and 1'068 kg conflict with just over 4 kg overall. Use the stated approximate overall quantity and omit both disputed bag weights. Keep the separate 1.8 kg warehouse concealment distinct. CHF 89,860 was hidden on a beam. A request was relayed to the wife and cash seized in a stroller. Do not assume who moved it. The laundering allegation was contested in C. Attribute the alleged connection to trafficking.",
+    "p": "X m alleged_organizer;Y m courier_feb26;Z u courier_feb25;wife f recipient_of_request;other u intermediary",
+    "limits": [
+      "feb26_weights_disputed"
+    ],
+    "profile": {
+      "767.X": {
+        "marital_status_ar": "متزوج",
+        "children_count": 2,
+        "profession": "عامل مساعد بالبريد بدوام جزئي"
+      },
+      "767.wife": {
+        "relation": "wife of X._"
+      }
+    }
+  },
+  "770": {
+    "id": "PJ_CH_982e5424912c1812",
+    "action": "release",
+    "note": "Allegation disputed in C. Three videos on a phone, two involving prohibited sexual material, one of those involving a minor, and one depicting lethal violence. Only the first file is alleged to have been uploaded to the account on 1 April 2018. 17 July dates the accusation. Keep all descriptions categorical. No evidence that A created the files or carried out the depicted acts. No seizure details.",
+    "p": "A m alleged_possessor_and_uploader;child n depicted_minor",
+    "spans": [
+      [
+        16,
+        227
+      ],
+      [
+        314,
+        414
+      ]
+    ],
+    "limits": [
+      "non_graphic_summary_only"
+    ]
+  },
+  "771": {
+    "id": "PJ_CH_986643bb6b3ecb70",
+    "action": "merge_and_release",
+    "note": "April 2005 driving only. A.X drove a vehicle without valid registration or insurance. Plate misuse is separately referenced in the same case with no details of the method. No evidence of a forged plate, missing personal driving licence, roadside check, collision or drug shipment on that drive. The trafficking facts supplement the linked PJ case only.",
+    "cat": "BOTH",
+    "kind": "document_or_plate_misuse",
+    "accident": false,
+    "p": "A.X m driver",
+    "ages": {
+      "771.A.X": 38
+    },
+    "spans": [
+      [
+        190,
+        337
+      ],
+      [
+        2568,
+        2682
+      ]
+    ],
+    "companion_spans": [
+      [
+        580,
+        2567
+      ]
+    ],
+    "shared_code": "A.X._",
+    "duplicate_of": "PJ_CH_8282dde1ee01c59b"
+  },
+  "825": {
+    "id": "PJ_CH_b25d7d38587e12af",
+    "action": "split",
+    "note": "Different dates and conduct. The employee and driver are the same man. No evidence connects the depot theft with the later crash.",
+    "parts": [
+      {
+        "cat": "PJ",
+        "kind": "depot_theft",
+        "accident": false,
+        "p": "X m suspected_employee;employer u transit_operator",
+        "profile": {
+          "825.X": {
+            "profession": "موظف بمؤسسة النقل العمومي"
+          }
+        },
+        "spans": [
+          [
+            474,
+            860
+          ]
+        ],
+        "note": "Night of 5 to 6 May 2006. The depot office was left open. The key to the safe was in a desk drawer. CHF 54,675 in coins taken, CHF 31,242.90 recovered and returned to the operator. No forced entry or link to a vehicle incident."
+      },
+      {
+        "cat": "BOTH",
+        "kind": "collision_and_test_evasion",
+        "accident": true,
+        "p": "X m driver",
+        "spans": [
+          [
+            861,
+            1143
+          ]
+        ],
+        "note": "16 May 2006 about 23:45. Loss of control and material damage. Police were notified immediately, caller unspecified. Separately report alleged evasion of a foreseeable fitness check. No test type, result, intoxication, injury, departure or link to the earlier theft is established."
+      }
+    ]
+  },
+  "861": {
+    "id": "PJ_CH_c16c1097e7a1389d",
+    "action": "release",
+    "note": "Eleven rail or road trips in March and April 2008. Keep 14 kg as reported. The stated rate of EUR 1,500 per kg and separately reported EUR 22,500 received do not reconcile. Qualify each as reported and give no calculated replacement. Separate the estimated CHF 10,000–20,000 returned to principals. One trip involved swallowing part and concealing the rest in clothes. On some car trips family accompanied her, enabling double loads and EUR 3,000 at once. No knowledge or culpability inferred for relatives. Purity 33.9 percent applies only to 20 April. Arrest 5 July. Grocery shop was a plan.",
+    "spans": [
+      [
+        503,
+        1587
+      ]
+    ],
+    "limits": [
+      "payment_figures_disputed"
+    ],
+    "ages": {
+      "861.husband": 33
+    },
+    "profile": {
+      "861.X": {
+        "birth_year": 1978,
+        "marital_status_ar": "متزوجة",
+        "children_count": 3
+      },
+      "861.first": {
+        "birth_year": 1996
+      },
+      "861.second": {
+        "birth_year": 1998
+      },
+      "861.third": {
+        "birth_year": 2004
+      },
+      "861.husband": {
+        "relation": "husband of X._"
+      }
+    }
+  }
+}

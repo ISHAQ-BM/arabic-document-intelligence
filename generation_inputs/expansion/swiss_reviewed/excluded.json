@@ -1,0 +1,48 @@
+[
+  {
+    "index": 139,
+    "candidate_id": "SR_CH_28322fb918ce542e",
+    "file": "sources/swiss_judgment_prediction/train.jsonl",
+    "row": 52225,
+    "full_text_sha256": "cfae4f7e352e8cdbe9b8621f8fbb2cd7aff8795ce8924e8753585373ea9ef05a",
+    "section_C": [
+      2007,
+      2262
+    ],
+    "held": false,
+    "old_category": "SR",
+    "note": "Organized motorcycle practice on a closed sports circuit on 30 March 2009. The third following rider hit the fallen rider. No public traffic incident or independent criminal allegation is described.",
+    "action": "exclude",
+    "previous_note": "Private practice circuit, after five laps. Two avoided her, third struck her as she rose. C insurance appeal. Hold outside public road scope.",
+    "outputs": [],
+    "evidence_spans": [
+      [
+        273,
+        1393
+      ]
+    ]
+  },
+  {
+    "index": 414,
+    "candidate_id": "SR_CH_cffc5b0b98e799ae",
+    "file": "sources/swiss_judgment_prediction/train.jsonl",
+    "row": 18526,
+    "full_text_sha256": "68f289483e0ca0186f98baf6169e38919d0d7874d5dd9a1600c4a8c6d568702a",
+    "section_C": [
+      1075,
+      1485
+    ],
+    "held": false,
+    "old_category": "SR",
+    "note": "The child struck the steering wheel of a fairground bumper car. His father appears as legal representative only. Dental care and a coverage dispute provide no road or criminal event.",
+    "action": "exclude",
+    "previous_note": "Fairground bumper car, dental luxations. Father represents child in C. Outside road and crime scope.",
+    "outputs": [],
+    "evidence_spans": [
+      [
+        127,
+        676
+      ]
+    ]
+  }
+]

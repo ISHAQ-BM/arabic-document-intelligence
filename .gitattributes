@@ -1,0 +1,15 @@
+/archive/prior_workspace/classified/generation_input_pj_clean.json filter=lfs diff=lfs merge=lfs -text
+/archive/prior_workspace/generation_input_pj_clean.json filter=lfs diff=lfs merge=lfs -text
+/archive/snapshots/generation_input_pj_before_37.json filter=lfs diff=lfs merge=lfs -text
+/archive/swiss_judgment_prediction/test.jsonl filter=lfs diff=lfs merge=lfs -text
+/archive/swiss_judgment_prediction/train.jsonl filter=lfs diff=lfs merge=lfs -text
+/generation_inputs/input_pj.json filter=lfs diff=lfs merge=lfs -text
+/sources/cail2018/exercise_contest_train-00000-of-00001.parquet filter=lfs diff=lfs merge=lfs -text
+/sources/cail2018/first_stage_test-00000-of-00001.parquet filter=lfs diff=lfs merge=lfs -text
+/sources/cail2018/first_stage_train-00000-of-00004.parquet filter=lfs diff=lfs merge=lfs -text
+/sources/cail2018/first_stage_train-00001-of-00004.parquet filter=lfs diff=lfs merge=lfs -text
+/sources/cail2018/first_stage_train-00002-of-00004.parquet filter=lfs diff=lfs merge=lfs -text
+/sources/cail2018/first_stage_train-00003-of-00004.parquet filter=lfs diff=lfs merge=lfs -text
+/sources/generation_input.jsonl filter=lfs diff=lfs merge=lfs -text
+/sources/swiss_judgment_prediction/test.jsonl filter=lfs diff=lfs merge=lfs -text
+/sources/swiss_judgment_prediction/train.jsonl filter=lfs diff=lfs merge=lfs -text

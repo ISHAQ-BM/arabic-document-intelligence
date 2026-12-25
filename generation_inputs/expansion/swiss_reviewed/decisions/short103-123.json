@@ -1,0 +1,330 @@
+{
+ "326": {
+  "id": "SR_CH_9956cdf36da8250a",
+  "p": "X m driver",
+  "note": "Planter impact, blocked by two posts, slept three hours then departed. A explicitly identifies non-reporting and fatigue issue. C licence.",
+  "spans": [
+   [
+    29,
+    534
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "departure_after_property_damage",
+  "accident": true
+ },
+ "346": {
+  "id": "SR_CH_a5eeed10ee3c7574",
+  "p": "L f42 injured_driver;rear u following_driver;front u stopped_driver;E m examining_doctor",
+  "note": "Restore truncated identity. 2004 middle car pushed forward at signal. Exclude 1988 and 1992 impacts. C benefits.",
+  "spans": [
+   [
+    16,
+    367
+   ]
+  ],
+  "profile": {
+   "346.L": {
+    "birth_year": 1961
+   }
+  }
+ },
+ "367": {
+  "id": "SR_CH_b558bc8295fbd8d2",
+  "p": "P f29 injured_driver;other u other_driver",
+  "note": "Use Nov 18 2001 in incident account. C says Nov 1 2002 but claim and case closure predate that. Cardiac contusion, no bone injuries.",
+  "spans": [
+   [
+    16,
+    470
+   ]
+  ],
+  "profile": {
+   "367.P": {
+    "birth_year": 1971,
+    "profession": "عاملة إنتاج بدوام جزئي"
+   }
+  }
+ },
+ "376": {
+  "id": "SR_CH_bacef713bfe30d5c",
+  "p": "A m reversing_work_vehicle_driver;X m car_driver_complainant;B m photographing_officer;Y f reporting_officer",
+  "note": "Damage minor to work vehicle and major to car. Restore May complaint concerning alleged biased report, contested evidence. B took photos. No established misconduct. C submissions.",
+  "spans": [
+   [
+    16,
+    784
+   ],
+   [
+    1268,
+    1647
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "collision_and_alleged_report_misconduct",
+  "accident": true
+ },
+ "424": {
+  "id": "SR_CH_d82787e61b92f907",
+  "p": "X m overtaking_driver;D u overtaken_driver;E u overtaken_driver_grazed;C.A m deceased_motorcyclist",
+  "note": "Overtook two in dense fog 50 m visibility at 70 under 80 limit. Rider struck E, car on rail line. Dec 17 impact and Dec 19 death. C disputes intent.",
+  "spans": [
+   [
+    16,
+    1378
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "dangerous_overtaking_in_dense_fog",
+  "accident": true
+ },
+ "442": {
+  "id": "SR_CH_e3ce0aff27d7e92d",
+  "p": "R f37 injured_driver;other u other_driver;P f treating_doctor",
+  "note": "Other vehicle required to yield. Same night mild cervical injury. C cites damage report without particulars.",
+  "spans": [
+   [
+    195,
+    470
+   ]
+  ],
+  "profile": {
+   "442.R": {
+    "birth_year": 1952,
+    "profession": "موظفة بريد بدوام جزئي"
+   }
+  }
+ },
+ "549": {
+  "id": "PJ_CH_1c7e5588b30670d4",
+  "p": "A m77 deceased_victim;X m searching_participant;Y u armed_participant;Z u source_of_tip_and_weapon",
+  "note": "X briefly took pistol and removed magazine. First shot heard by X, second fatal shot by Y. No confirmed proceeds. C appeal.",
+  "spans": [
+   [
+    57,
+    1609
+   ]
+  ],
+  "kind": "fatal_armed_home_attack"
+ },
+ "564": {
+  "id": "PJ_CH_2327eab5ba77bf13",
+  "p": "A f waited_in_car;F f waited_in_car;C u entrant;D m attacker_entrant;E u entrant;neighbor f witness;husband m injured_intervener",
+  "note": "Three entered, two remained in car. D struck at husband, left hand and other injuries. Search produced box, gloves and seven screwdrivers. Add lack of complaint. C sentence.",
+  "spans": [
+   [
+    636,
+    1936
+   ]
+  ],
+  "kind": "violent_home_robbery"
+ },
+ "587": {
+  "id": "PJ_CH_34407566f82996d4",
+  "p": "A b15 injured_complainant;X b16 disputed_participant;mother f representative;friend b companion;other u alleged_striker;group n group_of_youths",
+  "note": "April 16 incident, July 15 complaint. Restore denial and contrary police findings. X not established striker. Taser holder ambiguous, omit. C challenge.",
+  "spans": [
+   [
+    585,
+    1605
+   ],
+   [
+    1748,
+    1905
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "587.A": {
+    "birth_year": 2000
+   },
+   "587.X": {
+    "birth_year": 1999
+   }
+  }
+ },
+ "643": {
+  "id": "PJ_CH_51f16607c696fbde",
+  "p": "X m driver_suspect;Y m injured_driver",
+  "note": "Overtaking, flashing and pursuit, horn uncertain. Vehicles stopped apart, scuffle then dagger, punch and cut. No crash. C revision.",
+  "spans": [
+   [
+    16,
+    1185
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "road_rage_stabbing",
+  "accident": false
+ },
+ "652": {
+  "id": "PJ_CH_569eb1da03d1b71f",
+  "p": "A m co_grower;B u co_grower;X u intended_customer;dealer u unidentified_seller",
+  "note": "First crop damaged, 180 g own use. Later 300 seized and destroyed. Backdated contract signed after raid. May purchase by A only. C challenge.",
+  "spans": [
+   [
+    74,
+    1569
+   ]
+  ]
+ },
+ "655": {
+  "id": "PJ_CH_5837f56a7280ea25",
+  "p": "X m father_suspect;A.D v15 daughter_victim;A.B b13 intervening_son;A.C b8 younger_son;mother f threatened_mother",
+  "note": "Ages at May 14 2005. Restore younger son's refusal, revolver promise, stool and threat against older boy. March 2006 housing and immigration threats. C denial.",
+  "spans": [
+   [
+    1026,
+    2089
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "655.X": 42
+  },
+  "profile": {
+   "655.X": {
+    "children_count": 3
+   }
+  }
+ },
+ "715": {
+  "id": "PJ_CH_7b2fdf06c213e93f",
+  "p": "X m30 seller;sister v recipient;supplier u supplier;buyers u buyers",
+  "note": "Age at arrest. Distinguish approximate quantities and 60 or 70 discarded. 52.8 pure explicitly stated. No seizure inferred from disposal. Knife in vehicle, no traffic stop shown. C sentence.",
+  "spans": [
+   [
+    10,
+    937
+   ]
+  ],
+  "profile": {
+   "715.X": {
+    "birth_year": 1978
+   }
+  }
+ },
+ "743": {
+  "id": "PJ_CH_89feffe5612811c9",
+  "p": "X m former_guard_suspect;staff u hotel_staff;security m falsely_accused_manager;lawyer m reporting_lawyer",
+  "note": "April ≥15000, July 10750 CHF, plastic pistol. Restore false attribution via lawyer July 28 once. C appeal.",
+  "spans": [
+   [
+    29,
+    910
+   ]
+  ],
+  "profile": {
+   "743.X": {
+    "profession": "حارس أمن سابق"
+   }
+  }
+ },
+ "757": {
+  "id": "PJ_CH_923c724bbb3091e7",
+  "p": "X m23 seller;C m buyer",
+  "note": "Age at April 5 sale. Occasional cannabis use separate from 1.2 g gross cocaine for CHF 80. The CHF 80 was subject to seizure in A and B, no timing given. C denial.",
+  "spans": [
+   [
+    1642,
+    1961
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "757.X": {
+    "birth_date": "04/04/1995"
+   }
+  }
+ },
+ "782": {
+  "id": "PJ_CH_9d2b19bdfe2cc9ff",
+  "p": "D m guarded_victim;A u initial_attacker;C u initial_attacker;B u attacker_took_cash;F b minor_attacker;I m injured_victim",
+  "note": "D guarded, no blows ascribed. B took CHF 350, went with A, wrong codes. C and F beat I, abandoned unconscious. Rest area location alone. C contested.",
+  "spans": [
+   [
+    1045,
+    2096
+   ]
+  ]
+ },
+ "835": {
+  "id": "PJ_CH_b772d697d0578af3",
+  "p": "X m seller;Y m father_and_co_seller;first n buyer_750g;second n buyer_25g;third n buyer_170g;sister v recipient;others u purchasers",
+  "note": "Keep three adolescent sales paired to prices, later 850 g, sister and personal consumption separate. Nov 29 alcohol control and refusals distinct from dealing. C sentencing.",
+  "spans": [
+   [
+    906,
+    1591
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "835.X": 24,
+   "835.Y": 52
+  }
+ },
+ "842": {
+  "id": "PJ_CH_ba043a06b76180b3",
+  "p": "X m father_suspect;mother f deceased_victim;first n resident_child;second n resident_child",
+  "note": "July threat, October death and disposal. Injury likely postmortem. Children residents, presence at scene unknown. C parole.",
+  "spans": [
+   [
+    187,
+    532
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "842.X": {
+    "children_minimum": 2
+   }
+  }
+ },
+ "861": {
+  "id": "PJ_CH_c16c1097e7a1389d",
+  "p": "X f29 courier;husband m accompanying_husband;first n11 child;second n9 child;third n3 child;organizers u principals",
+  "note": "11 road or rail journeys. Preserve stated 14 kg and EUR 1500/kg, reported EUR 22500 conflicts with product. 33.9% April 20 only. No C. Hold.",
+  "spans": [
+   [
+    503,
+    1495
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true,
+  "profile": {
+   "861.X": {
+    "birth_year": 1978,
+    "marital_status_ar": "متزوجة",
+    "children_count": 3
+   },
+   "861.first": {
+    "birth_year": 1996
+   },
+   "861.second": {
+    "birth_year": 1998
+   },
+   "861.third": {
+    "birth_year": 2004
+   }
+  }
+ },
+ "935": {
+  "id": "PJ_CH_f4acc5933111ee72",
+  "p": "X m suspect;A m joint_participant",
+  "note": "70 industrial thefts interrupted Oct 2005 to May 2006. >300000 loot vs >200000 damage. Card use about 3000 separate. C sentence.",
+  "spans": [
+   [
+    16,
+    542
+   ]
+  ]
+ }
+}

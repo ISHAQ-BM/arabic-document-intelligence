@@ -1,0 +1,22 @@
+V12 INPUT INTEGRITY
+production_records=2400
+categories={'SR': 789, 'PJ': 809, 'BOTH': 802}
+pilot_records=15
+court_stage_candidate_records=1316
+court_stage_exact_quote_candidates=1691
+appeal_quote_candidates=7
+compensation_candidate_records=595
+compensation_quote_candidates=887
+explicit_pretrial_completed_compensation_candidates=5
+court_or_posttrial_compensation_candidates=146
+unresolved_compensation_candidates=734
+judicial_framing_marker_records=1012
+source_minor_actor_locks_preserved=46
+temporal_cutoff=START_OF_FIRST_TRIAL_HEARING
+compensation_gate=EXPLICIT_COMPLETION_AND_EXPLICIT_PRETRIAL_TIMING
+unresolved_compensation=OMIT_AND_FLAG_FOR_REVIEW
+raw_facts_text_unchanged=true
+source_hashes_and_ids_unchanged=true
+synthetic_identity_profiles_unchanged=true
+synthetic_vehicle_profiles_unchanged=true
+schema_embedded_matches_standalone=true

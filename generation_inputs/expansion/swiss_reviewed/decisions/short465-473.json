@@ -1,0 +1,158 @@
+{
+ "335": {
+  "id": "SR_CH_9f9291b1669c2d97",
+  "p": "Z m28 injured_rear_passenger;brother m deceased_driver;T u emergency_doctor;M u emergency_doctor;U f referring_doctor;H m psychologist",
+  "note": "Brother died at scene, Z hospitalized Oct 24–26. Psychological symptoms and physiotherapy later. No other casualties inferred. C pension.",
+  "spans": [
+   [
+    338,
+    1496
+   ]
+  ],
+  "profile": {
+   "335.Z": {
+    "birth_year": 1969,
+    "profession": "عامل بفندق"
+   }
+  }
+ },
+ "566": {
+  "id": "PJ_CH_23804cd212fe25d9",
+  "p": "X m suspect;A.A f former_partner_victim",
+  "note": "Repeated violence March 2009–September 2011, orbital fracture, surgery and reduced vision. Former partner indicated in follow-up. B.A not identified as direct victim in incident account. C treatment.",
+  "spans": [
+   [
+    1102,
+    2049
+   ]
+  ]
+ },
+ "664": {
+  "id": "PJ_CH_5efa0c6ed3b795b0",
+  "p": "A m26 suspect;U m december_accomplice;P u car_owner;daughter v phone_user;others u unidentified_accomplices;passers u witnesses",
+  "note": "Restore events 1 and 10 and recovered Audi in 9, no assumption same vehicle as 5. Ten episodes include one attempt and car theft. Allegations admitted, later acquittal, C costs. Age at first event.",
+  "spans": [
+   [
+    892,
+    4330
+   ]
+  ],
+  "profile": {
+   "664.A": {
+    "birth_year": 1975
+   }
+  }
+ },
+ "768": {
+  "id": "PJ_CH_97875e71099e64c0",
+  "p": "X m28 suspect;hotel u hotel_victim",
+  "note": "August 2002 unpaid balance CHF 2567.80. Exclude independent vehicle trade, unlicensed driving and duplicated cannabis episode. Second daughter born later. C psychiatric.",
+  "spans": [
+   [
+    257,
+    413
+   ]
+  ],
+  "cat": "PJ",
+  "kind": "unpaid_hotel_bill",
+  "profile": {
+   "768.X": {
+    "birth_year": 1973,
+    "profession": "تاجر سيارات مستعملة"
+   }
+  }
+ },
+ "788": {
+  "id": "PJ_CH_a067fee6da322258",
+  "p": "X m63 ex_husband_suspect;B f63 injured_ex_wife;G f75 intervening_client;A m injured_neighbor;neighbor m second_neighbor;workers u interveners;E f32 daughter",
+  "note": "X threatened B in call to E, 500 m and contact prohibition maintained after divorce. Ages at April 2016 breach. Hammer carried, no use. Dental injury A. C intent dispute.",
+  "spans": [
+   [
+    1908,
+    2395
+   ],
+   [
+    2756,
+    2997
+   ],
+   [
+    3338,
+    5566
+   ]
+  ],
+  "profile": {
+   "788.X": {
+    "birth_year": 1952,
+    "marital_status_ar": "مطلق"
+   },
+   "788.B": {
+    "birth_year": 1952,
+    "profession": "عاملة في صالون حلاقة",
+    "marital_status_ar": "مطلقة"
+   },
+   "788.E": {
+    "birth_year": 1983
+   },
+   "788.G": {
+    "birth_year": 1940
+   }
+  }
+ },
+ "811": {
+  "id": "PJ_CH_ac2d5ac970ed2d19",
+  "p": "X m55 suspect;victims u owners",
+  "note": "17 thefts late 2016 to Nov 2017, no breakdown. Age at start. Conflicting earlier professions, independent legal work from 2015. C record not further thefts.",
+  "spans": [
+   [
+    5257,
+    5555
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "811.X": {
+    "birth_year": 1960,
+    "profession": "مستشار قانوني مستقل",
+    "marital_status_ar": "منفصل عن زوجته"
+   }
+  }
+ },
+ "855": {
+  "id": "PJ_CH_be7bf79642aea060",
+  "p": "X m courier;A m recruiter;B m coordinator;C m custodian;F u buyer;D f partner_passenger;E u accompanying_son;others u handlers",
+  "note": "Restore network and border vehicle search Dec 7 once. Separate planned purchase, prior loads and seized quantities. Do not add overlapping Benelux ranges. Family not implicated. C seizure disposition excluded.",
+  "spans": [
+   [
+    17,
+    5111
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "border_vehicle_drug_discovery",
+  "accident": false,
+  "profile": {
+   "855.E": {
+    "gender": "male"
+   }
+  }
+ },
+ "944": {
+  "id": "PJ_CH_fcb238764bc54488",
+  "p": "X m suspect;Y f19 first_victim;Z m second_victim_cellmate",
+  "note": "Restore March 2000 invitation preceding assault on Y. Separate April 2003 coercion of cellmate Z. C treatment.",
+  "spans": [
+   [
+    510,
+    1311
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "944.Y": {
+    "birth_date": "01/06/1980"
+   }
+  }
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "350": {
+  "id": "SR_CH_a8c6bed99ac5a3bf",
+  "p": "G m injured_driver;truck u truck_driver;police u checkpoint_officers;R m treating_doctor;U m neurologist",
+  "note": "Restore Aug 14 accident distinct from Aug 17 follow-up and Nov findings. Stopped for check, no crime. C benefits.",
+  "spans": [
+   [
+    288,
+    1283
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "350.G": 51
+  },
+  "profile": {
+   "350.G": {
+    "profession": "لحام متخصص"
+   }
+  }
+ },
+ "382": {
+  "id": "SR_CH_be2e05861a322057",
+  "p": "P b17 injured_middle_driver;van u rear_driver;front u lead_driver",
+  "note": "Restore whiplash, immediate symptoms, normal MRI. Previous two concussions unrelated to this chain collision. Age 17–18. C benefits.",
+  "spans": [
+   [
+    1983,
+    2538
+   ]
+  ],
+  "profile": {
+   "382.P": {
+    "birth_year": 1982,
+    "profession": "متربص في التجارة"
+   }
+  }
+ },
+ "394": {
+  "id": "SR_CH_c7eb314010c75a01",
+  "p": "B m35 injured_cyclist;bus u coach_driver",
+  "note": "Coach front right wheel, both femurs. Unemployed qualified technician. Remove insurance, exclude 2004 stairs. C compensation.",
+  "spans": [
+   [
+    505,
+    934
+   ]
+  ],
+  "profile": {
+   "394.B": {
+    "birth_year": 1964,
+    "profession": "تقني في البناء دون عمل وقت الحادث"
+   }
+  }
+ },
+ "656": {
+  "id": "PJ_CH_5894940a128328ed",
+  "p": "X m letter_writer;Y m complainant;wife f co_buyer;A m lawyer_recipient",
+  "note": "Restore property dispute, complaint and specific letters as allegations against Y only. Text ends August letter, October contents absent. No C.",
+  "spans": [
+   [
+    1486,
+    2095
+   ],
+   [
+    2638,
+    3648
+   ],
+   [
+    3822,
+    5746
+   ]
+  ],
+  "profile": {
+   "656.Y": {
+    "profession": "أستاذ جامعي ومدير معهد"
+   }
+  }
+ },
+ "696": {
+  "id": "PJ_CH_6e489fdd05217221",
+  "p": "A m18 suspect;G u co_attacker;H u co_attacker;I u instigator;J u companion;B m critically_injured_victim;C m unconscious_victim;police u responders",
+  "note": "Add B’s injuries and care separate from C found by stop. J’s participation unspecified. C disputes intent toward B. Born October 1998.",
+  "spans": [
+   [
+    1228,
+    4086
+   ]
+  ],
+  "profile": {
+   "696.A": {
+    "profession": "طالب بمدرسة التجارة"
+   }
+  }
+ },
+ "703": {
+  "id": "PJ_CH_6ff273e41c0a13ef",
+  "p": "A m suspected_driver;B m injured_officer;D m assisting_officer",
+  "note": "Restore driving despite withdrawal, May 20 whisky and 0.59‰, June 3 obstruction and assault with refusal, June level unknown. Exclude independent 2018 fire and threats. C appeal.",
+  "spans": [
+   [
+    1057,
+    4066
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "traffic_obstruction_officer_assault",
+  "accident": false
+ },
+ "751": {
+  "id": "PJ_CH_8fee4470a6150834",
+  "p": "X m host_suspect;Y m deceased_guest;B m injection_helper_likely_cousin;A m friend;C m visitor;D m requested_driver;E u helper;F u helper_and_requester;visitor u witness;neighbors u witnesses;medics u ambulance_team",
+  "note": "Restore June 1998 combined intoxication, two collapses and delayed call 17:58. Y completed injection himself, 17:30 story fabricated. Keep 1997–98 transactions separate from 2000 sales and medicine theft. C dispute.",
+  "spans": [
+   [
+    427,
+    3704
+   ],
+   [
+    4499,
+    5284
+   ]
+  ],
+  "kind": "fatal_intoxication_and_drug_trafficking"
+ },
+ "765": {
+  "id": "PJ_CH_9629fccec237a182",
+  "p": "Y m investor;B m fiduciary;X m intermediary_suspect;E m purported_director;A m purported_deputy;J u account_holder",
+  "note": "Restore USD 9m entrustment, false card, Lugano cashing and disbursements, two CHF 2m withdrawals plus 3.85m transfer. I account designation, J holder. C appeal.",
+  "spans": [
+   [
+    1197,
+    3831
+   ]
+  ],
+  "profile": {
+   "765.B": {
+    "profession": "وكيل أعمال"
+   }
+  },
+  "kind": "misappropriation_of_investment_funds"
+ },
+ "832": {
+  "id": "PJ_CH_b487127acae09b38",
+  "p": "X m34 separated_husband_suspect;Y f31 deceased_wife;Z v infant_daughter;friend f caller;neighbor m neighbor;police u call_recipient",
+  "note": "Restore separation, 500 m limit, June threats, July 2 calls and entry. Y reporting neighbors first. At least 30 strikes vs 69 lesions. No child presence inferred. C confirmation.",
+  "spans": [
+   [
+    336,
+    749
+   ],
+   [
+    922,
+    4746
+   ]
+  ],
+  "profile": {
+   "832.X": {
+    "birth_year": 1975,
+    "profession": "عامل بمطعم"
+   },
+   "832.Y": {
+    "birth_year": 1978
+   }
+  }
+ },
+ "838": {
+  "id": "PJ_CH_b9243410df790735",
+  "p": "X m30 suspected_organizer;C m brother;A m collector;E m payer;G m payer;H u payer;I u payer;J u payer;K u payer",
+  "note": "X age range at start Dec 2004. E alias F one payer. Restore ledger 151450 + 28200, direct receipts separately. Do not use rounded judicial total. C challenge.",
+  "spans": [
+   [
+    1775,
+    3435
+   ],
+   [
+    3882,
+    3980
+   ]
+  ],
+  "cat": null,
+  "kind": "suspected_money_laundering",
+  "profile": {
+   "838.X": {
+    "profession": "تاجر سيارات مستعملة",
+    "birth_year": 1973,
+    "marital_status_ar": "متزوج"
+   },
+   "838.E": {
+    "alias": "F._"
+   }
+  }
+ }
+}

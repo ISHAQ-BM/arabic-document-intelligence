@@ -1,0 +1,260 @@
+{
+ "348": {
+  "id": "SR_CH_a892f2b2358b3115",
+  "p": "A m uphill_driver;X m injured_downhill_motorcyclist;van u unidentified_van_driver",
+  "note": "Add disputed bend account as allegation only. Dark van avoided impact. Rider reportedly 2–3 m behind braked right then left. No blame assignment. C contests.",
+  "spans": [
+   [
+    16,
+    384
+   ],
+   [
+    850,
+    1790
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "348.A": 62
+  }
+ },
+ "395": {
+  "id": "SR_CH_c89358298eef1222",
+  "p": "X m driver;pedestrian m injured_pedestrian;other u oncoming_driver",
+  "note": "40–45 km/h self-report. Glare despite lighting, wet road. Pedestrian one metre from opposite side, bruises, later hospital exam. C licence.",
+  "spans": [
+   [
+    16,
+    1107
+   ]
+  ]
+ },
+ "433": {
+  "id": "SR_CH_dd6792903391aba1",
+  "p": "S m41 injured_cyclist;other m moped_rider",
+  "note": "March 1994 hospital through 16th, navicular fracture suspected only. April 2001 impact on car door frame separate. C benefits.",
+  "spans": [
+   [
+    192,
+    538
+   ]
+  ],
+  "profile": {
+   "433.S": {
+    "birth_year": 1952,
+    "profession": "عون مراقبة"
+   }
+  }
+ },
+ "461": {
+  "id": "SR_CH_ebf7664063accb7c",
+  "p": "V m injured_driver;rear m following_driver;front u lead_driver;O m treating_doctor",
+  "note": "Chain collision walking speed. Restore same-day hospital, C6/C7 L3/L4 symptoms and Aug 14 work interruption. C benefits and photos.",
+  "spans": [
+   [
+    17,
+    292
+   ],
+   [
+    511,
+    881
+   ]
+  ],
+  "profile": {
+   "461.V": {
+    "profession": "طباخ"
+   }
+  }
+ },
+ "567": {
+  "id": "PJ_CH_2443032d73dc2c64",
+  "p": "X m former_partner_suspect;Y f victim;A v8 daughter;D m accompanying_friend;B v14 eldest_daughter;C b7 accompanying_son;unknown m unidentified_assailant",
+  "note": "Restore relationship and all five attacks. Nov 3 child account. Left cheek May 14 by X vs right May 17 by man claiming mandate. Traffic charges unrelated. C challenges.",
+  "spans": [
+   [
+    661,
+    2864
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "567.Y": {
+    "marital_status_ar": "مطلقة",
+    "children_count": 4
+   },
+   "567.C": {
+    "birth_year": 1998
+   }
+  },
+  "ages": {
+   "567.Y": 39,
+   "567.X": 41
+  }
+ },
+ "629": {
+  "id": "PJ_CH_4b7ee01917f7244a",
+  "p": "X m alleged_attacker;Y m participant;E u participant;others u remaining_group;C.C m injured_brother;D.C m injured_brother_with_implants",
+  "note": "4–5 people. X first blow and final kick to C.C, ambulance for him. D.C implants pre-existing. Separate escape routes and injuries. C challenges.",
+  "spans": [
+   [
+    567,
+    2768
+   ]
+  ]
+ },
+ "630": {
+  "id": "PJ_CH_4cd01e2624faecd6",
+  "p": "Y m27 patrol_driver;X f25 patrol_front_passenger;G m other_driver;woman f subject_of_emergency_call;others u two_other_patrols",
+  "note": "Restore collision itself. Reported possible stabbing explains dispatch, woman not crash casualty. Other patrols requested ambulance. X switched off siren, Y entered red at 18 km/h, G green. C both contest.",
+  "spans": [
+   [
+    1333,
+    2481
+   ]
+  ],
+  "cat": "SR",
+  "kind": "emergency_patrol_collision",
+  "accident": true,
+  "profile": {
+   "630.X": {
+    "birth_year": 1989,
+    "profession": "دركية",
+    "marital_status_ar": "عزباء",
+    "children_count": 0
+   },
+   "630.Y": {
+    "birth_year": 1987,
+    "profession": "دركي",
+    "marital_status_ar": "أعزب",
+    "children_count": 0
+   }
+  }
+ },
+ "633": {
+  "id": "PJ_CH_4e8545ae2440c807",
+  "p": "X m organizer_and_intermediary;A m organizer;B m escort_car_buyer;C u host;D u bmw_driver;E m volvo_seller;wife f registered_owner;J u detained_at_garage;K u detained_in_volvo",
+  "note": "Active escort vehicle and heroin transport. B and J arrested 28th, X A K on 31st. Restore hotel inventory, gross and net weights and purity separate from car load. C contests.",
+  "spans": [
+   [
+    851,
+    2735
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "drug_convoy_escort",
+  "accident": false
+ },
+ "634": {
+  "id": "PJ_CH_4e8f869ec66db49f",
+  "p": "X m suspect;B.A m father;C.A v12 complainant;patrol u responders",
+  "note": "Restore fight, daughter statements and prior event. Approx two years per child vs Sept 2010 aged eight later reconstruction. One allegation, dates disputed. Age 12 at disclosure. Reading half hour later. C contests. No trespass or injury conclusion.",
+  "spans": [
+   [
+    1451,
+    2758
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "634.B.A": 43
+  }
+ },
+ "637": {
+  "id": "PJ_CH_502abb1552375a5b",
+  "p": "X f22 phone_user;Y m burglary_suspect;owners u victims",
+  "note": "Restore 195 burglaries by Y, shared residence, phone trace and Feb 6 inventory once. Eight bags over 200 kg total. X trained nurse, child born later. C disputes receiving.",
+  "spans": [
+   [
+    1289,
+    2406
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "637.X": {
+    "birth_year": 1978,
+    "qualification": "شهادة في التمريض"
+   }
+  }
+ },
+ "719": {
+  "id": "PJ_CH_7ebddf00721c32eb",
+  "p": "Z m elderly_victim;X m lookout;A m direct_assailant;Y m accomplice;B m television_buyer",
+  "note": "Z nearly 80. 4300 withdrawn versus 5000 stolen after bus ride. X instigation per A. Two admissions. Restore two unrelated January rental frauds by X. C appeal.",
+  "spans": [
+   [
+    750,
+    3058
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "719.Z": {
+    "age": null,
+    "age_basis": "approximate_source",
+    "age_description": "ناهز الثمانين"
+   }
+  }
+ },
+ "745": {
+  "id": "PJ_CH_8b4b0302bbce4f85",
+  "p": "X m23 hospitalized_suspect;patient m slapped_patient;aide m punched_aide;B m clinic_head;father m threatened_father;recipient m patient_with_letter",
+  "note": "March assaults distinct from November 5 discovery of undated instructions. No assumption of completed burglary or attack on father or that patients identical. C treatment.",
+  "spans": [
+   [
+    494,
+    853
+   ],
+   [
+    1720,
+    2101
+   ]
+  ],
+  "profile": {
+   "745.X": {
+    "birth_year": 1978
+   }
+  }
+ },
+ "798": {
+  "id": "PJ_CH_a72a9b354267f752",
+  "p": "X m organizer_and_dropoff_driver;B m armed_robber;D m accomplice;A f postal_employee;customers u two_customers",
+  "note": "Restore recruitment and reconnaissance. X drove them there and abandoned pickup. Safe locked, cash taken 29671.60 CHF, 2000 lost. Binding documented, locking in toilets intended only. C disputes role.",
+  "spans": [
+   [
+    884,
+    2734
+   ]
+  ]
+ },
+ "866": {
+  "id": "PJ_CH_c4931ba4ee29494c",
+  "p": "X m father_suspect;Y v13 daughter_complainant;brother b younger_brother;sister v younger_sister;mother f mother",
+  "note": "Restore timing, denial, disclosure, next-day complaint, trace evidence and later recantation. No resolution inferred from C revision refusal. Clinical non-graphic summary, no minor identity.",
+  "spans": [
+   [
+    537,
+    2100
+   ],
+   [
+    2289,
+    2648
+   ]
+  ],
+  "cat": null,
+  "kind": "disputed_child_abuse",
+  "ages": {
+   "866.X": 41
+  },
+  "profile": {
+   "866.X": {
+    "children_minimum": 3
+   }
+  }
+ }
+}

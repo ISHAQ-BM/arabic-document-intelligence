@@ -1,0 +1,209 @@
+{
+ "339": {
+  "id": "SR_CH_a227bc1c50148740",
+  "p": "A f injured_driver;other u stopped_motorist;S m treating_doctor",
+  "note": "A hit stopped queue. Right hip dislocation, acetabular fracture and knee contusion, surgery same day. Later knee cartilage link disputed. C coverage.",
+  "spans": [
+   [
+    140,
+    672
+   ]
+  ],
+  "profile": {
+   "339.A": {
+    "profession": "موظفة في شركة تأمين"
+   }
+  }
+ },
+ "342": {
+  "id": "SR_CH_a3b1d5414ddafc3f",
+  "p": "K f49 injured_driver;other m lead_driver;R m treating_doctor",
+  "note": "No collision. Abrupt avoidance after unsignalled movement. Restore neck findings, normal radiographs and later Jan incapacity. C insurance.",
+  "spans": [
+   [
+    270,
+    962
+   ],
+   [
+    1065,
+    1180
+   ]
+  ],
+  "profile": {
+   "342.K": {
+    "birth_year": 1944,
+    "profession": "مستشارة"
+   }
+  }
+ },
+ "434": {
+  "id": "SR_CH_ddce9e1c00386f32",
+  "p": "A v17 injured_moped_rider",
+  "note": "May 1982 tractor attachment tipped, left shoulder, nose and forehead. Separate 1984 car passenger crash with concussion and fractures excluded. Age could be 17. C benefits.",
+  "spans": [
+   [
+    4,
+    279
+   ]
+  ],
+  "profile": {
+   "434.A": {
+    "birth_year": 1964
+   }
+  }
+ },
+ "473": {
+  "id": "SR_CH_f4eb39abcb281180",
+  "p": "S f28 lead_driver;other m rear_driver",
+  "note": "Aug 15 2000 emergency braking and rear impact. Remove therapy from separate Dec 1995 rollover, related injuries not transferable. C benefits for older crash.",
+  "spans": [
+   [
+    1628,
+    1840
+   ]
+  ],
+  "profile": {
+   "473.S": {
+    "birth_year": 1971
+   }
+  }
+ },
+ "483": {
+  "id": "SR_CH_fb44adb1bbe0004a",
+  "p": "C m24 injured_motorcyclist",
+  "note": "Complex right tibial plateau fracture. No mechanism or second vehicle indicated. Use occupation before later retraining. C pension.",
+  "spans": [
+   [
+    382,
+    548
+   ]
+  ],
+  "profile": {
+   "483.C": {
+    "birth_year": 1979,
+    "profession": "مركب كهربائي"
+   }
+  }
+ },
+ "488": {
+  "id": "SR_CH_fd34c01cbf5b1d77",
+  "p": "X m27 injured_person;other m departing_driver;friends u two_companions;H m psychiatrist;K u surgeon",
+  "note": "Dispute on motorway exit then X run over, no intent or driver status for X inferred. Add two knee procedures, psychological and June findings. C confirms 2004 despite later administrative date error.",
+  "spans": [
+   [
+    174,
+    1656
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "traffic_dispute_and_runover",
+  "accident": true,
+  "profile": {
+   "488.X": {
+    "birth_year": 1976,
+    "profession": "بدون عمل"
+   }
+  }
+ },
+ "522": {
+  "id": "PJ_CH_106abcb12feb5846",
+  "p": "X m suspect;Y u vehicle_occupant;Z u vehicle_occupant;brother m registered_keeper;third u transfer_recipient;guards u border_guards",
+  "note": "May 8 theft vs May 12 vehicle check with three people. Two figures filmed. Preserve DNA mixtures and clothing similarities without assigning masked roles. Receipt dated May 9, proceeds link unproven. C contests.",
+  "spans": [
+   [
+    671,
+    3328
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "border_road_check_and_theft_evidence",
+  "accident": false
+ },
+ "542": {
+  "id": "PJ_CH_19b831cac00cfb22",
+  "p": "X m driver_and_suspect;Y m injured_opponent;A m attempted_assault_target;B m officer;C m officer;motorist m stopped_driver;rear m threatening_passenger;wife f owner",
+  "note": "Three dated incidents. 2005 wound on Y thigh, A escaped. 2006 X pedestrian disrupting motorist stop. 2007 separate intoxicated unlicensed drive in wife’s car without permission, container and sign impacts then departure. Use only last for crash headings. C penalty.",
+  "spans": [
+   [
+    809,
+    2911
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "intoxicated_unlicensed_crash_and_departure",
+  "accident": true,
+  "profile": {
+   "542.X": {
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "578": {
+  "id": "PJ_CH_2dda6c7c78cb8e0d",
+  "p": "A m suspect;B f partner_and_complainant;host u first_host;friend f apartment_provider;police u responders",
+  "note": "Restore cohabitation, Feb 9 assault and Feb 28 complaint. March 1–2 separate, police found B in nearby stairwell. Opening pronouns inconsistent, do not assign Amsterdam residency. C contests.",
+  "spans": [
+   [
+    1235,
+    2607
+   ]
+  ]
+ },
+ "581": {
+  "id": "PJ_CH_30ab26be73bda72f",
+  "p": "X m separated_husband;A f separated_wife;B b son;C m treating_doctor;E m treating_doctor",
+  "note": "Restore April 6 at 08:10 visitation context and both injury reports. 6–7 blows per A, mutual phase then last punch. Nasal fracture April 8 imaging, X hand abrasions. C contests.",
+  "spans": [
+   [
+    695,
+    2439
+   ],
+   [
+    2479,
+    3081
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "581.X": {
+    "marital_status_ar": "منفصل عن زوجته"
+   },
+   "581.A": {
+    "marital_status_ar": "منفصلة عن زوجها"
+   }
+  }
+ },
+ "749": {
+  "id": "PJ_CH_8f2ee6033953fa68",
+  "p": "X m25 former_partner_suspect;Y f victim",
+  "note": "Cancelled wedding. Initial consent distinct from two subsequent nonconsensual acts and intervening blows. No speculative motive. C sentence.",
+  "spans": [
+   [
+    10,
+    692
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "749.X": {
+    "birth_date": "24/06/1980"
+   }
+  },
+  "ages": {
+   "749.Y": 24
+  }
+ },
+ "937": {
+  "id": "PJ_CH_f6d062d8cdf95757",
+  "p": "X m suspect;A f former_partner;C u subsequent_partner",
+  "note": "Oct cup and neck incident then January 18–19 blows and insults. Restore Jan 29 retained belongings belonging to A and separate July CHF 3800 ticket money belonging to C. C appeal.",
+  "spans": [
+   [
+    1493,
+    3011
+   ]
+  ]
+ }
+}

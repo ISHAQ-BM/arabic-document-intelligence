@@ -1,0 +1,1227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V12 Arabic Judicial Police Report Output",
+  "type": "object",
+  "required": [
+    "record_id",
+    "source_dataset",
+    "source_language",
+    "target_category",
+    "sub_crime_type",
+    "source_fact_sha256",
+    "source_fact_length_chars",
+    "source_record_sha256",
+    "overall_status",
+    "template_type",
+    "document_title",
+    "document_text",
+    "synthetic_document",
+    "intended_use",
+    "source_event_ledger",
+    "attribution_source_ledger",
+    "source_entity_ledger",
+    "geographic_transformation_audit",
+    "actor_relation_ledger",
+    "source_location_links",
+    "source_money_ledger",
+    "synthetic_enrichment_ledger",
+    "synthetic_localization_audit",
+    "synthetic_fields_used",
+    "excluded_judicial_content",
+    "missing_information",
+    "conflicts",
+    "human_review_reasons",
+    "model_self_check",
+    "synthetic_vehicle_ledger"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "source_dataset": {
+      "type": "string"
+    },
+    "source_language": {
+      "enum": [
+        "zh-CN"
+      ]
+    },
+    "target_category": {
+      "enum": [
+        "SR",
+        "PJ",
+        "BOTH"
+      ]
+    },
+    "sub_crime_type": {
+      "type": "string"
+    },
+    "source_fact_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "source_fact_length_chars": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "source_record_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "overall_status": {
+      "enum": [
+        "GENERATED",
+        "PARTIAL",
+        "NEEDS_HUMAN_REVIEW"
+      ]
+    },
+    "template_type": {
+      "enum": [
+        "PJ_5_BLOCK",
+        "SR_9_BLOCK",
+        "BOTH_SINGLE_INTEGRATED"
+      ]
+    },
+    "document_title": {
+      "type": "string"
+    },
+    "document_text": {
+      "type": "string"
+    },
+    "synthetic_document": {
+      "const": true
+    },
+    "intended_use": {
+      "const": "research_and_training_simulation"
+    },
+    "source_event_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "fact_id",
+          "fact_type",
+          "event_group_id",
+          "chronology_order",
+          "fact_sequence_order",
+          "fact_summary_ar",
+          "source_quote_original",
+          "attribution",
+          "attribution_basis_quote",
+          "attributed_actor_code",
+          "attribution_source_id",
+          "fact_actor_codes",
+          "actor_attribution_reason",
+          "involved_actor_codes",
+          "involvement_attribution_reason",
+          "rendered_excerpt_ar",
+          "used_in_document"
+        ],
+        "properties": {
+          "fact_id": {
+            "type": "string"
+          },
+          "fact_type": {
+            "type": "string"
+          },
+          "event_group_id": {
+            "type": "string"
+          },
+          "chronology_order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "fact_sequence_order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "fact_summary_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "attribution": {
+            "enum": [
+              "DIRECT_NARRATIVE",
+              "COMPLAINANT",
+              "WITNESS",
+              "SUSPECT_STATEMENT",
+              "DEFENDANT_STATEMENT",
+              "PROSECUTOR_ALLEGATION",
+              "COURT_FACTUAL_RECITAL",
+              "ADMINISTRATIVE_FINDING",
+              "OTHER_ATTRIBUTED_SOURCE"
+            ]
+          },
+          "attribution_basis_quote": {
+            "type": "string"
+          },
+          "attributed_actor_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "attribution_source_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fact_actor_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "actor_attribution_reason": {
+            "type": "string"
+          },
+          "involved_actor_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "involvement_attribution_reason": {
+            "type": "string"
+          },
+          "rendered_excerpt_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "used_in_document": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "Proposition-level audit of reportable incident and pretrial investigation facts only. Never include court-hearing statements, courtroom evidence presentation, civil proceedings, appeals, or post-trial events."
+    },
+    "attribution_source_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "source_kind",
+          "source_name_original",
+          "source_quote_original",
+          "source_label_ar"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "source_kind": {
+            "enum": [
+              "PROSECUTOR",
+              "COURT",
+              "COMPLAINANT",
+              "WITNESS",
+              "ADMINISTRATIVE_AUTHORITY",
+              "OTHER"
+            ]
+          },
+          "source_name_original": {
+            "type": "string"
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "source_label_ar": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source_entity_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "entity_id",
+          "entity_kind",
+          "source_label_original",
+          "source_quote_original",
+          "related_fact_ids",
+          "associated_actor_codes",
+          "render_status",
+          "rendered_label_ar",
+          "omission_reason"
+        ],
+        "properties": {
+          "entity_id": {
+            "type": "string"
+          },
+          "entity_kind": {
+            "enum": [
+              "VEHICLE",
+              "OBJECT",
+              "DOCUMENT",
+              "PERSON_GROUP",
+              "ORGANIZATION",
+              "BANK",
+              "BANK_ACCOUNT",
+              "BANK_CARD",
+              "FINANCIAL_TRANSACTION",
+              "OTHER"
+            ]
+          },
+          "source_label_original": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_quote_original": {
+            "type": "string",
+            "minLength": 1
+          },
+          "related_fact_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "associated_actor_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "render_status": {
+            "enum": [
+              "RENDERED",
+              "ABSTRACTED",
+              "OMITTED"
+            ]
+          },
+          "rendered_label_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "omission_reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "geographic_transformation_audit": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "geo_item_id",
+          "feature_type",
+          "source_quote_original",
+          "source_label_original",
+          "handling",
+          "rendered_counterpart_ar",
+          "decision_reason",
+          "synthetic_basis_field",
+          "human_review_required"
+        ],
+        "properties": {
+          "geo_item_id": {
+            "type": "string"
+          },
+          "feature_type": {
+            "enum": [
+              "ROAD_CLASS",
+              "ROUTE_IDENTIFIER",
+              "ROUTE_DIRECTION",
+              "PLACE_NAME",
+              "ADMIN_AREA",
+              "LANDMARK",
+              "OTHER"
+            ]
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "source_label_original": {
+            "type": "string"
+          },
+          "handling": {
+            "enum": [
+              "PRESERVED",
+              "ABSTRACTED",
+              "REPLACED_WITH_SYNTHETIC",
+              "OMITTED"
+            ]
+          },
+          "rendered_counterpart_ar": {
+            "type": "string"
+          },
+          "decision_reason": {
+            "type": "string"
+          },
+          "synthetic_basis_field": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "human_review_required": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "actor_relation_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_code",
+          "entity_kind",
+          "synthetic_person_id",
+          "synthetic_name_used",
+          "source_gender",
+          "synthetic_gender",
+          "gender_evidence_quote",
+          "incident_role",
+          "role_evidence_quote",
+          "source_stated_age_years",
+          "source_birth_year",
+          "role_status",
+          "role_attribution_reason",
+          "synthetic_identity_profile",
+          "source_birth_date",
+          "source_minor_status",
+          "source_age_type",
+          "source_demographic_evidence_quote"
+        ],
+        "properties": {
+          "source_code": {
+            "type": "string"
+          },
+          "entity_kind": {
+            "enum": [
+              "PERSON",
+              "ORGANIZATION",
+              "HOUSEHOLD",
+              "STREET_OR_PLACE",
+              "UNCERTAIN"
+            ]
+          },
+          "synthetic_person_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "synthetic_name_used": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_gender": {
+            "enum": [
+              "male",
+              "female",
+              "undetermined"
+            ]
+          },
+          "synthetic_gender": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "male",
+              "female",
+              null
+            ]
+          },
+          "gender_evidence_quote": {
+            "type": "string"
+          },
+          "incident_role": {
+            "type": "string"
+          },
+          "role_evidence_quote": {
+            "type": "string"
+          },
+          "source_stated_age_years": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "source_birth_year": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "role_status": {
+            "enum": [
+              "SUPPORTED",
+              "ATTRIBUTED",
+              "AMBIGUOUS",
+              "NOT_STATED"
+            ]
+          },
+          "role_attribution_reason": {
+            "type": "string"
+          },
+          "synthetic_identity_profile": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "source_birth_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_minor_status": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "source_age_type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "SOURCE_EXPLICIT_AGE",
+              "AGE_AT_DEATH",
+              "AGE_UPPER_BOUND",
+              "SOURCE_MINOR_STATUS",
+              null
+            ]
+          },
+          "source_demographic_evidence_quote": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source_location_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_code",
+          "synthetic_location_label",
+          "source_role",
+          "location_evidence_quote"
+        ],
+        "properties": {
+          "source_code": {
+            "type": "string"
+          },
+          "synthetic_location_label": {
+            "type": "string"
+          },
+          "source_role": {
+            "type": "string"
+          },
+          "location_evidence_quote": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source_money_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "money_id",
+          "source_quote",
+          "source_amount_numeric",
+          "source_currency",
+          "context_type",
+          "include_in_document",
+          "document_amount",
+          "document_currency",
+          "dzd_equivalent_ledger_only",
+          "affected_asset_source_phrase",
+          "affected_asset_ar",
+          "classification_reason"
+        ],
+        "properties": {
+          "money_id": {
+            "type": "string"
+          },
+          "source_quote": {
+            "type": "string"
+          },
+          "source_amount_numeric": {
+            "type": "string",
+            "description": "Normalized numeric amount after expanding Chinese multipliers such as 万 and 亿; preserve original source quote separately."
+          },
+          "source_currency": {
+            "type": "string"
+          },
+          "context_type": {
+            "enum": [
+              "INCIDENT",
+              "TRANSACTION",
+              "BALANCE",
+              "ASSET_VALUE",
+              "PROPERTY_DAMAGE",
+              "JUDICIAL_FINE",
+              "COURT_COST",
+              "COMPENSATION",
+              "CONFISCATION",
+              "UNKNOWN"
+            ]
+          },
+          "include_in_document": {
+            "type": "boolean",
+            "description": "True only when the source supports a reportable amount and, for COMPENSATION, explicitly confirms both completed payment and timing before the first trial hearing. Court-stage/post-trial or timing-uncertain compensation must be false."
+          },
+          "document_amount": {
+            "type": "string",
+            "description": "The exact numeric amount rendered in document_text. For an authorized CNY/RMB localization, this is the precomputed DZD body value."
+          },
+          "document_currency": {
+            "type": "string",
+            "description": "Currency rendered in document_text. Use DZD for authorized CNY/RMB localization; leave empty when the amount is excluded."
+          },
+          "dzd_equivalent_ledger_only": {
+            "type": "string",
+            "description": "Audit-only DZD equivalent. Do not copy this field directly into document_text; use the authorized body amount supplied in the input and put it in document_amount/document_currency."
+          },
+          "affected_asset_source_phrase": {
+            "type": "string"
+          },
+          "affected_asset_ar": {
+            "type": "string"
+          },
+          "classification_reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "One row per source financial candidate, including excluded judicial and unresolved-timing amounts. Only explicitly completed voluntary compensation/restitution with explicit pretrial timing may have include_in_document=true."
+    },
+    "synthetic_enrichment_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "plan_item_id",
+          "item_type",
+          "description_ar",
+          "provenance",
+          "fictional_not_source_fact",
+          "used_in_document",
+          "rendered_excerpt_ar"
+        ],
+        "properties": {
+          "plan_item_id": {
+            "type": "string"
+          },
+          "item_type": {
+            "enum": [
+              "PROCEDURE",
+              "EVIDENCE",
+              "SEIZURE",
+              "INTAKE"
+            ]
+          },
+          "description_ar": {
+            "type": "string"
+          },
+          "provenance": {
+            "type": "string"
+          },
+          "fictional_not_source_fact": {
+            "type": "boolean"
+          },
+          "used_in_document": {
+            "type": "boolean"
+          },
+          "rendered_excerpt_ar": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "synthetic_localization_audit": {
+      "type": "object",
+      "required": [
+        "wilaya",
+        "daira",
+        "commune",
+        "is_fictional",
+        "source_country",
+        "target_country",
+        "geographic_mapping_to_source"
+      ],
+      "properties": {
+        "wilaya": {
+          "type": "string"
+        },
+        "daira": {
+          "type": "string"
+        },
+        "commune": {
+          "type": "string"
+        },
+        "is_fictional": {
+          "const": true
+        },
+        "source_country": {
+          "const": "China"
+        },
+        "target_country": {
+          "const": "Algeria"
+        },
+        "geographic_mapping_to_source": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "synthetic_fields_used": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "synthetic_setting",
+          "synthetic_identity",
+          "synthetic_scenario_plan",
+          "synthetic_financial_localization",
+          "synthetic_vehicle_profile",
+          "synthetic_geographic_localization"
+        ]
+      }
+    },
+    "excluded_judicial_content": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "content_type",
+          "source_quote_original",
+          "exclusion_reason"
+        ],
+        "properties": {
+          "content_type": {
+            "enum": [
+              "JUDGMENT",
+              "CONVICTION",
+              "ACQUITTAL",
+              "SENTENCE",
+              "APPEAL",
+              "JUDICIAL_FINE",
+              "COURT_COST",
+              "COMPENSATION_AWARD",
+              "LEGAL_REASONING",
+              "OTHER_JUDICIAL_CONTENT"
+            ]
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "exclusion_reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "Audit-only exact source quotations for excluded court-stage/post-trial statements and actions, courtroom evidence presentation, civil/appeal proceedings, judgments/sentences/awards, and timing-uncertain compensation omitted pending review. These quotes must never appear in document_text or source_event_ledger."
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "human_review_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "model_self_check": {
+      "type": "object",
+      "required": [
+        "read_complete_raw_facts_text",
+        "used_one_whole_fact_without_chunking",
+        "preserved_attributed_event_facts",
+        "used_preassigned_person_names",
+        "preserved_bank_and_financial_details",
+        "checked_money_to_asset_or_account_binding",
+        "used_only_supplied_financial_rate",
+        "preserved_multi_episode_chronology",
+        "did_not_invent_procedures_or_seizures",
+        "completed_arabic_proofread",
+        "unresolved_items",
+        "independent_validator_status",
+        "semantic_coverage_status"
+      ],
+      "properties": {
+        "read_complete_raw_facts_text": {
+          "type": "boolean"
+        },
+        "used_one_whole_fact_without_chunking": {
+          "type": "boolean"
+        },
+        "preserved_attributed_event_facts": {
+          "type": "boolean"
+        },
+        "used_preassigned_person_names": {
+          "type": "boolean"
+        },
+        "preserved_bank_and_financial_details": {
+          "type": "boolean"
+        },
+        "checked_money_to_asset_or_account_binding": {
+          "type": "boolean"
+        },
+        "used_only_supplied_financial_rate": {
+          "type": "boolean"
+        },
+        "preserved_multi_episode_chronology": {
+          "type": "boolean"
+        },
+        "did_not_invent_procedures_or_seizures": {
+          "type": "boolean"
+        },
+        "completed_arabic_proofread": {
+          "type": "boolean"
+        },
+        "unresolved_items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "independent_validator_status": {
+          "const": "NOT_RUN"
+        },
+        "semantic_coverage_status": {
+          "const": "MODEL_ASSERTION_ONLY"
+        }
+      },
+      "additionalProperties": false
+    },
+    "synthetic_vehicle_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "vehicle_id",
+          "source_quote_original",
+          "vehicle_kind",
+          "make_model_ar",
+          "vehicle_description_ar",
+          "registration_number_ar",
+          "registration_status",
+          "owner_profile",
+          "owner_source_code",
+          "owner_basis",
+          "driver_source_code",
+          "source_plate_original",
+          "fictional_only",
+          "used_in_document",
+          "rendered_excerpt_ar",
+          "source_registration_status",
+          "registration_year_of_first_circulation",
+          "registration_vehicle_class_code",
+          "registration_wilaya_code",
+          "registration_wilaya_ar",
+          "owner_is_driver",
+          "owner_equals_driver_source_code",
+          "owner_relation_provenance"
+        ],
+        "properties": {
+          "vehicle_id": {
+            "type": "string"
+          },
+          "source_quote_original": {
+            "type": "string"
+          },
+          "vehicle_kind": {
+            "enum": [
+              "CAR",
+              "VAN",
+              "TRUCK",
+              "BUS",
+              "TAXI",
+              "MOTORCYCLE",
+              "TRICYCLE",
+              "TRACTOR",
+              "TRAILER",
+              "OTHER_MOTORIZED",
+              "PICKUP"
+            ]
+          },
+          "make_model_ar": {
+            "type": "string"
+          },
+          "vehicle_description_ar": {
+            "type": "string"
+          },
+          "registration_number_ar": {
+            "type": "string",
+            "pattern": "^[0-9]{5}-[0-9]{3}-[0-9]{2}$"
+          },
+          "registration_status": {
+            "const": "SYNTHETIC_ALGERIAN_FORMAT_REGISTRATION"
+          },
+          "owner_profile": {
+            "anyOf": [
+              {
+                "required": [
+                  "synthetic_person_id",
+                  "name_ar",
+                  "synthetic_gender",
+                  "birth_date",
+                  "age_at_event_years",
+                  "event_date_for_age",
+                  "birth_place",
+                  "profession",
+                  "marital_status_ar",
+                  "children_count",
+                  "residence_commune",
+                  "fictional_only",
+                  "provenance"
+                ],
+                "properties": {
+                  "synthetic_person_id": {
+                    "type": "string"
+                  },
+                  "name_ar": {
+                    "type": "string"
+                  },
+                  "synthetic_gender": {
+                    "enum": [
+                      "male",
+                      "female"
+                    ]
+                  },
+                  "birth_date": {
+                    "type": "string"
+                  },
+                  "age_at_event_years": {
+                    "type": "integer"
+                  },
+                  "event_date_for_age": {
+                    "type": "string"
+                  },
+                  "birth_place": {
+                    "type": "string"
+                  },
+                  "profession": {
+                    "type": "string"
+                  },
+                  "marital_status_ar": {
+                    "type": "string"
+                  },
+                  "children_count": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "residence_commune": {
+                    "type": "string"
+                  },
+                  "fictional_only": {
+                    "const": true
+                  },
+                  "provenance": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "owner_source_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "owner_basis": {
+            "enum": [
+              "SOURCE_EXPLICIT_OWNER",
+              "SYNTHETIC_CONTEXTUAL_OWNER",
+              "SYNTHETIC_DRIVER_IS_OWNER",
+              "NO_OWNER_PROFILE"
+            ]
+          },
+          "actual_owner_profile": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "synthetic_person_id",
+                  "name_ar",
+                  "synthetic_gender",
+                  "birth_date",
+                  "age_at_event_years",
+                  "event_date_for_age",
+                  "birth_place",
+                  "profession",
+                  "marital_status_ar",
+                  "children_count",
+                  "residence_commune",
+                  "fictional_only",
+                  "provenance"
+                ],
+                "properties": {
+                  "synthetic_person_id": {
+                    "type": "string"
+                  },
+                  "name_ar": {
+                    "type": "string"
+                  },
+                  "synthetic_gender": {
+                    "enum": [
+                      "male",
+                      "female"
+                    ]
+                  },
+                  "birth_date": {
+                    "type": "string"
+                  },
+                  "age_at_event_years": {
+                    "type": "integer"
+                  },
+                  "event_date_for_age": {
+                    "type": "string"
+                  },
+                  "birth_place": {
+                    "type": "string"
+                  },
+                  "profession": {
+                    "type": "string"
+                  },
+                  "marital_status_ar": {
+                    "type": "string"
+                  },
+                  "children_count": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "residence_commune": {
+                    "type": "string"
+                  },
+                  "fictional_only": {
+                    "const": true
+                  },
+                  "provenance": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "actual_owner_source_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "actual_owner_basis": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "driver_source_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_plate_original": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fictional_only": {
+            "const": true
+          },
+          "used_in_document": {
+            "type": "boolean"
+          },
+          "rendered_excerpt_ar": {
+            "type": "string"
+          },
+          "source_registration_status": {
+            "enum": [
+              "SOURCE_PLATE_PRESENT",
+              "SOURCE_EXPLICITLY_UNREGISTERED",
+              "SOURCE_PLATE_NOT_STATED"
+            ]
+          },
+          "registration_year_of_first_circulation": {
+            "type": "integer",
+            "minimum": 1980,
+            "maximum": 2026
+          },
+          "registration_vehicle_class_code": {
+            "type": "integer",
+            "enum": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "registration_wilaya_code": {
+            "type": "string",
+            "pattern": "^[0-9]{2}$"
+          },
+          "registration_wilaya_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner_is_driver": {
+            "type": "boolean"
+          },
+          "owner_equals_driver_source_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "owner_relation_provenance": {
+            "enum": [
+              "SOURCE_EXPLICIT",
+              "SYNTHETIC_CONTEXTUAL_ENRICHMENT_NOT_STATED_IN_SOURCE",
+              "SYNTHETIC_ROLE_LINK_NOT_STATED_IN_SOURCE",
+              "NOT_ASSIGNED"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "owner_profile": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "owner_profile"
+              ]
+            },
+            "then": {
+              "properties": {
+                "driver_source_code": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "owner_basis": {
+                  "const": "NO_OWNER_PROFILE"
+                }
+              },
+              "required": [
+                "owner_basis"
+              ]
+            },
+            "then": {
+              "properties": {
+                "owner_profile": {
+                  "type": "null"
+                },
+                "driver_source_code": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "owner_basis": {
+                  "const": "SYNTHETIC_DRIVER_IS_OWNER"
+                }
+              },
+              "required": [
+                "owner_basis"
+              ]
+            },
+            "then": {
+              "properties": {
+                "owner_profile": {
+                  "type": "null"
+                },
+                "driver_source_code": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "owner_is_driver": {
+                  "const": true
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "owner_basis": {
+                  "enum": [
+                    "SOURCE_EXPLICIT_OWNER",
+                    "SYNTHETIC_CONTEXTUAL_OWNER"
+                  ]
+                }
+              },
+              "required": [
+                "owner_basis"
+              ]
+            },
+            "then": {
+              "properties": {
+                "owner_profile": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "additionalProperties": false,
+  "description": "V12 one-record Arabic preliminary police/judicial-police report output. A hard temporal cutoff excludes all trial and post-trial events from document_text and source_event_ledger; only explicitly completed payments with explicit pretrial timing may be rendered. Source facts remain separate from immutable synthetic locks; pretrial facts narrated in a judgment may be retained without court-meta framing."
+}

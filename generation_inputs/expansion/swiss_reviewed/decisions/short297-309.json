@@ -1,0 +1,233 @@
+{
+ "349": {
+  "id": "SR_CH_a898143bde22c77a",
+  "p": "X m51 van_driver;B.A m injured_motorcyclist;previous u other_turning_driver",
+  "note": "U-turn after congestion, at least two manoeuvres. Oncoming speeding motorcycle hit right side. Life-threatening injuries to rider only. A.A civil party, no role inferred. C contest.",
+  "spans": [
+   [
+    1265,
+    2423
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "349.X": {
+    "birth_year": 1962,
+    "children_count": 3,
+    "profession": "مسير مؤسسة تدفئة"
+   }
+  }
+ },
+ "469": {
+  "id": "SR_CH_f426f23af616dc9d",
+  "p": "A m turning_driver;others u motorists_ahead;police u observing_officers",
+  "note": "Tunnel crash upstream only. A turned without signalling into opposite traffic lane to travel in that lane's direction and was stopped. No collision by A. C licence.",
+  "spans": [
+   [
+    16,
+    1012
+   ]
+  ],
+  "cat": null,
+  "kind": "unsignalled_turn",
+  "accident": false
+ },
+ "532": {
+  "id": "PJ_CH_139df25072cb7781",
+  "p": "X m later_attacker;Y m initial_attacker;Z u restrainer;A m injured_victim;B m injured_intervener",
+  "note": "Y punched both, Z restrained B, X kicked towards A then B. Keep injuries distinct and no doctor for B. Unrelated traffic counts excluded. C parallel appeals.",
+  "spans": [
+   [
+    16,
+    1916
+   ]
+  ]
+ },
+ "551": {
+  "id": "PJ_CH_1d6ed9863ffed487",
+  "p": "X m collector;A m addressee;E u sender;F f listed_sender;G f detained_recipient",
+  "note": "Restore Nov 6 arrest and earlier parcels. B identity used by X. Six parcels, no confirmed drugs in China and Nigeria packages. Trinidad package to G counted once. Exclude suppressed material. C fairness.",
+  "spans": [
+   [
+    764,
+    2110
+   ],
+   [
+    2381,
+    2570
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "551.X": {
+    "alias": "B._"
+   }
+  }
+ },
+ "609": {
+  "id": "PJ_CH_4189ae075f850d55",
+  "p": "A m40 suspect;wife f account_holder",
+  "note": "Over 65 kg cannabis products combined. Separate 976.8 g cocaine at 67%. Benefit declaration Feb 12, wife account concealed by A. Two own children and stepson. Painting work 2016–17 only. C expulsion.",
+  "spans": [
+   [
+    1820,
+    2447
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "609.A": {
+    "birth_year": 1977,
+    "marital_status_ar": "متزوج",
+    "children_count": 2,
+    "stepchildren_count": 1
+   }
+  }
+ },
+ "661": {
+  "id": "PJ_CH_5dfdb02a50d3d048",
+  "p": "X m27 courier;Y f29 courier;A u principal",
+  "note": "July 24–26 delivered 2240 g gross and collected CHF 17160. July 27 separate 171 units in vehicle weighing 1710 g gross, 935 pure. Neither driver nor type of stop identified. C sentence.",
+  "spans": [
+   [
+    1872,
+    2269
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "vehicle_drug_deliveries",
+  "accident": false,
+  "profile": {
+   "661.X": {
+    "birth_year": 1989
+   },
+   "661.Y": {
+    "birth_year": 1987,
+    "qualification": "ليسانس"
+   }
+  }
+ },
+ "797": {
+  "id": "PJ_CH_a657987979e41b4a",
+  "p": "X m suspect;A m injured_guard;B m injured_guard;brothers u two_brothers;friend m accompanying_friend",
+  "note": "A evaded headbutt, unclear X saw it. Both brothers struck A. Three wounds and surgery for A, forehead wound for B. No actual life threat, no attribution to friend. C intent contested.",
+  "spans": [
+   [
+    626,
+    2935
+   ]
+  ]
+ },
+ "821": {
+  "id": "PJ_CH_af7242e455118b37",
+  "p": "X m shooter;Y m injured_patron;Z u companion;B m forensic_doctor",
+  "note": "Four shots, Y alone wounded. Add March reports on stress, incapacity and X alcohol, sleep and medication. Seizures of arms and ammunition indicated, no count. C appeal.",
+  "spans": [
+   [
+    1442,
+    2638
+   ],
+   [
+    2639,
+    2804
+   ],
+   [
+    2899,
+    3007
+   ]
+  ]
+ },
+ "843": {
+  "id": "PJ_CH_ba260c906a3f30e0",
+  "p": "X m assailant;Y m assailant;Z u planning_participant;fourth u earlier_planner;A f deceased_homeowner;husband m deceased_husband;daughter v deceased_daughter",
+  "note": "May planning versus June 5 entry by X and Y. Three deaths, mother by both, father by X, daughter by Y. Chemical acquisition unsuccessful. Keep currencies distinct. C requests evidence only.",
+  "spans": [
+   [
+    16,
+    1947
+   ]
+  ],
+  "cat": null,
+  "kind": "triple_homicide_and_robbery",
+  "ages": {
+   "843.A": 52,
+   "843.husband": 55
+  },
+  "profile": {
+   "843.A": {
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "867": {
+  "id": "PJ_CH_c53850d2284286e0",
+  "p": "X m neighbour;A f salon_manager_and_victim;C m injured_employee",
+  "note": "Restore dispute since 2012. Jan 11 C mouth, Dec 19 A behind door, medical findings next day. Regular cannabis use separate. C disputed.",
+  "spans": [
+   [
+    1358,
+    1864
+   ],
+   [
+    2475,
+    3041
+   ]
+  ],
+  "profile": {
+   "867.A": {
+    "profession": "مسيرة صالون حلاقة"
+   },
+   "867.C": {
+    "profession": "عامل بصالون حلاقة"
+   }
+  }
+ },
+ "906": {
+  "id": "PJ_CH_e40524524c30bcd3",
+  "p": "X m29 suspect;A m32 injured_visitor",
+  "note": "Blade broke at left shoulder, later head blow with remaining weapon and hand injury while defending. C competing appeals. Cleaning training and family profile later than event.",
+  "spans": [
+   [
+    1890,
+    2655
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "906.X": {
+    "birth_year": 1982,
+    "later_occupation": "عامل نظافة متربص",
+    "later_family_status": "أعزب دون أطفال"
+   },
+   "906.A": {
+    "birth_year": 1979
+   }
+  }
+ },
+ "934": {
+  "id": "PJ_CH_f3dbcf290835c8fa",
+  "p": "A f37 courier;D m organizer;others u recipients",
+  "note": "Restore D task, rental car often only. Ten journeys, five quantified, age at last trip. 2709 units and CHF 70 rate do not reconcile to stated CHF 189720 and EUR 30740. Quote separately, no conversion or corrected sum. C sentence.",
+  "spans": [
+   [
+    1258,
+    2968
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "cross_border_road_drug_transport",
+  "accident": false,
+  "profile": {
+   "934.A": {
+    "birth_year": 1979,
+    "marital_status_ar": "عزباء",
+    "children_count": 0,
+    "profession": "محامية"
+   }
+  }
+ }
+}

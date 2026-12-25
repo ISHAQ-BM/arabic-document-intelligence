@@ -1,0 +1,167 @@
+{
+ "465": {
+  "id": "SR_CH_f07bd19e17ec7039",
+  "p": "Y m driver;X m critically_injured_pedestrian",
+  "note": "Add possible factors as disputed hypotheses only. 11–26 above 80 alleged, inattention and headlamp alternatives, no established cause. C challenges result. Exclude other rear-end.",
+  "spans": [
+   [
+    16,
+    902
+   ]
+  ]
+ },
+ "605": {
+  "id": "PJ_CH_3fcae7c238a1e247",
+  "p": "X m shop_operator;buyers u customers",
+  "note": "Single shop opening Nov 2000, cultivation Jan 2002. Home seizure, different product tests. Remove repeat. C appeal.",
+  "spans": [
+   [
+    337,
+    1055
+   ]
+  ],
+  "profile": {
+   "605.X": {
+    "profession": "صاحب محل"
+   }
+  }
+ },
+ "641": {
+  "id": "PJ_CH_51b1c0126202d0f0",
+  "p": "X m operator_and_reseller;suppliers u two_suppliers;buyers u customers",
+  "note": "Restore earlier three shops and THC range. 70% share separate from total turnover. Later cocaine 520 acquired, at least 165 gross resold. C sentence.",
+  "spans": [
+   [
+    10,
+    1100
+   ]
+  ],
+  "profile": {
+   "641.X": {
+    "profession": "مسير محلات"
+   }
+  }
+ },
+ "701": {
+  "id": "PJ_CH_6f700192effcc738",
+  "p": "X m escort_driver_suspect;A u refunded_supplier;B u convoy_participant;C u buyer;D u supplier",
+  "note": "Restore first purchase and ownership split plus lab range. Nov 25 deliberate convoy escort. 200 g returned. Dec 9 quantities in apartment include B's share. C sentence.",
+  "spans": [
+   [
+    569,
+    2120
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "drug_convoy_escort",
+  "accident": false
+ },
+ "706": {
+  "id": "PJ_CH_71436a2a3e5191c7",
+  "p": "X m20 former_partner_suspect;A v15 injured_minor",
+  "note": "Two separate neck holds, loss of consciousness on second, recovery position and consciousness before departure. C sentence.",
+  "spans": [
+   [
+    11,
+    972
+   ]
+  ],
+  "profile": {
+   "706.X": {
+    "birth_year": 1990
+   },
+   "706.A": {
+    "birth_year": 1995
+   }
+  }
+ },
+ "736": {
+  "id": "PJ_CH_85718ca4e66c0b26",
+  "p": "A m suspect;B m injured_by_A;C m associate;D m injured_by_C;buyers u two_buyers;others u vandalism_participants",
+  "note": "Three distinct matters. 5 g for CHF 600. Model cow damage CHF 300 then 900. A attacked B, C attacked D, ankle injury D. C appeal.",
+  "spans": [
+   [
+    158,
+    1187
+   ]
+  ]
+ },
+ "767": {
+  "id": "PJ_CH_977fcee95a3edf99",
+  "p": "X m alleged_organizer;Y m courier_feb26;Z u courier_feb25;wife f recipient_of_request;other u messenger",
+  "note": "Restore both airport consignments. Feb 26 notation 1'067 and 1'068 kg inconsistent with just over 4 kg total. Hold units. Cash recovered in stroller. C disputes laundering.",
+  "spans": [
+   [
+    955,
+    2124
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true,
+  "profile": {
+   "767.X": {
+    "marital_status_ar": "متزوج",
+    "children_count": 2,
+    "profession": "عامل مساعد بالبريد بدوام جزئي"
+   }
+  }
+ },
+ "864": {
+  "id": "PJ_CH_c3eeeb623a92eed3",
+  "p": "X m29 husband_suspect;A f wife_victim;daughter v6 threatened_child;son b threatened_infant",
+  "note": "Add marriage date and complaints June 7, 8 and July 3. At least ten episodes later estimated. Daughter of A, infant shared. C appeal.",
+  "spans": [
+   [
+    471,
+    1123
+   ],
+   [
+    1218,
+    1411
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "864.X": {
+    "birth_year": 1970,
+    "marital_status_ar": "متزوج",
+    "children_minimum": 1
+   },
+   "864.A": {
+    "marital_status_ar": "متزوجة",
+    "children_minimum": 2
+   }
+  },
+  "ages": {
+   "864.A": 28
+  }
+ },
+ "883": {
+  "id": "PJ_CH_d1c81e99e5ddb676",
+  "p": "X m husband_suspect;A f wife_victim;B v stepdaughter_victim",
+  "note": "Birthday dispute from 17:00. Wife 18 wounds and colon injury, stepdaughter five and liver injury. Both life threatening. C disputes classification.",
+  "spans": [
+   [
+    16,
+    826
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "883.X": 47,
+   "883.A": 44
+  },
+  "profile": {
+   "883.X": {
+    "marital_status_ar": "متزوج"
+   },
+   "883.A": {
+    "marital_status_ar": "متزوجة",
+    "children_minimum": 1
+   }
+  }
+ }
+}

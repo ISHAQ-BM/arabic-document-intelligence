@@ -1,0 +1,337 @@
+{
+ "276": {
+  "id": "SR_CH_8024de08bbec28cb",
+  "p": "B.D m deceased_driver;C.D m injured_younger_brother_rear_passenger",
+  "note": "Both unbelted. Van, fence, lamp post then rollover at fuel station. Brother's injuries and minimum 69 km/h are insurer assertions. C recourse.",
+  "spans": [
+   [
+    16,
+    1604
+   ],
+   [
+    1894,
+    1956
+   ],
+   [
+    2285,
+    2426
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "276.B.D": 32,
+   "276.C.D": 26
+  }
+ },
+ "277": {
+  "id": "SR_CH_80af09e26bc72832",
+  "p": "N f35 injured_passenger;driver f car_driver;K u examining_doctor",
+  "note": "Driver lost control and struck barrier. N discharged. Distinguish February diagnoses from suspected findings. Left frontal detail retrospective. C benefits.",
+  "spans": [
+   [
+    264,
+    791
+   ],
+   [
+    1355,
+    1416
+   ]
+  ],
+  "profile": {
+   "277.N": {
+    "birth_year": 1962,
+    "profession": "عاملة زراعية"
+   }
+  }
+ },
+ "278": {
+  "id": "SR_CH_81ebfbb95efd739e",
+  "p": "D f34 injured_passenger;husband m driver",
+  "note": "Summer only. Husband drove. Rollover injured head, neck and left hand. Omit subsequent employment termination. C concerns evaluation procedure.",
+  "spans": [
+   [
+    20,
+    366
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "278.D": {
+    "birth_year": 1968,
+    "profession": "عاملة بمطعم جماعي",
+    "marital_status_ar": "متزوجة"
+   }
+  }
+ },
+ "279": {
+  "id": "SR_CH_82149232652d5b3f",
+  "p": "X f69 driver;signaller f oncoming_turn_lane_driver;other u through_lane_driver",
+  "note": "13 December only. Opposite turn-lane motorist flashed, through-lane car struck in turn. Separate Nov 6 side impact excluded. C licence.",
+  "spans": [
+   [
+    868,
+    1413
+   ]
+  ],
+  "profile": {
+   "279.X": {
+    "birth_year": 1929
+   }
+  }
+ },
+ "280": {
+  "id": "SR_CH_8282e1c69045f3bc",
+  "p": "A m39 injured_mountain_biker",
+  "note": "Downhill handlebar failure. Preserve negative CT and distinguish incidental findings. Road access uncertain. C pension.",
+  "spans": [
+   [
+    16,
+    661
+   ]
+  ],
+  "profile": {
+   "280.A": {
+    "birth_year": 1964,
+    "profession": "مستشار زبائن"
+   }
+  }
+ },
+ "281": {
+  "id": "SR_CH_83527e6f8585a4ef",
+  "p": "V m41 injured_driver;other u other_driver;R u surgeon;P u surgeon",
+  "note": "August rear impact only, direction unspecified. Left sensory deficit unexplained, stenosis finding only. C confirms Dec ice, April stairs and April passenger incidents distinct.",
+  "spans": [
+   [
+    1491,
+    1865
+   ]
+  ],
+  "profile": {
+   "281.V": {
+    "birth_year": 1955,
+    "profession": "موظف شحن"
+   }
+  }
+ },
+ "282": {
+  "id": "SR_CH_8395b3f1f79708ed",
+  "p": "F m22 injured_car_driver;other u van_driver;D m treating_doctor",
+  "note": "Van required to yield. Initial concussion diagnosis questioned later. Add certified incapacity. Exclude 2002 rear impact. C benefits.",
+  "spans": [
+   [
+    219,
+    750
+   ],
+   [
+    874,
+    957
+   ]
+  ],
+  "profile": {
+   "282.F": {
+    "birth_year": 1977,
+    "profession": "سائق مهني"
+   }
+  }
+ },
+ "283": {
+  "id": "SR_CH_841087d77b1b2ec5",
+  "p": "A f37 injured_motorist;other u following_driver",
+  "note": "Rear impact left arm and left knee. No assumption seasonal work in 2008 continued in 2010. C coverage.",
+  "spans": [
+   [
+    11,
+    214
+   ]
+  ],
+  "profile": {
+   "283.A": {
+    "birth_year": 1972
+   }
+  }
+ },
+ "286": {
+  "id": "SR_CH_85228c51b1103643",
+  "p": "G f45 injured_stopped_driver;rear m inattentive_driver;front u preceding_driver;lead u further_driver",
+  "note": "Four cars in chain. 50 is limit. Add later reported symptoms, hearing loss potentially pre-existing. Remove termination. C benefits.",
+  "spans": [
+   [
+    267,
+    1056
+   ]
+  ],
+  "profile": {
+   "286.G": {
+    "birth_year": 1955,
+    "profession": "مساعدة طبية"
+   }
+  }
+ },
+ "287": {
+  "id": "SR_CH_8668d9c4cdc729e8",
+  "p": "A m40 injured_driver;wife f injured_passenger",
+  "note": "Restore holiday abroad and date. Animal avoidance, wife treated nearby, driver only after return. C pension.",
+  "spans": [
+   [
+    190,
+    735
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "287.A": {
+    "birth_year": 1974,
+    "profession": "عامل بناء",
+    "marital_status_ar": "متزوج"
+   }
+  }
+ },
+ "289": {
+  "id": "SR_CH_878b09ebd58d3789",
+  "p": "K m36 injured_passenger;driver u colleague_car_driver;other u same_direction_driver",
+  "note": "Restore date and passenger role in colleague's car. Same direction then lamp post. Visual deficit suspected. C benefits.",
+  "spans": [
+   [
+    240,
+    897
+   ]
+  ],
+  "profile": {
+   "289.K": {
+    "birth_year": 1958,
+    "profession": "عامل موسمي"
+   }
+  }
+ },
+ "290": {
+  "id": "SR_CH_87adeb7fb2d5c766",
+  "p": "M m46 injured_driver;daughter v12 injured_front_passenger;wife f deceased_rear_passenger;other u mazda_driver;doctor m bystander_doctor",
+  "note": "Restore two bruised and wife alive initially then died despite aid. Older daughter not reported in car. 80 is limit. C benefits.",
+  "spans": [
+   [
+    342,
+    1078
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "290.M": {
+    "birth_year": 1952,
+    "profession": "عضو في إدارة شركة",
+    "children_count": 2,
+    "marital_status_ar": "متزوج"
+   },
+   "290.daughter": {
+    "birth_year": 1986
+   }
+  }
+ },
+ "291": {
+  "id": "SR_CH_88730223b58c1e89",
+  "p": "X m motorcyclist;brother m motorcycle_lender;caller u reporting_party;officer m escort_officer",
+  "note": "Ran out of petrol on viaduct. Pushed borrowed bike with police escort. No crash. C licence.",
+  "spans": [
+   [
+    16,
+    498
+   ]
+  ],
+  "cat": null,
+  "kind": "fuel_exhaustion",
+  "accident": false
+ },
+ "293": {
+  "id": "SR_CH_8a0c2e3a9948ca7d",
+  "p": "A m lead_driver;X m injured_stopped_driver;C m intermediate_driver;B u rear_driver;oncoming u oncoming_driver",
+  "note": "A signalling and stopped, X struck by C, C struck by B. Restore cervical injury, incapacity and later 9350 CHF estimate. No impact on A stated. C remand.",
+  "spans": [
+   [
+    14,
+    793
+   ]
+  ]
+ },
+ "294": {
+  "id": "SR_CH_8b54ac83b44567bb",
+  "p": "A m injured_scooter_rider;other u motorcyclist",
+  "note": "Airport is workplace only. Right inner ankle fracture, surgery three days later. C examination request.",
+  "spans": [
+   [
+    16,
+    319
+   ]
+  ],
+  "profile": {
+   "294.A": {
+    "profession": "سائق بساحة المطار"
+   }
+  }
+ },
+ "295": {
+  "id": "SR_CH_8b6bfdc85a4ca5a7",
+  "p": "A m driver;B v7 injured_pedestrian;bus u coach_driver",
+  "note": "Reinstate 10 km/h from B. Girl crossed ahead of bus short of marked crossing. Right mirror and feet. C licence.",
+  "spans": [
+   [
+    10,
+    851
+   ],
+   [
+    1676,
+    1739
+   ]
+  ]
+ },
+ "296": {
+  "id": "SR_CH_8bd2d9824b7cf2c4",
+  "p": "E m27 injured_van_driver;other m car_driver",
+  "note": "Other car failed to yield. Add same-day outpatient cervical findings, no initial X-ray or incapacity certificate. C review.",
+  "spans": [
+   [
+    16,
+    199
+   ],
+   [
+    378,
+    959
+   ]
+  ],
+  "profile": {
+   "296.E": {
+    "birth_year": 1975
+   }
+  }
+ },
+ "297": {
+  "id": "SR_CH_8c5675e009c5c083",
+  "p": "F m43 injured_motorcyclist;other m following_driver;S m treating_doctor",
+  "note": "Reported rear impact Dec 12, examination Dec 17, notification Dec 18. Add immediate symptoms and negatives. C later reports.",
+  "spans": [
+   [
+    246,
+    1265
+   ]
+  ],
+  "profile": {
+   "297.F": {
+    "birth_year": 1959,
+    "profession": "مختص في الأنظمة"
+   }
+  }
+ },
+ "298": {
+  "id": "SR_CH_8c7fb27c23732013",
+  "p": "X m entering_driver;A m injured_cyclist",
+  "note": "Cyclist already in roundabout. Front left struck rear, loss of consciousness after fall. Retain overnight stay and later symptoms. C contests negligence.",
+  "spans": [
+   [
+    784,
+    1668
+   ]
+  ]
+ }
+}

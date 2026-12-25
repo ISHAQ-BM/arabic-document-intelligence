@@ -1,0 +1,188 @@
+{
+ "192": {
+  "id": "SR_CH_46bdeaf824eb172c",
+  "p": "J f32 injured_driver",
+  "note": "1989 car vs train, serious head injuries. Two children then, third born 1991. Separate 1992 passenger accident. C benefits.",
+  "spans": [
+   [
+    260,
+    389
+   ]
+  ],
+  "cat": null,
+  "kind": "car_train_collision",
+  "profile": {
+   "192.J": {
+    "birth_year": 1956,
+    "profession": "عاملة بمطعم",
+    "children_count": 2
+   }
+  }
+ },
+ "198": {
+  "id": "SR_CH_4bba6931e82f4ed5",
+  "p": "A m20 injured_driver;passenger m deceased_passenger;other u oncoming_driver",
+  "note": "Speeding led to loss of control, not deliberate wrong-way travel. Passenger died at scene. Driver hospitalised through Feb 25, cardiac contusion suspected only. Children born 2003–10 not assigned at event. C benefits.",
+  "spans": [
+   [
+    211,
+    745
+   ]
+  ],
+  "profile": {
+   "198.A": {
+    "birth_year": 1982,
+    "profession": "عامل بمؤسسة"
+   }
+  }
+ },
+ "224": {
+  "id": "SR_CH_5cb03f8d56074891",
+  "p": "F m31 injured_passenger;driver f driver",
+  "note": "17 Oct in Turkey, vehicle rolled onto roof. Exam on 19th after return. Shoulder, orbital and knee injuries. Keep separate from 1995 collision. C insurance.",
+  "spans": [
+   [
+    200,
+    763
+   ]
+  ],
+  "profile": {
+   "224.F": {
+    "birth_year": 1957,
+    "profession": "بائع قطع غيار"
+   }
+  }
+ },
+ "268": {
+  "id": "SR_CH_7a8140907b74219e",
+  "p": "K f58 struck_pedestrian;first m yielding_driver;second u striking_driver",
+  "note": "Rain and heavy traffic. First crossing on red admitted. Second signal unknown. Hit by passing car on right. C benefits.",
+  "spans": [
+   [
+    29,
+    859
+   ]
+  ],
+  "profile": {
+   "268.K": {
+    "birth_year": 1944
+   }
+  }
+ },
+ "284": {
+  "id": "SR_CH_84285156985a0b9f",
+  "p": "H m41 injured_driver;other u following_driver",
+  "note": "2002 stationary car, moderate cervical sprain. Separate 2006 injury, C insurance.",
+  "spans": [
+   [
+    209,
+    375
+   ]
+  ],
+  "profile": {
+   "284.H": {
+    "birth_year": 1960,
+    "profession": "مبلط"
+   }
+  }
+ },
+ "310": {
+  "id": "SR_CH_8f195ff8ff73446d",
+  "p": "Z m29 injured_driver;other u truck_driver;M u treating_doctor;R m family_doctor",
+  "note": "Truck rear impact 1994. Separate home injury 1999. Chronic causal link disputed in C.",
+  "spans": [
+   [
+    309,
+    807
+   ]
+  ],
+  "profile": {
+   "310.Z": {
+    "birth_year": 1964,
+    "profession": "عامل بمؤسسة للترصيص الصحي"
+   }
+  }
+ },
+ "460": {
+  "id": "SR_CH_eba715628b0958ff",
+  "p": "M m46 injured_van_driver;rear u following_driver;front u lead_driver",
+  "note": "June 21 collision pushed stationary van into lead car. Cervical sprain and C6 sensory disturbance. February surgery predated event. C benefits.",
+  "spans": [
+   [
+    461,
+    860
+   ]
+  ],
+  "profile": {
+   "460.M": {
+    "birth_year": 1955,
+    "profession": "ميكانيكي"
+   }
+  }
+ },
+ "466": {
+  "id": "SR_CH_f17aeea03985da6e",
+  "p": "C v14 seriously_injured_moped_rider;other u car_driver",
+  "note": "1989 injury at age 14. Coma, hospital transfer and rehabilitation. 1993 findings are follow-up. Death in 1999 not causally established. C by parents for costs.",
+  "spans": [
+   [
+    71,
+    1153
+   ]
+  ]
+ },
+ "467": {
+  "id": "SR_CH_f309179fa8c58ab8",
+  "p": "K m42 injured_driver;other u other_driver",
+  "note": "Head-on. Concussion probable only, cervical sprain and chest contusion. Repeated insurance passages. C medical dispute.",
+  "spans": [
+   [
+    278,
+    722
+   ]
+  ],
+  "profile": {
+   "467.K": {
+    "birth_year": 1950,
+    "profession": "موظف ميداني"
+   }
+  }
+ },
+ "490": {
+  "id": "SR_CH_fe46780c44a6f4dc",
+  "p": "H f49 injured_occupant;other u following_driver",
+  "note": "Hit while stationary at signal, hospital same day. Surgery May 1994 predates collision. Later symptoms and C benefits excluded.",
+  "spans": [
+   [
+    357,
+    574
+   ]
+  ],
+  "profile": {
+   "490.H": {
+    "birth_year": 1944,
+    "profession": "سكرتيرة بالبلدية"
+   }
+  }
+ },
+ "493": {
+  "id": "SR_CH_ffbda86947426bc1",
+  "p": "Z f25 injured_driver;other m following_driver;M m treating_doctor",
+  "note": "Same incident as 128. Same 1970 birth, 1996 collision, doctor, symptoms, 17.5% and procedural dates. C later benefit dispute.",
+  "spans": [
+   [
+    16,
+    360
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "duplicate_of": "SR_CH_21eacc36e716776a",
+  "hold": true,
+  "profile": {
+   "493.Z": {
+    "birth_year": 1970
+   }
+  }
+ }
+}

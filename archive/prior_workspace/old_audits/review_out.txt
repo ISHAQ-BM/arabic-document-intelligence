@@ -1,0 +1,59 @@
+======== 301 SRPJ_000301 SR_TRAFFIC_INFRACTIONS
+FACTS: 经审理查明:
+2018年3月6日13时20分许,被告人卞2某无证驾驶悬挂苏D×××××号牌的普通二轮摩托车(套牌)从常州市武进区XXX街道XXX苑小区XX幢仓库出发,并经北门出该小区,沿小区北门外商铺门前道板行驶至XXX苑XXX号楼附近,后驾驶摩托车返回XXX苑小区,在XX幢附近与杜某驾驶的三轮车相撞,造成道路交通事故。经常州市公安局武进分局交通警察大队认定:被告人卞2某承担事故的全部责任。民警在处置中发现,被告人卞2某有醉酒驾驶机动车的嫌疑,遂抽取其血样送检,其血样中乙醇含量为111.2毫克/100毫升,为醉酒驾驶机动车。
+另查明,案发后,被告人卞2某明知他人报警而在现场等候公安民警处理;并已赔偿事故对方当事人杜某人民币5000元。
+上述事实,被告人卞2某在开庭审理过程中亦无异议,并有证人杜某、张某等人的证言,收条,公安机关出具的案发查获经过证明材料、行驶轨迹照片、相关照片、驾驶人信息查询结果单、血样提取登记表、道路交通事故现场图、道路交通事故认定书、行政处罚决定书、物证检验报告等证据证实,足以认定。
+
+SET: بلدية مزاورو، ولاية سيدي بلعباس
+ACTORS: 卞2某/منير حمادي/male | 杜某/رحمة زروقي/female | 张某/هيثم بن شريف/male
+VEH: src=None owner=None desc=دراجة نارية make=Yamaha 125 reg=02165-159-22 status=SOURCE_PLATE_PRESENT
+KEYS_VEH: actual_owner_basis,actual_owner_profile,actual_owner_source_code,associated_named_person_count,associated_named_person_profile_required,driver_assignment_status,driver_source_code,fictional_only,owner_basis,owner_equals_driver_source_code,owner_is_driver,owner_profile,owner_relation_provenance,owner_source_code,reference_event_date,registration_policy_version,rendering_policy,source_plate_original,source_plate_status,source_registration_status,source_vehicle_kind,source_vehicle_lexeme,source_vehicle_quote,synthetic_vehicle_profile,vehicle_id,vehicle_person_profile_status,vehicle_profile_version
+REPORT: [Errno 2] No such file or directory: 'reports_store_s301.jsonl'
+
+======== 302 SRPJ_000302 SR_TRAFFIC_INFRACTIONS
+FACTS: 经审理查明,2017年5月25日10时许,被告人余1某酒后驾驶赣C×××××号小车由宜春市袁州区御湖城小区往源仙台方向行驶,途经宜春市袁州区湖田路口时,撞上路口红绿灯处的防撞桶,被告人余1某继续驾车行驶至环城西路550号门口路段时,又撞倒行人刘某1,之后被告人余1某误将油门当刹车踩,撞上路旁的绿化带,致使车辆受损。宜春市公安局交警支队直属一大队民警在处理该起事故过程中,带被告人余1某至宜春红十字医院提取血液送检。经宜春市公安司法鉴定中心检验,被告人余1某血样中乙醇含量为251.7mg/100ml,属醉酒驾驶机动车。经宜春市公安局交通警察支队直属一大队认定,被告人余1某负此事故全部责任,刘某1不负此事故责任。
+案发后,被告人余1某与被害人刘某1达成赔偿协议,赔偿被害人刘某1医疗费等经济损失。
+上述事实,被告人余1某在开庭审理过程中无异议,并有侦查机关受案登记表、道路交通事故现场勘查笔录及现场图、现场照片、宜公交直属一认字(2017)第352号道路交通事故认定书、当事人血样提取登记表及照片、被害人刘某1的陈述、宜春市公安司法鉴定中心(宜)公(司)鉴(化)字[2017]9043号毒物检验鉴定意见书及相关材料、协议书、道路交通事故损害赔偿调解书及赔偿凭证、机动车信息、驾驶人员信息、被告人余1某的供述、户籍证明、无犯罪记录证明等证据证实,足以认定。
+
+SET: بلدية بشار، ولاية بشار
+ACTORS: 余1某/أنيس بوزيد/male | 刘某1/بشير بن حمو/male
+VEH: src=None owner=None desc=مركبة آلية make=DFSK reg=00041-131-08 status=SOURCE_PLATE_NOT_STATED
+KEYS_VEH: actual_owner_basis,actual_owner_profile,actual_owner_source_code,associated_named_person_count,associated_named_person_profile_required,driver_assignment_status,driver_source_code,fictional_only,owner_basis,owner_equals_driver_source_code,owner_is_driver,owner_profile,owner_relation_provenance,owner_source_code,reference_event_date,registration_policy_version,rendering_policy,source_plate_original,source_plate_status,source_registration_status,source_vehicle_kind,source_vehicle_lexeme,source_vehicle_quote,synthetic_vehicle_profile,vehicle_id,vehicle_person_profile_status,vehicle_profile_version
+REPORT: [Errno 2] No such file or directory: 'reports_store_s302.jsonl'
+
+======== 303 SRPJ_000303 SR_TRAFFIC_INFRACTIONS
+FACTS: 经审理查明:
+2017年1月28日中午,被告人谢某在宜春市袁州区天台镇久集村谢家祠堂吃饭,期间饮酒。当日15时30分许,被告人谢某无证驾驶赣C×××××号二轮摩托车途经天台镇太尉村枫树塘路段时,与刘某驾驶的粤R×××××号小车发生碰撞,造成两车受损,谢某受伤的道路交通事故。事故发生后,交警在天台卫生院对谢某进行呼气检测,其呼出气体酒精含量为124mg/100ml,交警遂依法带被告人谢某在该卫生院提取血样并送检。经江西吉安司法鉴定中心对谢某的血样进行检验,其血液中酒精含量为91.5mg/100ml,属醉酒驾驶机动车。经宜春市公安局交警支队直属二大队认定,被告人谢某负事故的同等责任。
+上述事实,被告人谢某在开庭审理过程中亦无异议,且有被告人谢某的供述、证人刘某的证言、道路交通事故现场勘查笔录、道路交通事故现场图及照片、宜春市公安局交通警察支队直属二大队公安交通管理行政强制措施凭证、呼气式酒精测试结果、赣C×××××车辆信息、当事人驾驶证、行驶证复印件、当事人血样提取登记表、宜春市公安局交警支队直属二大队宜公交认字(2017)第252号道路交通事故认定书、江西宜春司法鉴定中心关于粤R×××××本田小车的车辆安全技术性能鉴定(江西宜春司法鉴定中心【2017】机检字0194号)、江西宜春司法鉴定中心关于赣C×××××豪爵二轮摩托车的车辆安全技术性能鉴定(江西宜春司法鉴定中心【2017】机检字0166号)、江西吉安司法鉴定中心毒物检验报告书(吉安司鉴中心(2017)毒鉴字第105号)、协议书一份、谅解书一份、被告人户籍信息、无违法犯罪记录证明、受案登记表、宜春市公安局交警支队直属二大队扣押物品清单、返还物品凭证等证据证实,足以认定。
+
+SET: بلدية بني بشير، ولاية سكيكدة
+ACTORS: 谢某/أحمد بن حمو/male | 刘某/سفيان بلخير/male
+VEH: src=None owner=None desc=دراجة نارية make=Kymco 125 reg=01544-099-21 status=SOURCE_PLATE_PRESENT
+KEYS_VEH: actual_owner_basis,actual_owner_profile,actual_owner_source_code,associated_named_person_count,associated_named_person_profile_required,driver_assignment_status,driver_source_code,fictional_only,owner_basis,owner_equals_driver_source_code,owner_is_driver,owner_profile,owner_relation_provenance,owner_source_code,reference_event_date,registration_policy_version,rendering_policy,source_plate_original,source_plate_status,source_registration_status,source_vehicle_kind,source_vehicle_lexeme,source_vehicle_quote,synthetic_vehicle_profile,vehicle_id,vehicle_person_profile_status,vehicle_profile_version
+REPORT: [Errno 2] No such file or directory: 'reports_store_s303.jsonl'
+
+======== 304 SRPJ_000304 SR_TRAFFIC_INFRACTIONS
+FACTS: 经审理查明,2018年2月10日,被告人刘某在宜春市第八小学旁边一饭店吃午饭时饮用白酒。饭后,被告人刘某驾驶赣C×××××号普通二轮摩托车回家,途径宜春锦绣大道樟树花苑门前路段左转弯时,与王某1驾驶并搭载江某、王某2、余尉呈的赣C×××××号小车发生碰撞,造成小车侧翻,王某1、江某、王某2及被告人刘某受伤、余尉呈经抢救无效死亡的道路交通事故。
+事故发生后,被告人刘某被送往宜春市第二人民医院治疗,交通民警当即到该院提取被告人刘某的血样,经分宜钤阳司法鉴定中心对被告人刘某的血样进行鉴定,其血样中乙醇含量为116.77mg/100ml。超出法定标准,属醉酒驾驶机动车。
+宜春市公安局交通警察支队直属一大队认定,被告人刘某在事故中未按照驾驶证载明的准驾车型驾驶机动车,醉酒驾驶机动车且未按照交通信号灯通行,是造成事故的原因××,负事故同等责任。王某1在事故中驾驶机动车超过限速标志标明的最高时速,是造成事故的原因××,负事故的同等责任。
+另查明,被告人刘某持有效F型机动车驾驶证。
+上述事实,被告人刘某在开庭审理过程中亦无异议,并有证人王某1、江某、王某2的证言、道路交通事故现场图、事故现场勘查笔录及现场照片、血样提取登记表、分宜钤阳司法鉴定中心[分钤司鉴中心(2018)毒鉴字第101号]和[分钤司鉴中心(2018)车速鉴字第18S0006号]司法鉴定意见书、宜春市公安局交警支队道路交通事故认定复核结论[公交复字(2018)第62号]、宜春市公安局交警支队直属一大队道路交通事故认定书[宜公交直属一字认字(2018)第279号]、被告人刘某驾驶证复印件及身份信息、受案登记表等证据证实,足以认定。
+
+SET: بلدية دلس، ولاية بومرداس
+ACTORS: 刘某/هاجر حمادي/female | 王某1/مروان بلخير/male | 江某/عبد الرحمن زروقي/male | 王某2/أحمد رحماني/male
+VEH: src=None owner=None desc=دراجة نارية make=SYM 125 reg=00624-129-35 status=SOURCE_PLATE_PRESENT
+KEYS_VEH: actual_owner_basis,actual_owner_profile,actual_owner_source_code,associated_named_person_count,associated_named_person_profile_required,driver_assignment_status,driver_source_code,fictional_only,owner_basis,owner_equals_driver_source_code,owner_is_driver,owner_profile,owner_relation_provenance,owner_source_code,reference_event_date,registration_policy_version,rendering_policy,source_plate_original,source_plate_status,source_registration_status,source_vehicle_kind,source_vehicle_lexeme,source_vehicle_quote,synthetic_vehicle_profile,vehicle_id,vehicle_person_profile_status,vehicle_profile_version
+REPORT: [Errno 2] No such file or directory: 'reports_store_s304.jsonl'
+
+======== 305 SRPJ_000305 SR_TRAFFIC_INFRACTIONS
+FACTS: 经审理查明:
+2018年2月5日中午,被告人陈2某在宜春市袁州区朝阳路“皇冠大酒店”吃饭,期间饮酒。饭后,被告人陈2某驾驶赣C×××××号二轮摩托车搭载其儿子陈某来到袁州区天宝路与钓台路交叉路口处摆摊卖水果,因其摆摊用的赣C×××××号三轮摩托车停在路中间被城管驱赶,便准备将车骑至路边。期间,曾某驾驶的赣C×××××号小车与被告人陈2某的赣C×××××号三轮摩托车发生碰撞。事故发生后,交警当场对被告人陈2某进行呼气检测,其呼出气体酒精含量为149.3mg/100ml,交警遂依法将被告人陈2某带至红十字会医院提取血样并送检。经分宜钤阳司法鉴定中心对被告人陈2某的血样进行检验,其血液中酒精含量为146.16mg/100ml,属醉酒驾驶机动车。
+上述事实,被告人陈2某在开庭审理过程中亦无异议,且有被告人陈2某的供述、证人曾某等人的证言、道路交通事故现场图、道路交通事故现场勘查笔录及照片、宜春市公安局交通警察支队直属一大队公安交通管理行政强制措施凭证、发还物品清单、当事人驾驶证、行驶证复印件、车辆信息、驾驶人查询记录、呼气式酒精测试结果、当事人血样提取登记表、分宜钤阳司法鉴定中心司法鉴定意见书(分钤司鉴中心【2018】毒鉴字第86号)、宜春市公安局交警支队直属一大队宜公交直属一字认字(2018)第120号道路交通事故认定书、协议书一份、被告人户籍信息、无违法犯罪记录证明、受案登记表等证据证实,足以认定。
+
+SET: بلدية ويلان، ولاية سوق أهراس
+ACTORS: 陈2某/يوسف عقون/male | 陈某/أسماء قريشي/female | 曾某/مروان صالح/male
+VEH: src=None owner=None desc=دراجة نارية make=SYM 125 reg=01830-099-41 status=SOURCE_PLATE_PRESENT
+VEH: src=None owner=None desc=مركبة ثلاثية العجلات make=VMS ثلاثية العجلات reg=02307-139-41 status=SOURCE_PLATE_PRESENT
+KEYS_VEH: actual_owner_basis,actual_owner_profile,actual_owner_source_code,associated_named_person_count,associated_named_person_profile_required,driver_assignment_status,driver_source_code,fictional_only,owner_basis,owner_equals_driver_source_code,owner_is_driver,owner_profile,owner_relation_provenance,owner_source_code,reference_event_date,registration_policy_version,rendering_policy,source_plate_original,source_plate_status,source_registration_status,source_vehicle_kind,source_vehicle_lexeme,source_vehicle_quote,synthetic_vehicle_profile,vehicle_id,vehicle_person_profile_status,vehicle_profile_version
+REPORT: [Errno 2] No such file or directory: 'reports_store_s305.jsonl'
+

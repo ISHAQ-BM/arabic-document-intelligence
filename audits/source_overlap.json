@@ -1,0 +1,24 @@
+{
+  "inputs": 2385,
+  "scope": "Candidates only. Inspect before splitting. Same digits (>20) or >=65% containment of shorter normalized 5-gram set with >=45 matches.",
+  "pairs": [
+    {
+      "ids": [
+        "BOTH_001235",
+        "BOTH_000936"
+      ],
+      "shared_5grams": 566,
+      "containment": 0.984,
+      "same_digits": true
+    },
+    {
+      "ids": [
+        "BOTH_001178",
+        "BOTH_000961"
+      ],
+      "shared_5grams": 492,
+      "containment": 1,
+      "same_digits": true
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+ "597": {
+  "id": "PJ_CH_3c89930eec015a5c",
+  "p": "X m39 burglary_suspect;A u resident",
+  "note": "March 30–31 window broken, CHF 1000 plus foreign currency equivalent CHF 500 and unspecified objects. No details for other claims. C contests. Marriage not confirmed.",
+  "spans": [
+   [
+    2453,
+    2713
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "597.X": {
+    "birth_year": 1978,
+    "marital_status_ar": "أعزب",
+    "profession": "عامل غير مصرح به"
+   }
+  }
+ },
+ "598": {
+  "id": "PJ_CH_3cfa748726733a33",
+  "p": "X m guard_and_later_driver;A m injured_patron;B m brother;C m cousin;D u guard;E u guard;wife f owner;police u patrols",
+  "note": "Two separate 05:10 events. 2010 brawl, missed hammer. Restore Oct 2011 pursuit, invalid licence, alcohol unit suspect omit number. 220–240 km/h describes police follow over 2 km. Police car damage during blocking. No drug impairment inferred. C appeal.",
+  "spans": [
+   [
+    16,
+    2553
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "intoxicated_evasion_and_vehicle_damage",
+  "accident": true,
+  "profile": {
+   "598.X": {
+    "marital_status_ar": "متزوج",
+    "previous_profession": "عون أمن"
+   }
+  }
+ },
+ "624": {
+  "id": "PJ_CH_47de34e4d8e3a545",
+  "p": "X m suspect;A m threatened_customer;B f teller;C u threatened_customer;D f teller;E f customer;son m accompanying_son;F u departing_customer;couple u witnesses",
+  "note": "Two raids only. First B filled bag approx CHF 93000 equivalent. Second C packed over 44000, F left immediately, couple reported plate. C qualification disputed.",
+  "spans": [
+   [
+    29,
+    1405
+   ]
+  ]
+ },
+ "731": {
+  "id": "PJ_CH_834545f8bd3ae4ad",
+  "p": "X m suspect;A v daughter_of_B;B f threatened_former_wife;C m threatened_doctor;D f threatened_nurse",
+  "note": "Dec 2002 purchase, Mar 17 2005 threat relayed by A to mother, restore next day hospital threats. No inference about medication. C treatment.",
+  "spans": [
+   [
+    10,
+    535
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "731.X": 53,
+   "731.B": 49
+  },
+  "profile": {
+   "731.X": {
+    "marital_status_ar": "مطلق"
+   },
+   "731.B": {
+    "marital_status_ar": "مطلقة"
+   }
+  }
+ },
+ "754": {
+  "id": "PJ_CH_91286bf091f7a4d9",
+  "p": "Y m deceased_victim;A u station_contact;B m shooter;C m driver;D u participant;E u participant;X m participant;F u ammunition_contact;G m host",
+  "note": "Two stolen cars. X loaded and later cleaned weapon. B fired both shots on separate visits, D and E returned with B. Vehicle disposal attempt once. C appeal.",
+  "spans": [
+   [
+    29,
+    2425
+   ]
+  ]
+ },
+ "773": {
+  "id": "PJ_CH_994a64a47b97c613",
+  "p": "X m25 suspect;A u accomplice;B m accomplice;C u accomplice",
+  "note": "Restore July 14 two apartments, July 25 attempt, Jan 23 burglary, >16000 remittances and May train detention with knife. First of four May break-ins yielded nothing. Age at May 2007. C group and laundering disputed, phone and knife seized.",
+  "spans": [
+   [
+    1508,
+    3036
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "773.X": {
+    "birth_year": 1981,
+    "marital_status_ar": "أعزب"
+   }
+  }
+ },
+ "777": {
+  "id": "PJ_CH_9b6debda47fccc7e",
+  "p": "X m23 suspect;officer m injured_officer;second u other_officer;D m injured_victim",
+  "note": "Restore July 2002 pursuit on foot and left leg stabbing. May 2003 two encounters with D, four wounds, at least 3 L blood loss, survived. Exclude 1998 history. Age at May. C detention.",
+  "spans": [
+   [
+    1527,
+    3436
+   ]
+  ],
+  "profile": {
+   "777.X": {
+    "birth_year": 1979
+   }
+  }
+ },
+ "799": {
+  "id": "PJ_CH_a764c31c72b6cbb1",
+  "p": "X m26 suspect;Y m accomplice;clerk m targeted_postmaster;carrier m postal_worker",
+  "note": "X aimed at clerk and took CHF 17600, Y restrained both. Safe unopened, cash unrecovered. X flew out next day, later arrested abroad. C sentence.",
+  "spans": [
+   [
+    1504,
+    3742
+   ]
+  ],
+  "profile": {
+   "799.X": {
+    "birth_year": 1980
+   }
+  }
+ },
+ "880": {
+  "id": "PJ_CH_d119bef026e24701",
+  "p": "X m suspect;A f deceased_former_partner;son m assisting_son;friend f alerted_friend;partner f new_partner;former f former_wife;man m dance_partner",
+  "note": "Restore January hospital, separation, September surveillance and 19 calls, November weapon, killing, concealment, ex-wife report and next-day arrest. No link of oil plug damage to X. October speeding separate. C qualification.",
+  "spans": [
+   [
+    1060,
+    2205
+   ],
+   [
+    2554,
+    3890
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "ages": {
+   "880.X": 48,
+   "880.A": 49,
+   "880.son": 24
+  }
+ },
+ "942": {
+  "id": "PJ_CH_f9bc7ca191c6ff78",
+  "p": "A u injured_person;B m accompanying_cousin;D m assisting_brother;E u sibling;unknown u unidentified_attacker",
+  "note": "Identity uncertain incl C alias, no fixed age. 05:43–05:55 assault after train, location unresolved. B not established attacker despite C request. D took A to hospital 06:23, surgery, transfusion and week stay.",
+  "spans": [
+   [
+    820,
+    2686
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "942.A": {
+    "gender": "male",
+    "reported_birth_years": [
+     1981,
+     1973
+    ]
+   }
+  }
+ },
+ "949": {
+  "id": "PJ_CH_fed8ed59233992d2",
+  "p": "X u organizer;Y m organizer_and_broker;pair u two_couriers;other u third_buyer;supplier u supplier;client u client",
+  "note": "Cutting agent, no narcotic content stated. September plan failed, CHF 11000 seized. November 57 kg recovered. Y brokered two 1 kg deals at CHF 200 each, repeated paragraph removed. C contests.",
+  "spans": [
+   [
+    29,
+    1443
+   ]
+  ]
+ }
+}

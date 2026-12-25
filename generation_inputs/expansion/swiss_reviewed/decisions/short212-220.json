@@ -1,0 +1,158 @@
+{
+ "450": {
+  "id": "SR_CH_e650be3244127d58",
+  "p": "X m departing_van_driver;A u pursuing_driver",
+  "note": "Overtook reversing car on pavement, left side struck right front, continued until blocked by A. C sentencing.",
+  "spans": [
+   [
+    944,
+    1631
+   ]
+  ],
+  "cat": "BOTH",
+  "kind": "departure_after_pavement_overtake",
+  "accident": true
+ },
+ "599": {
+  "id": "PJ_CH_3dca5781c53ffafc",
+  "p": "F m22 suspect;D u alleged_participant;G u alleged_participant;B u alleged_participant;dealer m injured_croupier",
+  "note": "Restore November casino robbery and victim injury. F denies participation and admits October withdrawals only. No assigning shooter. No C.",
+  "spans": [
+   [
+    438,
+    1833
+   ]
+  ],
+  "profile": {
+   "599.F": {
+    "birth_year": 1979
+   }
+  }
+ },
+ "646": {
+  "id": "PJ_CH_53e53fb33feaed65",
+  "p": "A.X m father_suspect;B.X f wife_victim;C.X v7 daughter;D.X v5 daughter;E.X v2 daughter;Y f treating_doctor;Z m examiner",
+  "note": "Ages at 1997 start. All three affected, feeding abuse not individually identified. Restore separation, contact breaches and impacts. Avoid implying all born by 1992. C disputes.",
+  "spans": [
+   [
+    610,
+    741
+   ],
+   [
+    919,
+    2194
+   ],
+   [
+    2309,
+    2422
+   ]
+  ],
+  "cat": null,
+  "kind": "domestic_and_sexual_violence",
+  "profile": {
+   "646.C.X": {
+    "birth_year": 1989
+   },
+   "646.D.X": {
+    "birth_year": 1991
+   },
+   "646.E.X": {
+    "birth_year": 1994
+   },
+   "646.A.X": {
+    "children_count": 3
+   },
+   "646.B.X": {
+    "children_count": 3
+   }
+  },
+  "ages": {
+   "646.A.X": 39,
+   "646.B.X": 36
+  }
+ },
+ "647": {
+  "id": "PJ_CH_54456bd3b07ad643",
+  "p": "A m separated_husband;B f injured_wife;first n child_witness;second n child_witness",
+  "note": "Add separation, earlier police interventions and complaint. Children present, ages 5 and 4 at source reference date. 7 mm left pneumothorax. C denial.",
+  "spans": [
+   [
+    1110,
+    2273
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "profile": {
+   "647.A": {
+    "marital_status_ar": "منفصل عن زوجته",
+    "children_count": 2
+   },
+   "647.B": {
+    "marital_status_ar": "منفصلة عن زوجها",
+    "children_count": 2
+   }
+  }
+ },
+ "683": {
+  "id": "PJ_CH_69095fef2641674f",
+  "p": "X m suspect;partner f victim",
+  "note": "Morning to evening abuse, danger to life. No specific injury, weapon or location supplied. C psychiatric review. Hold thin account.",
+  "spans": [
+   [
+    29,
+    288
+   ]
+  ],
+  "cat": null,
+  "kind": null,
+  "hold": true
+ },
+ "851": {
+  "id": "PJ_CH_bc86a4f3ed24e3b6",
+  "p": "X m suspect;officers u railway_officers",
+  "note": "Restore railway search and handcuffs. Sep goods CHF 21.20 separate from civil claims. Graffiti later. C disputed.",
+  "spans": [
+   [
+    1357,
+    2043
+   ]
+  ]
+ },
+ "891": {
+  "id": "PJ_CH_d8d15e27ea977562",
+  "p": "X m48 suspect;B m deceased_victim",
+  "note": "Age 1994. Shooting and identity misuse CHF 133510. Separate apartment theft CHF 13400 and gold valued ~56650. C leave.",
+  "spans": [
+   [
+    226,
+    1014
+   ]
+  ],
+  "profile": {
+   "891.X": {
+    "birth_year": 1945,
+    "profession": "تاجر مقتنيات مستعملة"
+   }
+  }
+ },
+ "926": {
+  "id": "PJ_CH_efcb7f5d5a827e9c",
+  "p": "X m suspect;A m detained_contact;B m investigated_husband;C f payer;D u unknown_contact;F u possible_intermediary;G f recipient;J u intended_buyer;H m buyer",
+  "note": "Restore A border arrest and CHF 5000. E alias X, I alias H. Two 200 g deliveries. Further 0.5–1 kg planned only. CHF 15000 included in transfers, origin uncertain. C appeal.",
+  "spans": [
+   [
+    10,
+    70
+   ],
+   [
+    100,
+    354
+   ],
+   [
+    1214,
+    2241
+   ]
+  ]
+ }
+}
